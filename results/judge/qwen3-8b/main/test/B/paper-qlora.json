@@ -1,0 +1,237 @@
+{
+  "doc_id": "paper-qlora",
+  "category": "paper",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLORA uses 4-bit NormalFloat and Double Quantization to reduce memory without losing performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P26",
+        "P34",
+        "P42"
+      ],
+      "reason": "The article states that QLORA uses 4-bit NormalFloat (NF4) and Double Quantization to reduce memory without losing performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit precision wins",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not provide a direct comparison or statement that 4-bit precision wins in general.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B achieves a 30% expected win probability against GPT-4.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P67"
+      ],
+      "reason": "The article states that Guanaco 65B and 33B have an expected win probability of 30% against GPT-4 based on Elo ratings.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B reaches 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P66"
+      ],
+      "reason": "The article states that Guanaco 65B reaches 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Vicuna benchmark scores",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not provide a direct statement about Vicuna benchmark scores in general.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 33B improves by three percentage points over Vicuna 13B.",
+      "label": "supported",
+      "paragraphs": [
+        "P66"
+      ],
+      "reason": "The article states that Guanaco 33B improves by three percentage points over Vicuna 13B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "33B improves sharply",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not provide a direct statement that 33B improves sharply in general.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA has not been proven to match full 16-bit performance at 33B and 65B scales.",
+      "label": "supported",
+      "paragraphs": [
+        "P124"
+      ],
+      "reason": "The article states that QLORA has not been proven to match full 16-bit performance at 33B and 65B scales.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance limits",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that QLORA enables efficient fine-tuning of large language models with minimal memory usage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA Fine-Tunes 65B Models on 48GB GPU #Shorts",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that QLORA enables efficient fine-tuning of large language models with minimal memory usage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables efficient fine-tuning of large language models with minimal memory usage.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P67"
+      ],
+      "reason": "The article states that Guanaco 65B reaches near ChatGPT performance on benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B reaches near ChatGPT performance on benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that QLORA enables efficient fine-tuning of large language models with minimal memory usage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show strong competitiveness despite limited hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P67"
+      ],
+      "reason": "The article states that Guanaco 65B outperforms GPT-4 on benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know a 65B model can outperform GPT-4?",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that QLORA enables efficient fine-tuning of large language models using 4-bit quantization without sacrificing performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables efficient fine-tuning of large language models using 4-bit quantization without sacrificing performance.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "It allows 65B-parameter models to run on a single 48GB GPU while maintaining full 16-bit accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA allows finetuning of a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B achieves 99.3% of ChatGPT's Vicuna benchmark performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P66"
+      ],
+      "reason": "The article states that Guanaco 65B achieves 99.3% of the performance level of ChatGPT on the Vicuna benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B shows a 30% expected win rate against GPT-4.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P67"
+      ],
+      "reason": "The article states that Guanaco 65B and 33B have an expected win probability of 30% against GPT-4 based on Elo rating from human annotators system-level pairwise comparisons.",
+      "article_mode": "full"
+    },
+    {
+      "text": "However at 33B and 65B scales full 16-bit performance has not been proven due to high resource demands.",
+      "label": "supported",
+      "paragraphs": [
+        "P124"
+      ],
+      "reason": "The article states that despite evidence showing QLORA can replicate 16-bit full finetuning performance, it did not establish that QLORA can match full 16-bit finetuning performance at 33B and 65B due",
+      "article_mode": "full"
+    },
+    {
+      "text": "This suggests that while quantization improves efficiency, scalability remains a challenge.",
+      "label": "supported",
+      "paragraphs": [
+        "P124",
+        "P127"
+      ],
+      "reason": "The article states that while QLORA improves efficiency, scalability remains a challenge due to high resource demands.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Can we achieve both high performance and low cost in LLM fine-tuning without trade-offs?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not directly address whether it is possible to achieve both high performance and low cost in LLM fine-tuning without trade-offs.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 16,
+  "contradicted": 0,
+  "not_found": 5,
+  "judge_errors": 0,
+  "faithfulness": 0.7619047619047619,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "contradicted",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 26,
+  "numbers_traced": 26,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

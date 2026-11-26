@@ -1,0 +1,244 @@
+{
+  "doc_id": "blog-google-specdec",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Large language models can generate text faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5",
+        "P14",
+        "P24"
+      ],
+      "reason": "The article states speculative decoding allows faster and cheaper inference without compromising quality (P2).",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new method allows large language models to generate text faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly introduces a technique called speculative decoding that reduces inference times for LLMs significantly (P4).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speed improves by ~3x in translation tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states they saw ~2x–3x improvements in translation tasks (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speed boost via parallel work.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P15",
+        "P21"
+      ],
+      "reason": "Speculative decoding speeds up generation by computing several tokens in parallel (P4, P15, P21).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding runs multiple tokens at once, verifying results later.",
+      "label": "supported",
+      "paragraphs": [
+        "P17"
+      ],
+      "reason": "The article describes speculative execution as performing tasks before verifying them, which aligns with the claim of verifying results later (P17).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Parallel token generation keeps the same output distribution as original models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P17",
+        "P19",
+        "P20",
+        "P21"
+      ],
+      "reason": "The article explicitly states that speculative decoding guarantees an identical output distribution (P4, P17, P19, P20, P21).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Same output quality is maintained with speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P20"
+      ],
+      "reason": "The article states that speculative decoding maintains the same quality of responses (P4, P5, P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Improvements range from 2x to 3x in translation and summarization.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article mentions ~2x–3x improvements in translation and summarization tasks (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Efficiency in real tasks includes image generation, speech generation, and real-world apps.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article states speculative decoding has been applied to domains such as image and speech generation (P23).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Image generation is one of the real-world applications of speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article explicitly mentions image generation as an application (P23).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speech generation is another real-world application of speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article explicitly mentions speech generation as an application (P23).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Direct speculative execution is inefficient.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that direct speculative execution is inefficient (P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Sampling is used instead of direct speculative execution.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P19"
+      ],
+      "reason": "Speculative sampling is used to overcome the inefficiency of direct speculative execution (P20, P19).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faster inference without loss of quality is achievable with speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5",
+        "P24"
+      ],
+      "reason": "The article states that faster inference without loss of quality is achievable with speculative decoding (P2, P4, P5, P24).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding boosts LLM inference speed without quality loss.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P24"
+      ],
+      "reason": "The article states that speculative decoding boosts LLM inference speed without quality loss (P4, P5, P24).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding uses parallel sampling and verification to achieve 2–3x faster performance in translation and summarization tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P4"
+      ],
+      "reason": "Paragraph P5 states that they saw ~2x–3x improvements in translation and summarization tasks, and paragraph P4 describes speculative decoding as a technique that can reduce inference times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding is a breakthrough technique that accelerates large language model inference without sacrificing output quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "reason": "Paragraph P2 states that speculative decoding is an effective technique for faster and cheaper inference without compromising quality. Paragraph P3 describes the challenge of slow inference times for ",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding leverages parallel computation through speculative sampling.",
+      "label": "supported",
+      "paragraphs": [
+        "P15",
+        "P22"
+      ],
+      "reason": "Paragraph P15 states that speculative decoding aims to increase concurrency by computing several tokens in parallel. Paragraph P22 describes the use of a smaller model as a 'guessing mechanism' which,",
+      "article_mode": "full"
+    },
+    {
+      "text": "Fast models generate token candidates while the main model verifies them in speculative decoding.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "A 60M parameter T5-small model can approximate an 11B parameter T5-XXL model with high efficiency.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "The method avoids inefficient direct speculative execution by using sampling instead.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Industry adoption is growing across image and speech generation domains.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 22,
+  "supported": 18,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.8181818181818182,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 9,
+  "numbers_traced": 9,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

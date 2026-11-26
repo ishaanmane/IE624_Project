@@ -1,0 +1,123 @@
+{
+  "doc_id": "news-reflection-2b",
+  "category": "news",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Reflection AI raised $2B in funding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Reflection AI raised $2 billion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's valuation increased from $545M to $8B, representing a 15x increase.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states the valuation increased from $545 million to $8 billion, a 15x leap.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a platform for massive MoE models, previously only possible in top labs.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states Reflection AI built a platform for massive MoE models and that previously only top labs were capable of training them at scale.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DeepSeek and Qwen showed a gap, with the risk that China may lead AI standards without action.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article quotes Laskin saying DeepSeek and Qwen showed a gap with the risk that China may lead AI standards.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI released model weights, allowing anyone to use and modify them.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states Reflection AI will release model weights but keep datasets and full training pipelines proprietary. This means they are not releasing everything openly.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI allows users to own models on private infrastructure for customization, cost optimization, and performance optimization.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that enterprises want ownership, customization, and cost optimization, which aligns with the claim about private infrastructure.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI will launch its first model early next year.",
+      "label": "supported",
+      "paragraphs": [
+        "P16"
+      ],
+      "reason": "The article states Reflection AI is aiming to release its first model early next year.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's first model will be trained on tens of trillions of tokens.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article mentions training on 'tens of trillions of tokens' but does not state that this is the size of the first model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI is developing frontier-scale models and releasing weights for public use.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P5",
+        "P6",
+        "P12"
+      ],
+      "reason": "The article states Reflection AI is developing frontier-scale models and releasing weights for public use.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's $8B valuation signals a bold move to build open-source AI on American soil.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that the $8B valuation signals a bold move to build open-source AI on American soil. It implies it but doesn't directly state it.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 7,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.7,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.3333333333333333,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 10,
+  "numbers_traced": 10,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

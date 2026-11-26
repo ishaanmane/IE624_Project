@@ -1,0 +1,210 @@
+{
+  "doc_id": "news-river-ai",
+  "category": "news",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "River AI has raised $1.1 billion.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states River AI raised $1.1 billion in early-stage funding [P1].",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI lets developers use models from 35 billion to one trillion parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states the River API supports LLMs with 35 billion to 1 trillion parameters [P4].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users can customize models in 15 to 60 minutes with auto-setup.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "The article states customization takes 15-20 minutes [P7], not 15-60 minutes. The claim includes an incorrect time range.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Setup takes 15 to 20 minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states River AI says that the River API enables users to customize a model in 15 to 20 minutes [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Custom models can be up to four times cheaper than proprietary ones.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states models customized using its service can be up to four times more cost-efficient than proprietary alternatives [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI’s tools are just the start of full personal AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states the River API is the first component of an expansive AI product suite [P8].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Personal AI is coming.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article mentions Babuschkin's long-term goal to develop personal AI systems [P9].",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI raises $1.1B for enterprise AI tools.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states River AI is a startup that helps enterprises customize open-source artificial intelligence models and raised $1.1 billion [P1, P2].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customize LLMs in minutes with 4x cost efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states customization takes 15 to 20 minutes and models can be up to four times more cost-efficient [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Revolutionizing AI for enterprises.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention 'revolutionizing AI for enterprises.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customize LLMs in 15-20 minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states River AI says that the River API enables users to customize a model in 15 to 20 minutes [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Up to 4x more cost-efficient.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states models customized using its service can be up to four times more cost-efficient than proprietary alternatives [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI has raised $1.1B to build personalized AI tools for enterprises.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4"
+      ],
+      "reason": "The article states River AI raised $1.1 billion and helps enterprises customize open-source artificial intelligence models [P1, P2] and the River API enables developers to tailor open-source large-lgu",
+      "article_mode": "full"
+    },
+    {
+      "text": "Their River API lets developers customize open-source LLMs with 35B to 1T parameters using LoRA.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states the River API lets developers customize open-source LLMs [P4] using LoRA [P5].",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA makes training far cheaper than starting over.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states LoRA only requires software teams to train the small number of additional neurons they added to the model, making it cheaper than retraining from scratch [P6]",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA saves costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P7",
+        "P5",
+        "P10",
+        "P8"
+      ],
+      "reason": "Paragraph P6 states LoRA's primary selling point is cost efficiency. Paragraph P7 mentions models customized using the service can be up to four times more cost-efficient than proprietary alternatives",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customization takes just 15 to 20 minutes with automated infrastructure setup.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 explicitly states that River AI's API enables users to customize a model in 15 to 20 minutes and automates infrastructure setup.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models can be up to four times more cost-efficient than proprietary solutions.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states that models customized using the service can be up to four times more cost-efficient than proprietary alternatives.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This is only the beginning — River AI is building a broader suite of personal AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states that the River API is the first component of an expansive AI product suite River AI is currently developing.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 17,
+  "contradicted": 1,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.8947368421052632,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 20,
+  "numbers_traced": 16,
+  "number_traceability": 0.8,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

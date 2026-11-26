@@ -1,0 +1,120 @@
+{
+  "doc_id": "news-river-ai",
+  "category": "news",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "River AI raised $1.1 billion.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P6', "
+      ],
+      "reason": "The article states that River AI raised $1.1 billion in early-stage funding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models can be up to four times more cost-efficient than proprietary alternatives.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that models customized using River API can be up to four times more cost-efficient than proprietary alternatives.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users can customize a model in 15 to 20 minutes using River API.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River API enables users to customize a model in 15 to 20 minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI plans to develop a custom system-on-chip and compiler for efficient on-device LLM execution, but this is still in development and not yet available.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention whether the custom system-on-chip and compiler are still in development or not yet available.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI is building an expansive product suite, with future features focused on personalization and continual learning for AI agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that River AI is developing an expansive AI product suite with future features focused on personalization and continual learning for agents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI has raised $1.1 billion to build personalized AI tools for enterprises.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that River AI raised $1.1 billion to develop personalized AI tools for enterprises.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Their API allows users to customize models in just 15 to 20 minutes, with results up to four times more cost-efficient than traditional solutions.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River API allows users to customize models in 15 to 20 minutes, with results up to four times more cost-efficient than traditional solutions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The company is expanding its product suite with a focus on personalization and continual learning for AI agents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention whether the custom system-on-chip and compiler are in development or not yet available.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A custom system-on-chip and compiler for on-device LLM execution is in development but not yet available.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about deploying AI closer to data sources, reducing latency and costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shift enables enterprises to deploy AI closer to data sources, reducing latency and costs.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 6,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.6,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "contradicted",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 18,
+  "numbers_traced": 18,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

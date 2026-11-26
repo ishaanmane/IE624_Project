@@ -1,0 +1,263 @@
+{
+  "doc_id": "paper-cot",
+  "category": "paper",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Chain-of-thought prompting changes how large language models solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P65",
+        "P71"
+      ],
+      "reason": "The abstract and conclusion state that chain-of-thought prompting improves reasoning abilities.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought adds intermediate reasoning steps to prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article explicitly defines chain-of-thought prompting as a series of intermediate reasoning steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models follow intermediate reasoning steps to arrive at answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "The article describes how models generate chains of thought to arrive at answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance more than doubled on GSM8K with chain-of-thought prompting.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P38"
+      ],
+      "reason": "Paragraph P2 states that performance more than doubled on GSM8K. Paragraph P38 confirms this finding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting now beats standard prompting on GSM8K.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P39"
+      ],
+      "reason": "Paragraph P2 mentions surpassing finetuned GPT-3. Paragraph P39 states that PaLM with chain-of-thought prompting outperforms standard prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results are within 2% of state-of-the-art on GSM8K with PaLM.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "Paragraph P39 states that results are within 2% of the state-of-the-art on GSM8K.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting shows strong general reasoning on GSM8K.",
+      "label": "supported",
+      "paragraphs": [
+        "P38",
+        "P39"
+      ],
+      "reason": "Paragraph P38 and P39 discuss the strong performance of chain-of-thought prompting on GSM8K.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding steps manually is costly.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "The article states that creating a large set of high-quality rationales is costly.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Synthetic data may reduce the cost of adding steps manually.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "Paragraph P13 suggests synthetic data generation as a potential solution to reduce annotation costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Few examples with reasoning steps trigger deep thinking in models.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article describes chain-of-thought prompting as a few-shot learning approach using exemplars.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models learn to break down problems with few examples and reasoning steps.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "reason": "Paragraph P13 and P14 describe how models learn to break down problems with chain-of-thought prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought enables real reasoning.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that chain-of-thought prompting enables 'real' reasoning; it only emulates the process.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting boosts AI reasoning with simple examples and intermediate steps.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P65",
+        "P71"
+      ],
+      "reason": "The abstract and conclusion describe chain-of-thought prompting as a method for enhancing reasoning in language models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting dramatically improves performance on math problems and benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P38",
+        "P39"
+      ],
+      "reason": "Paragraphs P2, P38, and P39 discuss the significant improvements in performance achieved with chain-of-thought prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can reason like humans with chain-of-thought prompting.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that AI can reason 'like humans,' but rather that it emulates human reasoning processes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting adds reasoning steps to prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14",
+        "P15",
+        "P35"
+      ],
+      "reason": "The article states that chain-of-thought prompting involves providing a series of intermediate reasoning steps (chain of thought) in the prompt. [P13, P14, P15, P35]",
+      "article_mode": "full"
+    },
+    {
+      "text": "It boosts math problem solving dramatically.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P22",
+        "P38"
+      ],
+      "reason": "The article states that chain-of-thought prompting improves performance on arithmetic reasoning tasks and can lead to striking gains. [P2, P22, P38]",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new study shows that adding intermediate reasoning steps to prompts dramatically improves large language models' ability to solve complex problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P13"
+      ],
+      "reason": "The abstract and introduction explicitly state that the study explores how generating a chain of thought improves reasoning abilities in large language models. [P1, P2, P13]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models like PaLM achieve state-of-the-art results on math word problem benchmarks with chain-of-thought prompting.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P39"
+      ],
+      "reason": "The article states that prompting PaLM 540B with chain-of-thought achieves state-of-the-art accuracy on the GSM8K benchmark. [P2, P39]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance more than doubles on GSM8K with chain-of-thought prompting.",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that performance more than doubled for the largest GPT and PaLM models on GSM8K. [P38]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting reaches within 2% of top results on AQuA and ASDiv.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "The article states that chain-of-thought prompting reaches within 2% of the state of the art on AQuA and ASDiv. [P39]",
+      "article_mode": "full"
+    },
+    {
+      "text": "This simple method avoids costly manual fine-tuning by using synthetic data or zero-shot approaches.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention synthetic data or zero-shot approaches in relation to chain-of-thought prompting. It only mentions that it avoids costly manual fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The findings suggest that reasoning can be effectively elicited without deep training.",
+      "label": "supported",
+      "paragraphs": [
+        "P68"
+      ],
+      "reason": "The article states that chain-of-thought reasoning can be elicited simply by prompting an off-the-shelf language model without finetuning. [P68]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Can we apply chain-of-thought prompting to real-world decision-making systems?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not discuss the application of chain-of-thought prompting to real-world decision-making systems. [P68]",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 24,
+  "supported": 20,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.8333333333333334,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 2,
+  "numbers_traced": 2,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,221 @@
+{
+  "doc_id": "paper-qlora",
+  "category": "paper",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLORA enables training a 65B model on one 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "QLORA is presented as enabling this capability in the abstract.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses 4-bit NormalFloat.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "QLORA introduces 4-bit NormalFloat (NF4) as an innovation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA saves 0.37 bits per parameter through double quantization.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Double Quantization is described as saving approximately 0.37 bits per parameter.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit weights save 0.37 bits per parameter.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The statement refers to quantization constants, not the weights themselves.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gradients pass through a frozen 4-bit model into LoRA adapters.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "This is a core description of how QLORA works in the abstract.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gradients flow to LoRA adapters while keeping full 16-bit performance.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that gradients flow to LoRA adapters while maintaining full 16-bit performance. It states that QLoRA preserves full 16-bit task performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B achieves 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5"
+      ],
+      "reason": "The abstract and Table 1 state Guanaco 65B achieves 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Model evaluations using GPT-4 show only moderate agreement with human judgments.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article explicitly states that GPT-4 evaluations show only moderate agreement with human judgments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Benchmarks show weak human match.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention weak human match.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses paged optimizers.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paged Optimizers are introduced as a component of QLORA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Paged optimizers reduce memory spikes.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paged optimizers are described as managing memory spikes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Paged optimizers manage memory during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paged optimizers are used to manage memory during training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables fine-tuning of large models on single GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article highlights QLORA's ability to enable finetuning of large models on single GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses quantized weights and LoRA adapters to maintain high performance with minimal memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "This accurately summarizes the core functionality of QLORA as described in the article.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables efficient fine-tuning of large language models by backpropagating gradients through a frozen 4-bit quantized model into LoRA adapters.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "This is a concise and accurate description of QLORA's mechanism, as stated in the abstract.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA allows training a 65B-parameter model on a single 48GB GPU while maintaining full 16-bit performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The abstract states that QLORA allows finetuning a 65B parameter model on a 48GB GPU while preserving full 16-bit performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses 4-bit NormalFloat weights and double quantization to reduce memory footprint by 0.37 bits per parameter.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 explicitly mentions the use of 4-bit NormalFloat (NF4) and Double Quantization to reduce memory footprint, quantifying the latter as approximately 0.37 bits per parameter.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Paged optimizers help manage memory spikes during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P18"
+      ],
+      "reason": "Paragraph P7 introduces Paged Optimizers to manage memory spikes, and paragraph P18 confirms their use in QLORA finetuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B achieves 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P6"
+      ],
+      "reason": "The abstract states Guanaco achieves 99.3% of ChatGPT's performance on the Vicuna benchmark. Table 6 in P6 confirms this as well.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Evaluations with GPT-4 show only moderate agreement with human judgments.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P116"
+      ],
+      "reason": "Paragraph P9 mentions that GPT-4 evaluations show moderate agreement with human judgments. Paragraph P116 reiterates this observation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Current benchmarks may not fully capture real-world model capabilities.",
+      "label": "supported",
+      "paragraphs": [
+        "P116"
+      ],
+      "reason": "Paragraph P116 explicitly states that current benchmarks may not fully capture real-world model capabilities.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 18,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8571428571428571,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.75,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 25,
+  "numbers_traced": 25,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,379 @@
+{
+  "doc_id": "paper-lora",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "LoRA replaces weight updates with a low-rank decomposition BA.",
+      "label": "supported",
+      "paragraphs": [
+        "P28",
+        "P30",
+        "P52",
+        "P53",
+        "P64"
+      ],
+      "reason": "The article states that LoRA replaces weight updates with a low-rank decomposition BA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Only two small matrices A and B are trained while original weights stay frozen.",
+      "label": "supported",
+      "paragraphs": [
+        "P28",
+        "P30",
+        "P52",
+        "P53",
+        "P64"
+      ],
+      "reason": "The article states that only two small matrices A and B are trained while original weights stay frozen.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On WikiSQL, accuracy reaches 73.4%.",
+      "label": "supported",
+      "paragraphs": [
+        "P59"
+      ],
+      "reason": "The article states that on WikiSQL, accuracy reaches 73.4%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On MultiNLI-matched, it hits 89.5%.",
+      "label": "supported",
+      "paragraphs": [
+        "P59"
+      ],
+      "reason": "The article states that on MultiNLI-matched, it hits 89.5%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SAMSum Rouge-L scores 2.53.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not contain the information about accuracy on key tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Accuracy on key tasks",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that VRAM usage drops from 1.2TB to 350GB.",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM usage drops from 1.2TB to 350GB.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that checkpoint size shrinks 10,000x—down to 35MB.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoint size shrinks 10,000x—down to 35MB.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that VRAM drops to 350GB.",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM drops to 350GB",
+      "label": "supported",
+      "paragraphs": [
+        "P71",
+        "P79",
+        "P87",
+        "P88"
+      ],
+      "reason": "The article states that the adaptation matrix has a very low intrinsic rank.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The adaptation matrix has a very low intrinsic rank.",
+      "label": "supported",
+      "paragraphs": [
+        "P71",
+        "P79",
+        "P87",
+        "P88"
+      ],
+      "reason": "The article states that most useful updates come from just one or two directions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Most useful updates come from just one or two directions.",
+      "label": "supported",
+      "paragraphs": [
+        "P71",
+        "P79",
+        "P87",
+        "P88"
+      ],
+      "reason": "The article states that only one or two directions are most useful.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Only one or two directions",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article states that LoRA may fail on tasks in different languages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA may fail on tasks in different languages.",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article states that it misses features that need full model retraining.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It misses features that need full model retraining.",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article states that there is a limitation in new languages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Limitation in new languages",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "LoRA adapts with minimal changes.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA is a method for adapting pre-trained models with minimal changes by introducing low-rank matrices.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Source in the description.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about a source in the description.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Key takeaway",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about a key takeaway.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA Explained #Shorts",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about a video or shorts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA enables efficient fine-tuning of large language models by updating only low-rank matrices.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA enables efficient fine-tuning of large language models by updating only low-rank matrices.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It achieves strong performance on key benchmarks while drastically reducing VRAM and storage needs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA achieves strong performance on key benchmarks while drastically reducing VRAM and storage needs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This makes LLM adaptation accessible even on limited hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA makes LLM adaptation accessible even on limited hardware by reducing VRAM and storage needs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know you can fine-tune LLMs with almost zero cost?",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA revolutionizes how we adapt large language models by introducing low-rank matrices.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA revolutionizes how we adapt large language models.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA instead of retraining all parameters, it adds only low-rank matrices to the pre-trained weights.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Instead of retraining all parameters, it adds only low-rank matrices to the pre-trained weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA drastically cuts VRAM usage and checkpoint size.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This drastically cuts VRAM usage and checkpoint size.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA achieves strong performance on benchmarks like WikiSQL and MultiNLI without full fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA achieves strong performance on benchmarks like WikiSQL and MultiNLI without full fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that LoRA reduces VRAM from 1.2TB to just 350GB and checkpoints by 10,000x.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It reduces VRAM from 1.2TB to just 350GB and checkpoints by 10,000x.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that the method relies on a small intrinsic rank—only one or two directions capture most useful updates.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method relies on a small intrinsic rank—only one or two directions capture most useful updates.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that this suggests that only a small portion of the model needs adjustment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This suggests that only a small portion of the model needs adjustment.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "LoRA works best when tasks are similar to pre-training data.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article discusses how LoRA is efficient and effective for adapting pre-trained models to downstream tasks, which implies that it works best when tasks are similar to the pre-training data.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It may fail for tasks in different languages due to missing critical features.",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article suggests that LoRA may not work well for tasks in different languages due to missing critical features, as it implies that a small rank might not be sufficient for such tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "What would you do if you could fine-tune an LLM with minimal compute cost?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not provide any information about what one would do if they could fine-tune an LLM with minimal compute cost.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 33,
+  "supported": 26,
+  "contradicted": 0,
+  "not_found": 7,
+  "judge_errors": 0,
+  "faithfulness": 0.7878787878787878,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 11,
+  "numbers_traced": 9,
+  "number_traceability": 0.8181818181818182,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

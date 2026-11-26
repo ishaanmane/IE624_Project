@@ -1,0 +1,259 @@
+{
+  "doc_id": "paper-qlora",
+  "category": "paper",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLORA enables training a 65B model on one 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA enables training a 65B model on a single 48GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses 4-bit NormalFloat.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P20",
+        "P23",
+        "P24"
+      ],
+      "reason": "The article states that QLORA uses 4-bit NormalFloat.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA saves 0.37 bits per parameter through double quantization.",
+      "label": "supported",
+      "paragraphs": [
+        "P26"
+      ],
+      "reason": "The article states that double quantization saves an average of about 0.37 bits per parameter.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit weights save 0.37 bits per parameter.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P26"
+      ],
+      "reason": "The article states that double quantization saves 0.37 bits per parameter, not 4-bit weights.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gradients pass through a frozen 4-bit model into LoRA adapters.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P18",
+        "P26"
+      ],
+      "reason": "The article states that gradients pass through a frozen 4-bit model into LoRA adapters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gradients flow to LoRA adapters while keeping full 16-bit performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA maintains full 16-bit performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B achieves 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P11",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that GPT-4 evaluations show moderate agreement with human judgments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Model evaluations using GPT-4 show only moderate agreement with human judgments.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention weak human match.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Benchmarks show weak human match.",
+      "label": "supported",
+      "paragraphs": [
+        "P26",
+        "P27"
+      ],
+      "reason": "The article states that QLORA uses paged optimizers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses paged optimizers.",
+      "label": "supported",
+      "paragraphs": [
+        "P26",
+        "P27"
+      ],
+      "reason": "The article states that paged optimizers reduce memory spikes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Paged optimizers reduce memory spikes.",
+      "label": "supported",
+      "paragraphs": [
+        "P26",
+        "P27"
+      ],
+      "reason": "The article states that paged optimizers manage memory during training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Paged optimizers manage memory during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA enables fine-tuning of large models on single GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables fine-tuning of large models on single GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA uses quantized weights and LoRA adapters to maintain high performance with minimal memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses quantized weights and LoRA adapters to maintain high performance with minimal memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA enables efficient fine-tuning of large language models by backpropagating gradients through a frozen 4-bit quantized model into LoRA adapters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables efficient fine-tuning of large language models by backpropagating gradients through a frozen 4-bit quantized model into LoRA adapters.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "QLORA allows training a 65B-parameter model on a single 48GB GPU while maintaining full 16-bit performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P70"
+      ],
+      "reason": "The article states that QLORA allows training a 65B-parameter model on a single 48GB GPU while maintaining full 16-bit performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA uses 4-bit NormalFloat weights and double quantization to reduce memory footprint by 0.37 bits per parameter.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P26"
+      ],
+      "reason": "The article states that QLORA uses 4-bit NormalFloat weights and double quantization to reduce memory footprint by 0.37 bits per parameter.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Paged optimizers help manage memory spikes during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P27"
+      ],
+      "reason": "The article states that Paged Optimizers help manage memory spikes during training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Guanaco 65B achieves 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P66",
+        "P67"
+      ],
+      "reason": "The article states that Guanaco 65B achieves 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Evaluations with GPT-4 show only moderate agreement with human judgments.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P115"
+      ],
+      "reason": "The article states that evaluations with GPT-4 show only moderate agreement with human judgments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Current benchmarks may not fully capture real-world model capabilities.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P69",
+        "P126"
+      ],
+      "reason": "The article states that current benchmarks may not fully capture real-world model capabilities.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 18,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8571428571428571,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 25,
+  "numbers_traced": 25,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

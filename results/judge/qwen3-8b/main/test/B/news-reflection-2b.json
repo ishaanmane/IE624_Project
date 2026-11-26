@@ -1,0 +1,123 @@
+{
+  "doc_id": "news-reflection-2b",
+  "category": "news",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Reflection AI raised $2B in funding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Reflection AI raised $2 billion at an $8 billion valuation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's valuation increased from $545M to $8B, representing a 15x increase.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that the valuation increased from $545 million to $8 billion, a 15x leap.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a platform for massive MoE models, previously only possible in top labs.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that Reflection AI built a platform for massive MoE models, previously only possible in top labs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DeepSeek and Qwen showed a gap, with the risk that China may lead AI standards without action.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that DeepSeek and Qwen are a wake-up call, implying the risk that China may lead AI standards without action.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI released model weights, allowing anyone to use and modify them.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states that Reflection AI will release model weights for public use.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI allows users to own models on private infrastructure for customization, cost optimization, and performance optimization.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that large enterprises want open models to own, customize, and optimize for their infrastructure.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI will launch its first model early next year.",
+      "label": "supported",
+      "paragraphs": [
+        "P16"
+      ],
+      "reason": "The article states that Reflection AI aims to release its first model early next year.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's first model will be trained on tens of trillions of tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P16",
+        "P4"
+      ],
+      "reason": "The article states that Reflection AI is developing frontier-scale models and will release weights for public use.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI is developing frontier-scale models and releasing weights for public use.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P10"
+      ],
+      "reason": "The article states that the $8 billion valuation signals a bold move to build open-source AI on American soil.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's $8B valuation signals a bold move to build open-source AI on American soil.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "contradicted",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 10,
+  "numbers_traced": 10,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

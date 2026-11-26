@@ -1,0 +1,175 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "category": "blog",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "DFlash uses block diffusion to generate entire blocks of draft tokens in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states that DFlash uses block diffusion to generate entire blocks of draft tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 2.29x end-to-end serving speedup on TPU v5p.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "Paragraph P3 explicitly states that DFlash achieved a 2.29x end-to-end serving speedup on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 3.13x average speedup across datasets.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "Paragraph P23 states that the UCSD team observed an average speedup of 3.13x across all datasets.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A block size of K=16 captures over 90% of maximum speedup.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "Paragraph P29 states that a block size of K=16 captures over 90% of the theoretical maximum speedup.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash performs best on structured reasoning tasks like math and coding.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states that DFlash achieves its highest gains in mathematical reasoning, followed by coding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speedup comes from block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 explains that the speedup comes from the shift to block diffusion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash uses block diffusion to generate entire token blocks in one forward pass reducing latency and boosting LLM inference speed.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 states that DFlash achieved a 2.29x speedup and provides specific examples of improved generation times on coding tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show up to 3x faster generation on TPU v5p with Llama-3.1-8B across math and coding tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "Paragraph P1 introduces DFlash as a paradigm shift in LLM inference using block diffusion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Google's DFlash introduces a paradigm shift in LLM inference using block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states that DFlash drafts entire blocks of candidate tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash drafts entire blocks of candidate tokens in a single forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states that DFlash reduces drafting latency to nearly negligible levels.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces drafting latency to near zero.",
+      "label": "supported",
+      "paragraphs": [
+        "P25"
+      ],
+      "reason": "Paragraph P25 states that generation speeds improved by over 3.5x on coding evaluations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves up to 3.5x speedups on structured tasks like math and coding.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 provides the specific numbers: 9.81ms to 3.48ms per token on mbpp.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On TPU v5p with Llama-3.1-8B, DFlash cuts generation time from 9.81ms to just 3.48ms per token on mbpp.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "Paragraph P29 states that scaling K beyond 16 yields diminishing returns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method shows diminishing returns beyond K=16.",
+      "label": "supported",
+      "paragraphs": [
+        "P31"
+      ],
+      "reason": "Paragraph P31 explains that performance drops in conversational tasks due to early accuracy loss.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance drops in conversational tasks due to early accuracy loss.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Task structure impacts speculative decoding efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P32",
+        "P30",
+        "P31"
+      ],
+      "reason": "The article states that predictability of the task (logic-driven fields like math and coding) directly drives speedup, implying a relationship between task structure and speculative decoding's impact.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 16,
+  "supported": 15,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9375,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 18,
+  "numbers_traced": 16,
+  "number_traceability": 0.8888888888888888,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

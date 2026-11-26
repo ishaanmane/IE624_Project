@@ -1,0 +1,198 @@
+{
+  "doc_id": "blog-vllm",
+  "category": "blog",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "vLLM achieves 14x to 24x higher throughput than HuggingFace Transformers.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P5",
+        "P14",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that vLLM achieves 14x to 24x higher throughput than HuggingFace Transformers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Throughput up to 24x faster",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P5",
+        "P14",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that vLLM achieves up to 24x higher throughput than HuggingFace Transformers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LMSYS found 30x higher throughput in a micro-benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that LMSYS found 30x higher throughput in a micro-benchmark using vLLM.",
+      "article_mode": "full"
+    },
+    {
+      "text": "30x faster in micro-benchmarks",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that vLLM achieves 30x higher throughput than an initial HF backend in a micro-benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PagedAttention divides KV cache into blocks. No contiguous memory needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "reason": "The article states that PagedAttention divides KV cache into blocks and does not require contiguous memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PagedAttention splits memory",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about PagedAttention splitting memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Memory waste is under 4%. Memory use is near optimal.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "The article states that memory waste is under 4% and memory use is near optimal.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Memory waste drops to under 4%",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P5",
+        "P14",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that vLLM uses PagedAttention to achieve up to 24x higher throughput than HuggingFace Transformers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM uses PagedAttention to achieve up to 24x higher throughput than HuggingFace Transformers.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that memory waste is reduced to under 4%, enabling efficient batch processing and faster inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Memory waste is reduced to under 4% enabling efficient batch processing and faster inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P18"
+      ],
+      "reason": "The article states that PagedAttention works best for parallel sampling and beam search.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PagedAttention works best for parallel sampling and beam search.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about being designed for specific workloads.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Designed for specific workloads",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P5",
+        "P14",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that vLLM uses PagedAttention to achieve up to 24x higher throughput than HuggingFace Transformers without altering model architecture.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM uses PagedAttention to achieve up to 24x higher throughput than HuggingFace Transformers without altering model architecture.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P10",
+        "P11",
+        "P13"
+      ],
+      "reason": "The article states that PagedAttention divides the KV cache into blocks that don’t require contiguous memory, reducing memory waste to under 4%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PagedAttention divides the KV cache into blocks that don’t require contiguous memory, reducing memory waste to under 4%.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P14"
+      ],
+      "reason": "The article states that the performance gains are significant—up to 14x to 24x over HuggingFace and 2.2x to 2.5x over Text Generation Inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The performance gains are significant—up to 14x to 24x over HuggingFace and 2.2x to 2.5x over Text Generation Inference.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "PagedAttention isn’t a universal solution for all workloads.",
+      "label": "not_found",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5', "
+      ],
+      "reason": "The article does not mention anything about PagedAttention not being a universal solution for all workloads.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 16,
+  "supported": 12,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.75,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 17,
+  "numbers_traced": 17,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

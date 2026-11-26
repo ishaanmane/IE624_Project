@@ -3,8 +3,8 @@
   "title": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Vishwas",
   "key_points": [
     {
       "text": "ReAct is a novel paradigm that synergizes reasoning and acting in large language models for diverse tasks, improving performance over baselines.",
@@ -31,9 +31,8 @@
       ]
     },
     {
-      "text": "ReAct outperforms chain-of-thought (CoT) reasoning on Fever but slightly lags behind on HotpotQA due to hallucination issues in CoT.",
+      "text": "ReAct outperforms chain-of-thought on FEVER (60.9 vs 56.3) but slightly lags it on HotpotQA (27.4 vs 29.4). Hallucination is the main failure mode of chain-of-thought (56% of its failures), while ReAct stays grounded in retrieved facts.",
       "paragraphs": [
-        "P10",
         "P36",
         "P37"
       ]
@@ -45,5 +44,18 @@
         "P58"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 3,
+        "severity": "major",
+        "note": "old KP3 said ReAct lags 'due to hallucination issues in CoT' (wrong causal link)",
+        "before": "ReAct outperforms chain-of-thought (CoT) reasoning on Fever but slightly lags behind on HotpotQA due to hallucination issues in CoT.",
+        "after": "ReAct outperforms chain-of-thought on FEVER (60.9 vs 56.3) but slightly lags it on HotpotQA (27.4 vs 29.4). Hallucination is the main failure mode of chain-of-thought (56% of its failures), while ReAct stays grounded in retrieved facts."
+      }
+    ],
+    "result": "corrected"
+  }
 }

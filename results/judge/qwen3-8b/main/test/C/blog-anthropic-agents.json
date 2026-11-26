@@ -1,0 +1,162 @@
+{
+  "doc_id": "blog-anthropic-agents",
+  "category": "blog",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "The most effective AI agent implementations use simple, composable patterns rather than complex frameworks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P47",
+        "P48",
+        "P51"
+      ],
+      "reason": "The article states that the most successful implementations weren't using complex frameworks or specialized libraries, but were building with simple, composable patterns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents are typically implemented as simple loops where an LLM uses tools and receives feedback from the environment to adjust its actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can solve real GitHub issues in the SWE-bench Verified benchmark using only a pull request description.",
+      "label": "supported",
+      "paragraphs": [
+        "P48",
+        "P58"
+      ],
+      "reason": "The article states that agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents work by choosing tools and learning from feedback.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop, which implies they learn from feedback.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents use simple loops and tool selection to solve real GitHub issues.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop, which implies they use simple loops and tool selection.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents don't rely on complex frameworks.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop, which implies they use simple loops where large language models pick tools and adjust.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They use simple loops where large language models pick tools and adjust actions based on feedback.",
+      "label": "supported",
+      "paragraphs": [
+        "P48",
+        "P58"
+      ],
+      "reason": "The article states that agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They can solve real GitHub issues using only a pull request description.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P47",
+        "P48",
+        "P51"
+      ],
+      "reason": "The article states that the most successful implementations weren't using complex frameworks or specialized libraries, but were building with simple, composable patterns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The power lies in composable patterns, not heavy architectures.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop, which implies they dynamically choose tools to execute tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "These agents dynamically choose tools to execute tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop, which implies they don't follow fixed code paths.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They don't follow fixed code paths.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41"
+      ],
+      "reason": "The article states that agents are typically just LLMs using tools based on environmental feedback in a loop, which implies they learn from environment feedback.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Instead they learn from environment feedback.",
+      "label": "supported",
+      "paragraphs": [
+        "P48",
+        "P58"
+      ],
+      "reason": "The article states that agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone, which implies this approach enables real-world problem.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This approach enables real-world problem solving.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 13,
+  "supported": 12,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9230769230769231,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

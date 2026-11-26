@@ -1,0 +1,166 @@
+{
+  "doc_id": "news-arcee-trinity",
+  "category": "news",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee AI's Open Model is a U.S. startup's open AI model that rivals Meta's largest model.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ],
+      "reason": "The article states that Arcee AI's model Trinity is among the largest open source foundation models ever trained and released by a U.S. company, and it compares to Meta’s Llama 4 Maverick 400B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity has 400B parameters and is one of the largest open-source models from a U.S. company.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states that Trinity has 400B parameters and is among the largest open source foundation models ever trained and released by a U.S. company.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is a 400B-parameter model.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states that Trinity has 400B parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee started by customizing Llama and Mistral through post-training.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states that Arcee was initially doing post-training on existing models like Llama and Mistral to make them better for clients.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity was built from existing models.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states that Arcee started by taking existing models like Llama, Mistral, and Qwen and post-training them for specific use cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity performs at least as well as Llama 4 Maverick in coding, math, common sense, knowledge, and reasoning.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that Trinity is not a true SOTA competitor yet because it currently supports only text, implying it does not match Meta in skills.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity matches Meta in skills.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that Trinity currently supports only text and is not a true SOTA competitor yet.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity supports only text and lacks vision or speech capabilities.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article states that Trinity Mini has 26B parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Mini has 26B parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article explicitly states that Trinity Nano has 6B parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Nano has 6B parameters.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P21"
+      ],
+      "reason": "The article states that Trinity Large Preview is a lightly post-trained instruct model, and Trinity Large Base is the base model without post-training, implying it does not have 400B parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large has 400B parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P21"
+      ],
+      "reason": "The article states that Arcee offers Trinity Mini, Nano, and Large models as part of its scalable series.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee offers a scalable model series with Trinity Mini, Nano, and Large.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article explicitly states that Arcee aims to give the U.S. a permanently open frontier-grade AI model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee aims to give the U.S. a permanently open frontier-grade AI model.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that Trinity supports only text.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity supports only text.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that Trinity currently supports only text and lacks vision or speech capabilities.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity lacks vision or speech capabilities.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 15,
+  "supported": 12,
+  "contradicted": 2,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.8,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.5,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 14,
+  "numbers_traced": 14,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

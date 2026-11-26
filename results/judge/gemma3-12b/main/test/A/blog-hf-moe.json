@@ -1,0 +1,380 @@
+{
+  "doc_id": "blog-hf-moe",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "MoEs replace dense layers with sparse ones.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P8",
+        "P10",
+        "P32",
+        "P34"
+      ],
+      "reason": "The article states that MoEs replace FFN layers with sparse layers (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "A gate network routes each token to one or more experts based on learned parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article explicitly describes a gate network that determines which tokens are sent to which expert (P8, P9, P21, P22, P23).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Sparse Layers Replace Dense",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "This is a restatement of claim 0 and not explicitly stated.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Equivalence to a 12B model with 47B VRAM needs.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that a MoE with 47B parameters has the inference speed of a 12B model (P11, P32).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faster Inference",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P10",
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that MoEs have faster inference compared to dense models (P4, P10, P11, P32).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reduces router computation.",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "Switch Transformers reduces router computation (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Halves per-expert batch sizes.",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "Switch Transformers halves per-expert batch sizes (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Cuts communication costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "Switch Transformers cuts communication costs (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers",
+      "label": "supported",
+      "paragraphs": [
+        "P33",
+        "P34",
+        "P35",
+        "P37",
+        "P38"
+      ],
+      "reason": "The article discusses Switch Transformers and their features (P33, P34, P35, P37, P38).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reduces router computation",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "Switch Transformers reduces router computation (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Halves per-expert batch sizes",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "Switch Transformers halves per-expert batch sizes (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Cuts communication costs",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "Switch Transformers cuts communication costs (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs excel on knowledge tasks like TriviaQA.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that MoEs perform well on knowledge-heavy tasks like TriviaQA (P51).",
+      "article_mode": "full"
+    },
+    {
+      "text": "They underperform on reasoning tasks like SuperGLUE.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that MoEs underperform on reasoning tasks like SuperGLUE (P51).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Task Performance Varies",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article discusses the varying task performance of MoEs (P51).",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs are more prone to overfitting.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P53",
+        "P51",
+        "P52",
+        "P55"
+      ],
+      "reason": "The article states that sparse models are more prone to overfitting and that higher regularization (e.g., dropout) can be explored.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Stronger regularization like higher dropout is needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P53"
+      ],
+      "reason": "The article mentions exploring higher regularization, specifically dropout, for sparse models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Overfitting Risk",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P51",
+        "P52",
+        "P53",
+        "P55"
+      ],
+      "reason": "The article discusses the overfitting dynamics of MoEs and suggests higher regularization as a solution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs balance speed and capacity.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that MoEs balance speed and capacity. It mentions faster inference but doesn't directly link it to capacity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Source in the description.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "There is no mention of a source in the description.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Takeaway",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not contain a takeaway section.",
+      "article_mode": "full"
+    },
+    {
+      "text": "How MoE Models Work #Shorts",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention 'How MoE Models Work #Shorts'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Discover how Mixture of Experts models work and why they're changing AI.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not contain the phrase 'Learn about their structure, training, and real-world performance differences across tasks.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Learn about their structure, training, and real-world performance differences across tasks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not contain the phrase 'Did you know AI can be smarter without being bigger？'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know AI can be smarter without being bigger？",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ],
+      "reason": "The article explains that MoEs replace FFN layers with experts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs split models into experts.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ],
+      "reason": "The article describes how tokens are sent to experts via a gate network.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Each token picks one or more experts.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P24"
+      ],
+      "reason": "The article states that a token can be sent to more than one expert and explores the decision of routing tokens to experts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance varies by task.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article mentions that performance varies by task, specifically noting better performance on knowledge-heavy tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Overfitting is a risk too.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P51",
+        "P52",
+        "P53"
+      ],
+      "reason": "The article discusses overfitting as a risk and mentions techniques to mitigate it.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixture of Experts (MoEs) are reshaping large language model design.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not contain the phrase 'Mixture of Experts (MoEs) are reshaping large language model design.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "They replace dense layers with sparse expert networks routed by a gate.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ],
+      "reason": "Paragraphs P8 and P9 describe replacing FFN layers with MoE layers composed of experts and a gate network.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This allows models to achieve dense-model-level performance with far less VRAM.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P11"
+      ],
+      "reason": "Paragraph P11 states that MoEs require high VRAM, not less. It specifically mentions needing enough VRAM to hold a dense 47B parameter model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For example, Mixtral 8x7B matches a 12B dense model's speed while using only 47B VRAM due to shared parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P32"
+      ],
+      "reason": "Paragraph P11 explains that Mixtral 8x7B requires the VRAM of a 47B parameter model. Paragraph P32 further clarifies how shared computations contribute to faster inference despite the large parameter-",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance peaks on knowledge tasks like TriviaQA but drops on reasoning tasks like SuperGLUE.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "This shows MoEs are not universally superior.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "They also face overfitting risks requiring stronger regularization.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "While efficient, MoEs introduce tradeoffs in task suitability and stability.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "How do you balance model efficiency with task-specific performance in real-world applications?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 38,
+  "supported": 23,
+  "contradicted": 2,
+  "not_found": 13,
+  "judge_errors": 0,
+  "faithfulness": 0.6052631578947368,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 5,
+  "numbers_traced": 5,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

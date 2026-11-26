@@ -1,0 +1,239 @@
+{
+  "doc_id": "blog-google-specdec",
+  "category": "blog",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Speculative decoding allows AI to answer faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5",
+        "P11",
+        "P12"
+      ],
+      "reason": "P2 states speculative decoding is effective for faster and cheaper inference without compromising quality. P4 and P5 confirm this and mention speed-ups while maintaining quality. P11 and P12 further  ",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can answer faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "reason": "P2 states speculative decoding is effective for faster and cheaper inference without compromising quality. P4 and P5 confirm this.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Modern hardware has more compute than memory bandwidth.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "P13 explicitly states that modern hardware has more compute than memory bandwidth.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Hardware speed advantage is due to modern hardware having more compute than memory bandwidth.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "reason": "P13 describes the hardware situation and P14 explains how this relates to the speed advantage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative sampling generates tokens from a probability distribution that matches standard decoding output.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20"
+      ],
+      "reason": "P19 states speculative sampling guarantees an identical output distribution. P20 reiterates that speculative decoding generates samples from the same probability distribution as standard decoding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A 60M model guesses tokens for an 11B T5-XXL model.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "P22 explicitly mentions using a smaller 60M parameter T5-small model as the guessing mechanism for an 11B parameter T5-XXL model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Using a 60M model to guess tokens for an 11B T5-XXL model gives ~3x speed improvement.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "P22 states that using a smaller 60M model gives ~3x improvement in speed when used with an 11B T5-XXL model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In translation and summarization, inference speed improves by 2x to 3x.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "P5 mentions improvements of ~2x–3x in translation and summarization tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding improves speed by 2x–3x in translation and summarization tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P23",
+        "P24"
+      ],
+      "reason": "P5 states that speculative decoding has been adopted throughout the industry. P23 highlights ongoing development and innovation. P24 emphasizes the need for more efficient inference and suggests new, ",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding is still an evolving technique.",
+      "label": "supported",
+      "paragraphs": [
+        "P23",
+        "P24"
+      ],
+      "reason": "P23 mentions numerous techniques and applications, indicating ongoing exploration. P24 explicitly states that additional ideas are needed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The full potential of speculative decoding is being explored in research.",
+      "label": "supported",
+      "paragraphs": [
+        "P23",
+        "P24"
+      ],
+      "reason": "P23 highlights the wide adoption and diverse applications of speculative decoding. P24 looks forward to seeing additional ideas.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding offers faster AI without quality loss.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "reason": "P2 states speculative decoding is effective for faster and cheaper inference without compromising quality. P4 and P5 confirm this.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding speeds up large language model inference without quality loss.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P20",
+        "P21"
+      ],
+      "reason": "P4 and P5 describe the benefits of speculative decoding. P20 and P21 explain how it speeds up inference while maintaining quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding uses small models to predict tokens while maintaining accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "P22 explicitly states that smaller models are used as the guessing mechanism in speculative decoding to maintain accuracy.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding maintains the same output as standard decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P20",
+        "P21"
+      ],
+      "reason": "P17 and P20 guarantee identical outputs. P21 reiterates that speculative decoding maintains an identical distribution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding leverages hardware limitations where compute exceeds memory bandwidth.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses hardware limitations (P13, P14) but does not state that speculative decoding leverages these limitations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding generates multiple tokens in parallel due to hardware limitations.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P21"
+      ],
+      "reason": "P4 states that the algorithm speeds up generation from autoregressive models by computing several tokens in parallel. P21 explicitly states that speculative decoding allows for efficient calculation '",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding achieves up to 3x speed improvements on models like T5-XXL.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "P22 states that when applying speculative decoding to accelerate an 11B parameter T5-XXL model for a translation task, using a smaller 60M parameter T5-small as the guessing mechanism, they get ~3x in",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding maintains identical output distributions to standard decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P17",
+        "P19",
+        "P21"
+      ],
+      "reason": "P4 states that the method guarantees an identical output distribution. P17 and P19 explicitly state that speculative execution and speculative sampling guarantee identical outputs. P21 reiterates this",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding shows strong performance in translation and summarization tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "P5 states that they demonstrated the efficacy of this approach through application to translation and summarization tasks, where they saw ~2x–3x improvements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding offers a scalable path to faster AI inference.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses efficiency gains but does not explicitly state that speculative decoding offers a 'scalable path' to faster AI inference.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 19,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.9047619047619048,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 17,
+  "numbers_traced": 17,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

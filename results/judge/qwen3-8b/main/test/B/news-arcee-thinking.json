@@ -1,0 +1,144 @@
+{
+  "doc_id": "news-arcee-thinking",
+  "category": "news",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee's models can be downloaded for on-premises training or used via a cloud-hosted API.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that companies can download the model, train it to their own needs, and use it on premises. Companies can also use Arcee’s cloud-hosted version, accessible via API.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking performs comparably to top open-source models in benchmark tests.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity Large Thinking is comparable to some of the other top open source models, according to the benchmark results it shared with TechCrunch.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity matches top models",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity Large Thinking is comparable to some of the other top open source models, according to the benchmark results it shared with TechCrunch.",
+      "article_mode": "full"
+    },
+    {
+      "text": "OpenRouter reports Trinity is one of the top models used with OpenClaw.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that McQuade proudly points to data from OpenRouter that says it has become one of the top models used with OpenClaw.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are released under the Apache 2.0 license.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article states that all of Arcee’s Trinity models are released under the gold standard for OS licenses, Apache 2.0.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models do not outperform leading closed-source models from Anthropic or OpenAI.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that while Arcee’s models are not outperforming the closed source models from the big labs like Anthropic or OpenAI, they’re not being held hostage by the whims of those giants, 100",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's Trinity Large Thinking model matches top open-source benchmarks and runs on-premises or via cloud API.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8"
+      ],
+      "reason": "The article states that Arcee's models can be downloaded for on-premises training or used via a cloud-hosted API, and that Trinity Large Thinking is comparable to some of the other top open source.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are designed to reduce reliance on Chinese AI models.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about Arcee building small powerful models. It mentions that Arcee built a massive, 400B-parameter open source LLM.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee builds small powerful models",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about transparency and security without sacrificing performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are designed for transparency and security without sacrificing performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states that Arcee wants to give U.S. and Western companies a model that gives them no reason to use a Chinese-based one.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee is building open-source AI models that empower U.S. and Western companies to avoid reliance on Chinese-based AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P7"
+      ],
+      "reason": "The article states that all of Arcee’s Trinity models are released under the gold standard for OS licenses, Apache 2.0, and that OpenRouter reports it has become one of the top models used with OpenCl",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are licensed under Apache 2.0 and used widely with OpenClaw.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that companies can download the model, train it to their own needs, and use it on premises. Companies can also use Arcee’s cloud-hosted version, accessible via API.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are available on-premises or via cloud.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 13,
+  "supported": 10,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.7692307692307693,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 5,
+  "numbers_traced": 5,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,256 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "category": "blog",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A new method cuts inference time by 3x on TPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23",
+        "P25",
+        "P27",
+        "P30"
+      ],
+      "reason": "The article states that DFlash achieves an average 3.13x increase in tokens per second on TPU v5p, with peak speedups reaching nearly 6x for complex math tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash replaces token-by-token drafting with block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash replaces the sequential process with a block diffusion mechanism, generating an entire block of tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash generates entire blocks in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash generates an entire block of draft tokens in a single forward pass, shifting from O(K) to O(1) complexity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On average, DFlash achieves 3.13x speedup in tokens per second.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23"
+      ],
+      "reason": "The article states that the UCSD team achieved an average 3.13x increase in tokens per second on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Generation time drops from 9.81ms to than 3.48ms—2.83x faster.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that DFlash compressed the generation time from 9.81ms per token down to 3.48ms, a 2.83x improvement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash beats EAGLE-3 with a 2.29x end-to-end serving speedup.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article states that scaling K from 16 all the way to 128 would likely net less than one additional accepted token per step, indicating performance plateaus beyond a point.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Beyond a point, larger blocks don’t help. Performance plateaus.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23",
+        "P25",
+        "P27"
+      ],
+      "reason": "The article states that DFlash achieves significant speedups on TPUs, with peak speedups reaching nearly 6x for complex math tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Block diffusion speeds up AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash generates an entire block of draft tokens in a single forward pass, shifting from O(K) to O(1) complexity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash uses block diffusion to generate entire token blocks in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23"
+      ],
+      "reason": "The article states that DFlash achieves peak speedups reaching nearly 6x for complex math tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves up to 6x speedups on complex tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that DFlash compressed the generation time from 9.81ms per token down to 3.48ms, a 2.83x improvement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces generation time by over 2.8x on coding benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23",
+        "P25",
+        "P27"
+      ],
+      "reason": "The article states that DFlash achieves significant speedups on TPUs, with peak speedups reaching nearly 6x for complex math tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash enables faster, more efficient LLM inference on Google TPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P4",
+        "P18",
+        "P20"
+      ],
+      "reason": "The article states that DFlash is a superior diffusion-style speculative decoding method and has been implemented on Google TPUs, redefining how large language models generate text.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Google's new DFlash system redefines how large language models generate text.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash replaces the sequential process with a block diffusion mechanism, generating an entire block of tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash replaces slow sequential drafting with block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash generates an entire block of draft tokens in a single forward pass, shifting from O(K) to O(1) complexity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash generates entire token blocks in one forward pass.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "DFlash cuts latency and boosts throughput significantly.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P20",
+        "P21",
+        "P23",
+        "P25"
+      ],
+      "reason": "The article states that DFlash achieves significant speedups and reduces latency, with examples of 3.13x average speedup and up to 6x for complex math tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On TPU v5p, DFlash achieves a 3.13x speedup with peaks near 6x for complex math tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article explicitly states that DFlash achieves a 3.13x increase in tokens per second on TPU v5p, with peak speedups reaching nearly 6x for complex math tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In head-to-head tests, DFlash outperforms EAGLE-3 by 2.29x.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that DFlash achieved a 2.29x end-to-end serving speedup compared to EAGLE-3 on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces coding task time from 9.81ms to 3.48ms—2.83x faster.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that DFlash compressed the generation time from 9.81ms per token down to 3.48ms, a 2.83x improvement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The verification cost stabilizes at high sequence lengths.",
+      "label": "supported",
+      "paragraphs": [
+        "P27"
+      ],
+      "reason": "The article states that the cost of verifying 1024 tokens is almost identical to the cost of verifying just 16 tokens on TPU v5p, indicating that verification cost stabilizes at high sequence lengths.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Larger blocks don't improve performance and may cause inefficiency.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article contradicts this claim by stating that increasing block size beyond K=16 yields diminishing returns and may not improve performance significantly.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Optimization must balance block size with actual gains.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 22,
+  "supported": 19,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8636363636363636,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 17,
+  "numbers_traced": 17,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

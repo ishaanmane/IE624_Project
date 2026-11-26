@@ -1,0 +1,146 @@
+{
+  "doc_id": "paper-qlora",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLORA runs a 65B-parameter model on a single 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P50"
+      ],
+      "reason": "The article states that QLORA reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA matches full 16-bit performance when running a 65B-parameter model on a single 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P50"
+      ],
+      "reason": "The article states that QLORA outperforms all previous openly released models on the Vicuna benchmark, reaching 99.3% of the performance level of ChatGPT while only requiring 24 hours of finetuning on",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA freezes the base model and updates only small LoRA adapters for fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P7",
+        "P18",
+        "P19"
+      ],
+      "reason": "The article states that QLORA backpropagates gradients through a frozen, 4-bit quantized pretrained language model into Low Rank Adapters (LoRA).",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco 65B reaches 99.3% of ChatGPT's performance in just 24 hours.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P35",
+        "P47",
+        "P50"
+      ],
+      "reason": "The article states that QLORA outperforms all previous openly released models on the Vicuna benchmark, reaching 99.3% of the performance level of ChatGPT while only requiring 24 hours of finetuning on",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco 33B uses 21 GB of memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P11"
+      ],
+      "reason": "The article states that Guanaco 33B uses 21 GB of memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco 33B outperforms Vicuna 13B by three percentage points.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P11"
+      ],
+      "reason": "The article states that Guanaco 33B provides a three percentage points of improvement over Vicuna 13B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The paper does not confirm full 16-bit performance on 33B and 65B models due to high costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P124"
+      ],
+      "reason": "The article states that due to the immense resource costs, they leave this study to future work.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables training a 65B-parameter model on a single 48GB GPU with performance matching full 16-bit models.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P7",
+        "P18",
+        "P19"
+      ],
+      "reason": "The article states that QLORA introduces a number of innovations to save memory without sacrificing performance, including 4-bit NormalFloat (NF4), Double Quantization, and Paged Optimizers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA allows efficient fine-tuning of large language models using low-precision quantization and LoRA adapters.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P7",
+        "P18",
+        "P19"
+      ],
+      "reason": "The article states that QLORA enables training of large language models on consumer-grade hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables training on consumer-grade hardware.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 33,
+  "numbers_traced": 33,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

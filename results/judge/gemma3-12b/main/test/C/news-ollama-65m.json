@@ -1,0 +1,195 @@
+{
+  "doc_id": "news-ollama-65m",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ollama helps developers run open-weight AI models on their PCs in minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama 'helps devs run open-weight AI models on their PCs, getting them up and running in minutes.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Over 8.9 million developers use it monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is 'used by over 8.9 million developers every month'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adoption is in 85% of Fortune 500 companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that adoption is in '85% of the Fortune 500'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama offers a neocloud with tiered subscriptions.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that developers can use Ollama to access larger models via its neocloud with subscription tiers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Billing is by GPU time, not tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that billing is based on 'GPU time, not token limits.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Access to large AI models is offered by Ollama.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that Ollama helps developers access 'larger, more complex ones' hosted on its neocloud.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Companies with high inference costs are moving to open-weight models due to cost and scalability concerns.",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article quotes Fenton as saying companies with high inference expenses have a 'vital existential project’ pushing them to move ‘to open-weight models.’",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users have criticized Ollama’s cloud service for shifting focus from its free, open-source desktop tool.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that some users complained that the cloud business was 'drawing attention away from its beloved free project.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "This criticism is called 'Enshittification'.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article explicitly mentions the criticism being referred to as 'Enshittification.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama serves developers.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article describes Ollama as a tool for developers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama's free desktop tool is growing fast.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that the free desktop tool is growing fast. It states the company is growing rapidly overall.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Its cloud service now dominates.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that the cloud service now dominates. It mentions criticism about the cloud service drawing attention away from the free project.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Critics call it enshittification.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article explicitly mentions critics calling it 'enshittification.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "It allows developers to run large AI models on their PCs quickly with open-weight models.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P4"
+      ],
+      "reason": "Combines information from P3 (running models on PCs) and P4 (accessing larger models).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adoption is driven by cost concerns, especially in companies facing high inference expenses.",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article quotes Fenton as saying adoption is driven by cost concerns in companies facing high inference expenses.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Many firms are shifting to open-weight models for scalability and reduced costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "Paragraph P12 states that companies with high inference expenses have a 'vital existential project' pushing them to move 'to open-weight models.' Paragraph P13 confirms this trend bodes well for Ollam",
+      "article_mode": "full"
+    },
+    {
+      "text": "The tool's free desktop version remains popular but its cloud service now takes center stage.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "The article states that the free desktop version remains unchanged (P17). It does not state that the cloud service takes center stage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Critics argue this shift reflects 'enshittification'—when a free tool becomes dependent on paid services.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "Paragraph P15 explicitly mentions complaints about Ollama's cloud business drawing attention away from its free project and cites 'Enshittification'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "As AI tools evolve, the balance between openness and monetization becomes critical.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses the tension between open source and monetization but does not explicitly state that this balance is 'critical'.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 15,
+  "contradicted": 1,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.7894736842105263,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 7,
+  "numbers_traced": 7,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

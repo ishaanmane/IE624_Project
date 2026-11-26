@@ -3,8 +3,8 @@
   "title": "Building effective AI agents",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Ishaan",
   "key_points": [
     {
       "text": "The article introduces agentic systems as a framework for building effective LLM agents, emphasizing simplicity and composable patterns over complex frameworks.",
@@ -22,19 +22,13 @@
       ]
     },
     {
-      "text": "The article highlights that agents can solve real GitHub issues in the SWE-bench Verified benchmark based on pull request descriptions alone, demonstrating their effectiveness in coding tasks.",
+      "text": "The post describes five workflow patterns: prompt chaining, routing, parallelization, orchestrator-workers and evaluator-optimizer.",
       "paragraphs": [
-        "P48",
-        "P49",
-        "P50",
-        "P51",
-        "P52",
-        "P53",
-        "P54",
-        "P55",
-        "P56",
-        "P57",
-        "P58"
+        "P17",
+        "P21",
+        "P25",
+        "P32",
+        "P36"
       ]
     },
     {
@@ -53,5 +47,18 @@
         "P43"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 2,
+        "severity": "minor",
+        "note": "old KP2 (SWE-bench line from the appendix, 11 cites) was a side detail. The five patterns are the core content",
+        "before": "The article highlights that agents can solve real GitHub issues in the SWE-bench Verified benchmark based on pull request descriptions alone, demonstrating their effectiveness in coding tasks.",
+        "after": "The post describes five workflow patterns: prompt chaining, routing, parallelization, orchestrator-workers and evaluator-optimizer."
+      }
+    ],
+    "result": "corrected"
+  }
 }

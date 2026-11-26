@@ -1,0 +1,291 @@
+{
+  "doc_id": "news-river-ai",
+  "category": "news",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "River AI is building personal AI with user control.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P10",
+        "P13"
+      ],
+      "reason": "The article states that River AI's long-term goal is to develop personal AI systems capable of adapting to user preferences, and mentions that the company is building a custom system-on-chip with anML",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can be truly personal.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article states that River AI's long-term goal is to develop personal AI systems capable of adapting to user preferences, which implies that AI can be truly personal.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI uses LoRA to add small neurons to open-source models.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that River AI uses LoRA to add small neurons to open-source models, and describes the method as extending the model with additional artificial neurons.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA method is used by River AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that River AI uses LoRA, which is a method of adding small neurons to open-source models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models can be up to 4x more cost-efficient than proprietary AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that models customized using River API can be up to four times more cost-efficient than proprietary alternatives.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4x cost efficiency is achieved by River AI models.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River AI models can be up to four times more cost-efficient than proprietary alternatives, which matches the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customization takes just 15 to 20 minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River API enables users to customize a model in 15 to 20 minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Infrastructure setup is automated for customization.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI plans to develop a custom system-on-chip with an onboard machine learning accelerator.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI is building a custom chip with an ML accelerator.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI plans to offer a compiler that will automatically turn customer LLMs built using PyTorch into a form that can run efficiently on its silicon.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The custom chip runs PyTorch models efficiently on hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI is building a custom system-on-chip with an onboard machine learning accelerator.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Onboard ML accelerator is part of River AI's hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI plans to offer a compiler that will automatically turn customer LLMs built using PyTorch into a form that can run efficiently on its silicon.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PyTorch model support is available on River AI's hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI plans to offer a compiler that will automatically turn customer LLMs built using PyTorch into a form that can run efficiently on its silicon.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Efficient hardware execution is achieved by River AI's system.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI plans to offer a compiler that will automatically turn customer LLMs built using PyTorch into a form that can run efficiently on its silicon.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Personal AI is coming.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article states that River AI's long-term goal is to develop personal AI systems capable of adapting to user preferences, which implies that personalized AI is coming.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Personalized AI can be achieved in 20 minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River API enables users to customize a model in 15 to 20 minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI raises $1.1B for personalized enterprise AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that River AI raised $1.1B for personalized enterprise AI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Custom models can be created in minutes with up to 4x cost savings.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that models can be customized in 15 to 20 minutes and are up to four times more cost-efficient than proprietary alternatives.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Hardware and software innovation is driving next-gen AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article mentions hardware and software innovation, including a custom system-on-chip with an onboard machine learning accelerator.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customize AI in 15-20 minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River AI enables users to customize a model in 15 to 20 minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Up to 4x cost-efficient vs proprietary models.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that models customized using its service can be up to four times more cost-efficient than proprietary alternatives.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Hardware + software innovation is underway.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article mentions hardware and software innovation, including a custom system-on-chip with an onboard machine learning accelerator.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI has raised $1.1B to build personalized AI solutions for enterprises using LoRA to fine-tune open-source models without full retraining.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that River AI raised $1.1B to build personalized AI solutions for enterprises using LoRA to fine-tune open-source models without full retraining.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Their API enables rapid customization—just 15 to 20 minutes—with automated infrastructure setup reducing manual work.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that River AI enables rapid customization—just 15 to 20 minutes—with automated infrastructure setup reducing manual work.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models can be up to four times more cost-efficient than traditional proprietary AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article mentions a custom system-on-chip with an onboard ML accelerator and a PyTorch compiler for efficient model execution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River is also developing a custom chip with an onboard ML accelerator and PyTorch compiler for efficient model execution.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article indicates a shift from software-only to integrated hardware-software AI through the development of a custom system-on-chip.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A clear shift from software-only to integrated hardware-software AI is shown by River AI.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about personalization being limited in current systems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Personalization remains limited in current systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article states that River AI is developing a custom chip with an onboard ML accelerator and a PyTorch compiler for efficient model execution, indicating a roadmap extending beyond software into专用的",
+      "article_mode": "full"
+    },
+    {
+      "text": "The roadmap extends beyond software into dedicated hardware for personal AI.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 26,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.9285714285714286,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 15,
+  "numbers_traced": 11,
+  "number_traceability": 0.7333333333333333,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

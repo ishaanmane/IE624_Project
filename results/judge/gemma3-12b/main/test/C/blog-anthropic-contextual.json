@@ -1,0 +1,210 @@
+{
+  "doc_id": "blog-anthropic-contextual",
+  "category": "blog",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "AI often misses relevant answers.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses retrieval failures but doesn't state that AI often misses relevant answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Retrieval failure rates fall from 5.7% to 3.7% with contextual embeddings.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states: \"Contextual Embeddings reduced the top-20-chunk retrieval failure rate by 35% (5.7% → 3.7%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Failure drops to 3.7%",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states: \"Contextual Embeddings reduced the top-20-chunk retrieval failure rate by 35% (5.7% → 3.7%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "3.7%",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states: \"Contextual Embeddings reduced the top-20-chunk retrieval failure rate by 35% (5.7% → 3.7%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Combining with Contextual BM25 reduces failure to 2.9%.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states: \"Combining Contextual Embeddings and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 49% (5.7% → 2.9%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Failure drops to 2.9%",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states: \"Combining Contextual Embeddings and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 49% (5.7% → 2.9%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "2.9%",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states: \"Combining Contextual Embeddings and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 49% (5.7% → 2.9%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "With reranking, failure drops to 1.9%. That's a 67% reduction from original 5.7%.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "Paragraph P40 states: \"Specifically, we found that Reranked Contextual Embedding and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 67% (5.7% → 1.9%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Failure drops to 1.9%",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "Paragraph P40 states: \"Specifically, we found that Reranked Contextual Embedding and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 67% (5.7% → 1.9%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "1.9%",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "Paragraph P40 states: \"Specifically, we found that Reranked Contextual Embedding and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 67% (5.7% → 1.9%)\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Using 20 chunks is optimal in our tests. Too many can distract the model.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "Paragraph P33 mentions experimenting with different numbers of chunks and states that using 20 was the most performant.",
+      "article_mode": "full"
+    },
+    {
+      "text": "20 chunks is best",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "Paragraph P33 mentions experimenting with different numbers of chunks and states that using 20 was the most performant.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Smarter chunking improves retrieval.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses chunk boundaries but doesn't explicitly state that smarter chunking improves retrieval.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI systems are evolving to retrieve relevant information more accurately.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article describes improvements in retrieval accuracy but does not state that AI systems are evolving to retrieve information more accurately.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual retrieval adds concise explanations to each text chunk before embedding, improving precision.",
+      "label": "supported",
+      "paragraphs": [
+        "P21"
+      ],
+      "reason": "Paragraph P21 states: \"Contextual Retrieval solves this problem by prepending chunk-specific explanatory context to each chunk before embedding (“Contextual Embeddings”) and creating the BM25 index (“",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method reduces retrieval failure rates from 5.7% to 3.7% with Contextual Embeddings.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states that Contextual Embeddings reduced the top-20-chunk retrieval failure rate by 35%, which translates to a change from 5.7% to 3.7%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "When combined with Contextual BM25, the rate drops to 2.9%.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states that combining Contextual Embeddings and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 49%, which translates to a change from 5.7% to 2.9%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding reranking brings it down to 1.9%, a 67% improvement over the original rate.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "Paragraph P40 states that Reranked Contextual Embedding and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 67% (5.7% → 1.9%).",
+      "article_mode": "full"
+    },
+    {
+      "text": "While more chunks increase retrieval chances, too many can overwhelm the model.",
+      "label": "supported",
+      "paragraphs": [
+        "P34"
+      ],
+      "reason": "Paragraph P34 states that adding more chunks increases the chances of including relevant information but too many can be distracting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Our tests show 20 chunks is optimal—though domain-specific results may vary.",
+      "label": "supported",
+      "paragraphs": [
+        "P34"
+      ],
+      "reason": "Paragraph P34 states that using 20 chunks was found to be the most performant option, though experimentation is encouraged for specific use cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This approach shows how small changes in data processing can dramatically improve performance.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that this approach demonstrates how small changes in data processing can dramatically improve performance. It implies it, but doesn't directly state it.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 17,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.8095238095238095,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 24,
+  "numbers_traced": 24,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

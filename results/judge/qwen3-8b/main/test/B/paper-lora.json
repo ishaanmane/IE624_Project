@@ -1,0 +1,341 @@
+{
+  "doc_id": "paper-lora",
+  "category": "paper",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "LoRA reduces trainable parameters by 10,000 times.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P19",
+        "P37",
+        "P44",
+        "P45"
+      ],
+      "reason": "The article states that LoRA reduces the number of trainable parameters by 10,000 times compared to full fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "10,000x fewer parameters",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P19",
+        "P37",
+        "P44",
+        "P45"
+      ],
+      "reason": "The article states that LoRA reduces the number of trainable parameters by 10,000 times compared to full fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Merged weights ensure no extra inference latency at deployment.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P32",
+        "P34"
+      ],
+      "reason": "The article states that merging weights ensures no additional inference latency during deployment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "No extra latency",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P32",
+        "P34"
+      ],
+      "reason": "The article states that there is no additional latency during inference compared to a fully fine-tuned model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM usage drops from 1.2TB to 350GB.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that VRAM usage drops from 1.2TB to 350GB when using LoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM drops to 350GB",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that VRAM consumption during training drops to 350GB when using LoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoint size goes from 350GB to 35MB.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that the checkpoint size is reduced by roughly 10,000× from 350GB to 35MB.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoints shrink 10,000x",
+      "label": "supported",
+      "paragraphs": [
+        "P44",
+        "P45",
+        "P49",
+        "P50",
+        "P51"
+      ],
+      "reason": "The article states that LoRA outperforms other methods on tasks like WikiSQL and MNLI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA outperforms other methods on WikiSQL and MNLI.",
+      "label": "supported",
+      "paragraphs": [
+        "P44",
+        "P45",
+        "P49",
+        "P50",
+        "P51"
+      ],
+      "reason": "The article states that LoRA outperforms other methods on tasks like WikiSQL and MNLI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Better performance",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that training is 25% faster than full fine-tuning on GPT-3 175B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training is 25% faster than full fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that training is 25% faster than full fine-tuning on GPT-3 175B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "25% faster training",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that batching inputs to different tasks with different A and B in a single forward pass is not straightforward if one chooses to absorb A and B into W.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Batching across tasks is hard with merged weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that batching inputs to different tasks with different A and B in a single forward pass is not straightforward if one chooses to absorb A and B into W.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Limitation",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that LoRA saves 95% VRAM and speeds up training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA Saves 95% VRAM & Speeds Up Training",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "LoRA cuts training time and VRAM use dramatically.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that LoRA reduces GPU memory requirement by 3 times and significantly reduces VRAM usage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA enables fast, efficient model tuning without full retraining.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that LoRA allows efficient model tuning without full retraining and reduces inference latency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know you can fine-tune LLMs without training most parameters?",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that LoRA only updates a small subset of parameters, which is a form of fine-tuning without training most parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA cuts VRAM use by 95% and saves 10kx storage.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that LoRA reduces trainable parameters by 10,000 times and cuts GPU memory usage by 3 times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It's faster and scales better than full fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that LoRA performs on-par or better than full fine-tuning in model quality and has higher training throughput.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Merged weights mean no extra inference delay.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that LoRA enables efficient fine-tuning of large language models by only updating a small subset of parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA enables efficient fine-tuning of large language models by only updating a small subset of parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that LoRA reduces the number of trainable parameters by 10,000 times and cuts GPU memory usage by 3 times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This reduces trainable parameters by 10,000 times and cuts GPU memory usage by 3 times.",
+      "label": "supported",
+      "paragraphs": [
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that VRAM drops from 1.2TB to just 350GB with checkpoint sizes shrinking 10,000-fold.",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM drops from 1.2TB to just 350GB with checkpoint sizes shrinking 10,000-fold.",
+      "label": "supported",
+      "paragraphs": [
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that training is 25% faster because gradient computation is avoided for most parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training is 25% faster because gradient computation is avoided for most parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P39",
+        "P44",
+        "P45",
+        "P46",
+        "P47"
+      ],
+      "reason": "The article states that LoRA outperforms other methods on benchmarks like WikiSQL and MNLI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA outperforms other methods on benchmarks like WikiSQL and MNLI.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37",
+        "P43",
+        "P59",
+        "P61"
+      ],
+      "reason": "The article states that LoRA maintains strong task performance while reducing computational costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It maintains strong task performance while reducing computational costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that LoRA has limitations when batching inputs from different tasks due to differing A and B matrices.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Despite its advantages, it has limitations when batching inputs from different tasks due to differing A and B matrices.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 26,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.9285714285714286,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 19,
+  "numbers_traced": 17,
+  "number_traceability": 0.8947368421052632,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

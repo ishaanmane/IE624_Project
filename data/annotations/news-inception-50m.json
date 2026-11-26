@@ -15,11 +15,10 @@
       ]
     },
     {
-      "text": "Diffusion models generate outputs through iterative refinement, offering faster and more efficient performance compared to traditional auto-regression models like GPT-5 and Gemini.",
+      "text": "Unlike autoregressive models such as GPT-5 and Gemini, which predict one token at a time, diffusion models refine the whole response iteratively. Ermon says this helps with latency and compute cost.",
       "paragraphs": [
         "P4",
-        "P6",
-        "P7"
+        "P6"
       ]
     },
     {
@@ -35,10 +34,30 @@
       ]
     },
     {
-      "text": "While diffusion models show promise in efficiency and speed, they are still being evaluated for their performance in text-based applications compared to established auto-regression models.",
+      "text": "Alongside the funding, Inception released a new version of its Mercury model for software development, already integrated into tools such as ProxyAI, Buildglare and Kilo Code.",
       "paragraphs": [
-        "P7"
+        "P4"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 1,
+        "severity": "major",
+        "note": "old KP1 claimed diffusion is faster than GPT-5 and Gemini. The article only contrasts architectures",
+        "before": "Diffusion models generate outputs through iterative refinement, offering faster and more efficient performance compared to traditional auto-regression models like GPT-5 and Gemini.",
+        "after": "Unlike autoregressive models such as GPT-5 and Gemini, which predict one token at a time, diffusion models refine the whole response iteratively. Ermon says this helps with latency and compute cost."
+      },
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "old KP4 hedge not stated in the article. Replaced with the product release",
+        "before": "While diffusion models show promise in efficiency and speed, they are still being evaluated for their performance in text-based applications compared to established auto-regression models.",
+        "after": "Alongside the funding, Inception released a new version of its Mercury model for software development, already integrated into tools such as ProxyAI, Buildglare and Kilo Code."
+      }
+    ],
+    "result": "corrected"
+  }
 }

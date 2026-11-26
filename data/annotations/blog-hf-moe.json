@@ -38,12 +38,25 @@
       ]
     },
     {
-      "text": "MoEs require careful management of expert capacity and routing to balance load and communication costs, with a recommended capacity factor of 1.25 for optimal performance.",
+      "text": "Expert capacity trades quality against communication and memory cost. Top-2 routing with a 1.25 capacity factor and one expert per core is suggested as a good starting point.",
       "paragraphs": [
         "P30",
         "P38",
         "P63"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "source says 'good starting point', not 'optimal'",
+        "before": "MoEs require careful management of expert capacity and routing to balance load and communication costs, with a recommended capacity factor of 1.25 for optimal performance.",
+        "after": "Expert capacity trades quality against communication and memory cost. Top-2 routing with a 1.25 capacity factor and one expert per core is suggested as a good starting point."
+      }
+    ],
+    "result": "corrected"
+  }
 }

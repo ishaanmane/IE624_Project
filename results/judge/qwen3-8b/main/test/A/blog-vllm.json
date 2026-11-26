@@ -1,0 +1,128 @@
+{
+  "doc_id": "blog-vllm",
+  "category": "blog",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "vLLM achieves up to 24x higher throughput than HuggingFace Transformers.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5",
+        "P6",
+        "P19"
+      ],
+      "reason": "The article states that vLLM achieves up to 24x higher throughput than HuggingFace Transformers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In real-world tests, vLLM reaches up to 30x higher throughput than the original HF backend.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article mentions that the vLLM serving backend can achieve up to 30x higher throughput than an initial HF backend in an internal micro-benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM cuts GPU usage by 50% for 60K daily requests.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article states that vLLM has reduced GPU usage by 50% for handling traffic.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance gains are best seen in specific sampling cases, not all use cases.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about performance gains being specific to certain sampling cases or not all use cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM reduces memory waste to under 4%.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "The article states that PagedAttention reduces memory waste to under 4%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM uses PagedAttention to divide the KV cache into blocks stored in non-contiguous memory space.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P19"
+      ],
+      "reason": "The article states that vLLM is an open-source library for fast LLM inference and serving using PagedAttention.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM introduces a new open-source library for fast and efficient LLM serving using PagedAttention.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P10",
+        "P11",
+        "P13"
+      ],
+      "reason": "The article describes how vLLM uses PagedAttention to divide the KV cache into blocks stored in non-contiguous memory space, inspired by virtual memory systems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM partitions the KV cache into blocks and stores them in non-contiguous memory, inspired by virtual memory systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that vLLM achieves up to 3.5x higher throughput than TGI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM achieves up to 3.5x higher throughput than TGI.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article mentions that in real-world tests, vLLM reaches up to 30x higher throughput than the original HF backend.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Real-world tests show up to 30x improvement over initial HF backends in Chatbot Arena.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 8,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8571428571428571,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 19,
+  "numbers_traced": 19,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

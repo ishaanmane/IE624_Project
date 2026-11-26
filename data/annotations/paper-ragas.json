@@ -17,54 +17,67 @@
       "text": "Ragas works by using LLM prompts to measure faithfulness through statement verification, answer relevance via question generation, and context relevance by extracting relevant sentences from the context.",
       "paragraphs": [
         "P11",
-        "P12",
         "P13",
-        "P14",
-        "P15",
-        "P16",
-        "P17",
-        "P18",
         "P19",
         "P20",
-        "P21",
-        "P22",
-        "P23",
-        "P24",
-        "P25",
-        "P26",
-        "P27"
+        "P24"
       ]
     },
     {
-      "text": "Ragas achieves high agreement with human annotators, with 95% agreement for faithfulness and 90% for answer relevance, as shown in the WikiEval dataset.",
-      "paragraphs": [
-        "P40",
-        "P41",
-        "P47"
-      ]
-    },
-    {
-      "text": "Ragas outperforms baseline methods like GPT Score and GPT Ranking, with higher accuracy in faithfulness (0.95) and answer relevance (0.78) compared to the baselines.",
+      "text": "On the WikiEval dataset, Ragas agrees with human judgements with accuracy 0.95 for faithfulness, 0.78 for answer relevance and 0.70 for context relevance.",
       "paragraphs": [
         "P46",
-        "P49",
+        "P49"
+      ]
+    },
+    {
+      "text": "Ragas aligns better with human judgements than two ChatGPT baselines: GPT Score (0.72 / 0.52 / 0.63) and GPT Ranking (0.54 / 0.40 / 0.52).",
+      "paragraphs": [
+        "P46",
         "P50",
-        "P51",
-        "P52",
-        "P53",
         "P54",
-        "P55",
-        "P56",
-        "P57"
+        "P58"
       ]
     },
     {
       "text": "Context relevance is the hardest quality dimension to evaluate, as LLMs struggle with selecting crucial sentences from longer contexts, especially when additional irrelevant information is included.",
       "paragraphs": [
-        "P48",
-        "P49",
         "P58"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 1,
+        "severity": "minor",
+        "note": "trimmed 17 cited paragraphs to the 5 that define the three metrics",
+        "before": "Ragas works by using LLM prompts to measure faithfulness through statement verification, answer relevance via question generation, and context relevance by extracting relevant sentences from the context.",
+        "after": "Ragas works by using LLM prompts to measure faithfulness through statement verification, answer relevance via question generation, and context relevance by extracting relevant sentences from the context."
+      },
+      {
+        "kp": 2,
+        "severity": "major",
+        "note": "old KP2 reported the 95%/90% agreement BETWEEN THE TWO HUMAN ANNOTATORS as Ragas's agreement with humans",
+        "before": "Ragas achieves high agreement with human annotators, with 95% agreement for faithfulness and 90% for answer relevance, as shown in the WikiEval dataset.",
+        "after": "On the WikiEval dataset, Ragas agrees with human judgements with accuracy 0.95 for faithfulness, 0.78 for answer relevance and 0.70 for context relevance."
+      },
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "trimmed cites, added baseline numbers",
+        "before": "Ragas outperforms baseline methods like GPT Score and GPT Ranking, with higher accuracy in faithfulness (0.95) and answer relevance (0.78) compared to the baselines.",
+        "after": "Ragas aligns better with human judgements than two ChatGPT baselines: GPT Score (0.72 / 0.52 / 0.63) and GPT Ranking (0.54 / 0.40 / 0.52)."
+      },
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "trimmed cites",
+        "before": "Context relevance is the hardest quality dimension to evaluate, as LLMs struggle with selecting crucial sentences from longer contexts, especially when additional irrelevant information is included.",
+        "after": "Context relevance is the hardest quality dimension to evaluate, as LLMs struggle with selecting crucial sentences from longer contexts, especially when additional irrelevant information is included."
+      }
+    ],
+    "result": "corrected"
+  }
 }

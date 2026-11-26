@@ -1,0 +1,247 @@
+{
+  "doc_id": "blog-hf-4bit-qlora",
+  "category": "blog",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A new method makes it possible to train large language models on a laptop.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that QLoRA enables training of large models on consumer hardware, which includes laptops.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Small GPUs can run large language models.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states that QLoRA allows training of large models on GPUs with as little as 24GB or 46GB, which are available in consumer hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A major contribution is making large language models accessible by enabling 4-bit precision running and training on consumer hardware, especially through integration with the bitsandbytes library.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that the integration with bitsandbytes and 4-bit quantization makes models more accessible on consumer hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit precision enabled.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that the method involves 4-bit quantization and enables running models in 4-bit precision.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA works by freezing a 4-bit quantized pretrained model and backpropagating gradients only through low-rank adapters, which are the only parameters updated during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that QLoRA freezes the 4-bit quantized model and backpropagates gradients through low-rank adapters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA adapts models.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that LoRA is used to adapt models during training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco model achieves 99.3% of ChatGPT's performance on the Vicuna benchmark with just 24 hours of training on a single GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P22"
+      ],
+      "reason": "The article states that Guanaco achieves 99.3% of ChatGPT's performance on the Vicuna benchmark with 24 hours of training on a single GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA allows finetuning of 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article states that the method is only compatible with GPUs and requires CUDA version 11.2 or higher.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method is only compatible with GPUs and requires CUDA version 11.2 or higher.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that QLoRA makes LLMs more accessible by enabling training and running on consumer hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA makes LLMs accessible.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that QLoRA allows finetuning of 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Train 33B LLMs on Your GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that 4-bit quantization and QLoRA make large models accessible on consumer hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Learn how 4-bit quantization and QLoRA make large language models accessible on consumer hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that it is possible to train massive LLMs on consumer-grade GPUs using QLoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know you can train massive LLMs on your own GPU?",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that 4-bit quantization and QLoRA make large models accessible to everyone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Large language models are now accessible to everyone thanks to 4-bit quantization and QLoRA.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P22"
+      ],
+      "reason": "The article states that these techniques allow users to run and fine-tune massive models like 33B and 65B parameters on consumer-grade GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "These techniques allow users to run and fine-tune massive models like 33B and 65B parameters on consumer-grade GPUs.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "By freezing most of the model and updating only low-rank adapters, memory usage drops dramatically without losing performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P20",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states that QLoRA freezes the pretrained model and updates only low-rank adapters, which reduces memory usage without sacrificing performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco model achieves 99.3% of ChatGPT's performance with just 24 hours of training.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ],
+      "reason": "The article explicitly mentions that Guanaco achieves 99.3% of ChatGPT's performance with 24 hours of finetuning on a single GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This means anyone can experiment with advanced AI models without needing high-end hardware or cloud access.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article discusses making LLMs more accessible by running them on consumer hardware and provides resources for doing so, implying that anyone can experiment with advanced AI models without high-end",
+      "article_mode": "full"
+    },
+    {
+      "text": "With CUDA 11.2 or higher, users can deploy these methods on standard GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article states that the method is compatible with GPUs as long as CUDA>=11.2 is installed, which supports the claim.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 18,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9473684210526315,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "contradicted",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 22,
+  "numbers_traced": 22,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

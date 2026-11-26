@@ -1,0 +1,228 @@
+{
+  "doc_id": "news-inception-50m",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A new method is changing how AI creates code.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article discusses a new approach (diffusion models) and its potential impact on software development (P4, P7, P10).",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI builds code differently compared to traditional methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article explicitly contrasts diffusion models with auto-regression models, highlighting a difference in approach (P5, P6, P7, P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models modify responses step by step.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states diffusion models modify the overall structure of a response *incrementally*, not step by step.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Auto-regression predicts words one at a time.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article describes auto-regression models as predicting 'each next word or word fragment based on the previously processed material' (P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models work differently from auto-regressive methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article explicitly states diffusion models are structurally different from auto-regression models and highlights their differing approaches (P6, P7, P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Latency drops with diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P8",
+        "P9"
+      ],
+      "reason": "Ermon states the diffusion approach will help conserve on latency (P4) and Ermon says their models are 'built to be really, really fast' (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Compute cost falls with diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P8",
+        "P9"
+      ],
+      "reason": "Ermon states the diffusion approach will help conserve on compute cost (P4) and Ermon says their models are 'much more efficient' (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Efficiency improves for real tasks with diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P7",
+        "P9"
+      ],
+      "reason": "Ermon states diffusion models are 'much faster and much more efficient' (P5) and that they have been benchmarked at over 1,000 tokens per second (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models generate text and code by gradually modifying responses.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states diffusion models modify the overall structure of a response incrementally until it matches the desired result (P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models reduce latency and compute needs compared to traditional methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article explicitly mentions reduced latency and compute needs as benefits of diffusion models (P4, P5, P8, P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shift could reshape how AI supports real-world software development.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P8"
+      ],
+      "reason": "The article suggests the shift could reshape how AI supports software development (P7, P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models change how code and text are generated.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states diffusion models are structurally different from auto-regression models, which dominate text-based AI services (P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "They modify responses gradually instead of word-by-word.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states diffusion models modify the overall structure of a response *incrementally*, not gradually.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Real-world efficiency is rising with the shift to diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P7",
+        "P9"
+      ],
+      "reason": "Ermon states diffusion models are 'much faster and much more efficient' (P5) and they have been benchmarked at over 1,000 tokens per second (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models differ from traditional auto-regressive systems by modifying response structures incrementally rather than predicting words sequentially.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P8"
+      ],
+      "reason": "The article describes the difference between diffusion and auto-regression models in terms of how they process information (P6, P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "This approach cuts latency and compute costs, making it more practical for daily software development.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "Paragraph P4 states that the diffusion approach will help Inception’s models conserve on latency and compute cost. Paragraph P5 quotes Ermon saying they are 'much faster and much more efficient'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Auto-regression remains dominant due to proven performance in current AI tools.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states that the conventional wisdom is to use auto-regression models for text applications, and that approach has been hugely successful.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models offer a promising alternative with better efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "Paragraph P5 quotes Ermon saying diffusion models are 'much faster and much more efficient'. Paragraph P7 suggests diffusion models may perform better when processing large quantities of text.  P8 and",
+      "article_mode": "full"
+    },
+    {
+      "text": "Developers adopting new AI paradigms may see the next leap in code generation.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly mention developers seeing a leap in code generation.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 16,
+  "contradicted": 2,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.8421052631578947,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.3333333333333333,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

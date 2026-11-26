@@ -15,19 +15,16 @@
       ]
     },
     {
-      "text": "SELF-RAG outperforms ChatGPT and retrieval-augmented models on Open-domain QA, reasoning, and fact verification tasks with significant gains in factuality and citation accuracy.",
+      "text": "Self-RAG substantially outperforms supervised fine-tuned LLMs on all tasks and even outperforms ChatGPT on PubHealth, PopQA, biography generation and ASQA (ROUGE and MAUVE).",
       "paragraphs": [
-        "P2",
-        "P57",
         "P58"
       ]
     },
     {
-      "text": "SELF-RAG achieves an 81.2% FactScore on the ASQA task, outperforming all non-proprietary models and even ChatGPT in citation precision.",
+      "text": "Self-RAG 7B reaches a FactScore of 81.2 on biography generation, and on ASQA it even outperforms ChatGPT in citation precision.",
       "paragraphs": [
         "P57",
-        "P58",
-        "P63"
+        "P59"
       ]
     },
     {
@@ -44,5 +41,25 @@
         "P69"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 1,
+        "severity": "minor",
+        "note": "old text generalised to 'reasoning'. The paper names specific tasks",
+        "before": "SELF-RAG outperforms ChatGPT and retrieval-augmented models on Open-domain QA, reasoning, and fact verification tasks with significant gains in factuality and citation accuracy.",
+        "after": "Self-RAG substantially outperforms supervised fine-tuned LLMs on all tasks and even outperforms ChatGPT on PubHealth, PopQA, biography generation and ASQA (ROUGE and MAUVE)."
+      },
+      {
+        "kp": 2,
+        "severity": "major",
+        "note": "old KP2 attributed the 81.2 FactScore to ASQA. By the table's column order it is biography generation",
+        "before": "SELF-RAG achieves an 81.2% FactScore on the ASQA task, outperforming all non-proprietary models and even ChatGPT in citation precision.",
+        "after": "Self-RAG 7B reaches a FactScore of 81.2 on biography generation, and on ASQA it even outperforms ChatGPT in citation precision."
+      }
+    ],
+    "result": "corrected"
+  }
 }

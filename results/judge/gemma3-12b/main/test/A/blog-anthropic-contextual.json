@@ -1,0 +1,99 @@
+{
+  "doc_id": "blog-anthropic-contextual",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Failed retrievals drop from 5.7% to 3.7% with embeddings alone.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states that Contextual Embeddings reduced the top-20-chunk retrieval failure rate by 35% (5.7% → 3.7%).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Failure drops to 2.9% when BM25 is added. Combined, it cuts errors by 67%.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "Paragraph P32 states that combining Contextual Embeddings and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 49% (5.7% → 2.9%). It does not state that it cuts errors by 67%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual retrieval cuts failure rates. Source in the description.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "Paragraph P3 states that Contextual Retrieval reduces the number of failed retrievals.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual Retrieval uses embeddings and BM25 to cut failed retrievals by over half.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "Paragraphs P14 and P15 describe a process that combines embeddings and BM25 to improve retrieval, which aligns with the claim's description of Contextual Retrieval.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It cuts failed retrievals by over half.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "Paragraph P32 states that combining Contextual Embeddings and Contextual BM25 reduced the top-20-chunk retrieval failure rate by 49% (5.7% → 2.9%). It does not state that it cuts failed retrievals by ",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual Retrieval reduces failed retrievals from 5.7% to just 1.9% when reranking is added.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "The method uses contextual embeddings for meaning-based matching and BM25 for exact term precision, then fuses results before feeding them into prompts.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Reranking boosts accuracy but adds latency and cost.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "A balance between performance and efficiency is needed based on real-world use cases.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 9,
+  "supported": 3,
+  "contradicted": 2,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.3333333333333333,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 6,
+  "numbers_traced": 6,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

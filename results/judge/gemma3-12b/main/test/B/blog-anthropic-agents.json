@@ -1,0 +1,265 @@
+{
+  "doc_id": "blog-anthropic-agents",
+  "category": "blog",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "AI agents can decide what to do next without human input.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P42",
+        "P43",
+        "P44",
+        "P46"
+      ],
+      "reason": "[P40] states agents 'plan and operate independently', [P42] says they are useful for problems where the steps are unpredictable, implying autonomous decision-making. [P43] mentions higher costs and 'a",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can act on their own.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P42"
+      ],
+      "reason": "[P40] states agents 'plan and operate independently', implying autonomous action. [P42] describes them as useful for tasks where you can’t hardcode a fixed path.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Top AI agents use simple, composable patterns not complex frameworks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "[P1] states 'the most successful implementations weren't using complex frameworks or specialized libraries. Instead, they were building with simple, composable patterns.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple patterns win in AI agent design.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "[P1] states 'the most successful implementations weren't using complex frameworks or specialized libraries. Instead, they were building with simple, composable patterns.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Agents let models guide their own steps and tool use in real time.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "[P4] defines agents as systems where LLMs 'dynamically direct their own processes and tool usage'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Dynamic control is a feature of AI agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "[P4] states that agents have 'dynamic control' over how they accomplish tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents excel in problems with no fixed step count or known end.",
+      "label": "supported",
+      "paragraphs": [
+        "P42"
+      ],
+      "reason": "[P42] explicitly states agents are useful for problems where 'it’s difficult or impossible to predict the required number of steps'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open-ended tasks are well-suited for AI agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P42"
+      ],
+      "reason": "[P42] describes agents as ideal for 'open-ended problems'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can solve SWE-bench coding tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "[P46] states that an agent can 'solve real GitHub issues in the SWE-bench Verified benchmark'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can execute computer-based actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "[P46] mentions a 'computer use’ reference implementation where Claude uses a computer to accomplish tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents carry higher costs and error risks.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "[P43] explicitly states that AI agents carry 'higher costs' and the 'potential for compounding errors'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents require strong guardrails to mitigate risks and costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "[P43] recommends 'the appropriate guardrails' to mitigate risks and costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For many tasks, retrieval or examples are enough without full agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "[P7] states that 'optimizing single LLM calls with retrieval and in-context examples is usually enough'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple fixes work for many tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "[P48] states that 'simple prompts' are key to success.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The key takeaway is that simple AI patterns win.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "[P48] says 'Success...is about building the right system for your needs.' and emphasizes starting with simple prompts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents enable dynamic task control and decision-making.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P42"
+      ],
+      "reason": "P4 defines agents as systems where LLMs dynamically direct their own processes and tool usage, maintaining control. P42 states that agents are ideal for open-ended problems where it’s difficult or to-",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents work best for open-ended problems with unpredictable steps.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Success has been seen in coding tasks like SWE-bench and computer-based operations.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Full agentic systems bring risk and cost.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "The most effective AI agent designs use simple, composable patterns—not complex frameworks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "These agents let large language models dynamically manage their own processes and tool usage.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "AI agents maintain control over execution.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "AI agents excel in open-ended problems with unpredictable steps.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Trust in decision-making is critical for AI agents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Extensive testing and guardrails are essential to ensure safety for AI agents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "For many applications, basic optimizations like retrieval and in-context examples are enough.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Agentic systems are not always necessary.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "What kind of task would benefit most from an agent versus a simple optimization?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 16,
+  "contradicted": 0,
+  "not_found": 12,
+  "judge_errors": 0,
+  "faithfulness": 0.5714285714285714,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.5,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

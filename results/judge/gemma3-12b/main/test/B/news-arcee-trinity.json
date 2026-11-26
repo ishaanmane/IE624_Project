@@ -1,0 +1,172 @@
+{
+  "doc_id": "news-arcee-trinity",
+  "category": "news",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A U.S. startup built a model bigger than Meta's Llama in just six months.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P10",
+        "P12",
+        "P16"
+      ],
+      "reason": "The article states Arcee built models of varying sizes (26B, 6B, and 400B) over six months, not just one model. It also mentions the challenges and talent involved, implying a significant effort.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity has 400B parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states Trinity has 400B parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is one of the largest open-source models by a U.S. company.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article claims Trinity is among the largest open-source foundation models by a U.S. company.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee trained models from small to 40-00B in six months using 2,048 Blackwell B300 GPUs.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P9",
+        "P10"
+      ],
+      "reason": "The article states Arcee trained multiple models (Trinity Mini, Trinity Nano, and Trinity) in six months, not just one model. It also mentions the total cost of $20 million for *all* models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity performs at least as well as Llama 4 Maverick in coding, math, and reasoning.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity is largely holding its own and, in some cases, slightly besting Llama on tests of coding and math.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Meta's Llama has commercial caveats. Some say it's not truly open source compliant.",
+      "label": "supported",
+      "paragraphs": [
+        "P19"
+      ],
+      "reason": "The article states that Llama has commercial caveats and some claim it's not truly open source compliant.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity supports only text. No vision or speech-to-text. Unlike Llama 4 Maverick.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states Trinity currently supports only text but vision and speech-to-text are in development. Llama 4 Maverick is multi-modal (text and images).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is open, powerful, and text-only. Source in the description.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "This claim combines multiple facts that are not presented together in the article.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee AI Builds 400B LLM in 6 Months #Shorts",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "This is a reference to a video and not present in the article.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee AI has released Trinity, a 400B-parameter open-source LLM that matches Meta's Llama in performance.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states Trinity performs *slightly* better in some tests, not that it matches Meta's Llama.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity was trained using 2,048 Nvidia Blackwell GPUs in just six months.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article explicitly mentions the use of 2,048 Nvidia Blackwell B300 GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee AI has launched Trinity—a 400B-parameter open-source foundation model—trained in just six months using 2,048 Nvidia Blackwell B300 GPUs.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P9",
+        "P10",
+        "P12",
+        "P16"
+      ],
+      "reason": "Similar to claim 0 and 3, this combines multiple facts (multiple models, six months, GPUs) and implies a single event.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity matches or exceeds Meta’s Llama 4 Maverick in coding math common sense and reasoning.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states Trinity matches or exceeds Llama in coding, math, common sense, and reasoning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Unlike Llama which has commercial restrictions, Trinity offers a more truly open-source experience.",
+      "label": "supported",
+      "paragraphs": [
+        "P18",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article discusses the differences in licensing between Trinity (Apache) and Llama (Meta-controlled), highlighting Trinity's more open nature.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The model currently supports only text, lacking vision or speech-to-text capabilities.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that Trinity currently supports only text.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 15,
+  "supported": 8,
+  "contradicted": 5,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.5333333333333333,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 16,
+  "numbers_traced": 14,
+  "number_traceability": 0.875,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

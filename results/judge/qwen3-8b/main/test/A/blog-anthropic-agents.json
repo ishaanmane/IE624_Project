@@ -1,0 +1,255 @@
+{
+  "doc_id": "blog-anthropic-agents",
+  "category": "blog",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "AI agents can fix real software bugs without human help.",
+      "label": "not_found",
+      "paragraphs": [
+        "P46",
+        "P58",
+        "P59",
+        "P65"
+      ],
+      "reason": "The article does not explicitly state that AI agents can fix real software bugs without human help. It mentions that agents can solve real GitHub issues in the SWE-bench Verified benchmark based on a拉",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can solve real code problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P58"
+      ],
+      "reason": "The article states that agents can solve real code problems, as seen in their implementation of coding agents solving real GitHub issues.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Top AI agents use simple, composable patterns instead of complex frameworks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states that the most successful implementations were using simple, composable patterns instead of complex frameworks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple patterns are more effective than complex frameworks.",
+      "label": "not_found",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article does not explicitly compare the effectiveness of simple patterns versus complex frameworks. It only states that simple patterns were used in successful implementations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents dynamically choose tools and guide their own workflow.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P40"
+      ],
+      "reason": "The article states that agents are systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents perform self-directed actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "The article states that agents plan and operate independently, potentially returning to the human for further information or judgement during execution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents resolve SWE-bench tasks using external tools and computer actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P58"
+      ],
+      "reason": "The article states that agents can resolve SWE-bench tasks using external tools and computer actions, as seen in their implementation of coding agents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents solve real code tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P58"
+      ],
+      "reason": "The article states that agents can solve real code tasks, as seen in their implementation of coding agents solving real GitHub issues.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents solve real GitHub issues using only a pull request description.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P58"
+      ],
+      "reason": "The article states that agents can solve real GitHub issues using only a pull request description, as seen in their implementation of coding agents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents fix GitHub issues based on pull request descriptions.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "The article states that the autonomous nature of agents means higher costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents have higher costs compared to other methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "The article states that the autonomous nature of agents means higher costs and the potential for compounding errors, requiring guardrails.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents carry a risk of compounding errors that require guardrails.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states that the most successful implementations were using simple, composable patterns instead of complex frameworks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple patterns work effectively for AI agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states that the most successful implementations were using simple, composable patterns instead of complex frameworks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents solve real code problems without training.",
+      "label": "not_found",
+      "paragraphs": [
+        "P46",
+        "P58"
+      ],
+      "reason": "The article does not explicitly state that AI agents can solve real code problems without training. It only states that they can solve real code problems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents use tools and prompts to fix GitHub issues.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P58"
+      ],
+      "reason": "The article states that agents can solve real GitHub issues using external tools and computer actions, as seen in their implementation of coding agents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can fix GitHub issues using only a PR description.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that in their own implementation, agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents are transforming how large language models interact with the world.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about AI agents transforming how large language models interact with the world.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents act rather than just respond to inputs.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "The article states that agents plan and operate independently, potentially returning to the human for further information or judgement, indicating they act rather than just respond to inputs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents execute tasks like fixing real GitHub issues in SWE-bench using only a pull request description.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that in their own implementation, agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can solve complex problems without prior training.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about AI agents solving complex problems without prior training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents come with risks including higher costs and error compounding.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "The article states that the autonomous nature of agents means higher costs, and the potential for compounding errors.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Every action by AI agents must be carefully guarded.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "The article states that agents can be used in trusted environments with appropriate guardrails, but it does not claim that every action by AI agents must be carefully guarded.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple, composable patterns outperform complex frameworks in AI agent design.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states that the most successful implementations weren't using complex frameworks or specialized libraries. Instead, they were building with simple, composable patterns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The key to effective AI agents is not more AI but smarter design.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 24,
+  "supported": 17,
+  "contradicted": 1,
+  "not_found": 6,
+  "judge_errors": 0,
+  "faithfulness": 0.7083333333333334,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

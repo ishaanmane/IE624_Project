@@ -1,0 +1,196 @@
+{
+  "doc_id": "paper-selfrag",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "SELF-RAG retrieves information only when needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P12",
+        "P17",
+        "P26"
+      ],
+      "reason": "The article states that SELF-RAG adaptively retrieves passages on-demand, indicating it only retrieves when necessary.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG significantly outperforms ChatGPT on open-domain QA, reasoning, and fact verification tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states that SELF-RAG outperforms ChatGPT and Llama2-chat on various tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG shows higher citation precision on ASQA, with claims fully supported by evidence.",
+      "label": "supported",
+      "paragraphs": [
+        "P56",
+        "P69"
+      ],
+      "reason": "The article claims SELF-RAG shows higher citation precision on ASQA and aims to improve factuality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Some outputs lack full citation support.",
+      "label": "supported",
+      "paragraphs": [
+        "P69"
+      ],
+      "reason": "The article acknowledges that SELF-RAG can still generate outputs not fully supported by citations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users must verify facts using self-generated reflection tokens.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that users must verify facts using reflection tokens. It mentions they aid verification but doesn't mandate user action.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG checks its own work.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P17"
+      ],
+      "reason": "SELF-RAG trains an LM to critique its own generation and evaluate retrieved passages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG uses retrieval and reflection to improve accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P26"
+      ],
+      "reason": "The article describes SELF-RAG as combining retrieval and self-reflection to improve accuracy.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG evaluates its own outputs for better fact verification.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P17",
+        "P26"
+      ],
+      "reason": "SELF-RAG generates critique tokens to evaluate its own output and the relevance of retrieved passages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG outperforms ChatGPT and Llama2-chat on key tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states that SELF-RAG outperforms ChatGPT and Llama2-chat on key tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG introduces a new framework that improves large language model performance by combining retrieval with self-reflection.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P17"
+      ],
+      "reason": "The article introduces SELF-RAG as a framework combining retrieval and self-reflection to enhance LLM performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG trains models to retrieve information only when needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P17",
+        "P26"
+      ],
+      "reason": "SELF-RAG is designed to retrieve information only when needed, as described in the article.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG uses reflection tokens to evaluate both retrieved content and generated output.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P24",
+        "P26"
+      ],
+      "reason": "The article explains that SELF-RAG uses reflection tokens to evaluate both retrieved content and generated output.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG significantly outperforms ChatGPT and retrieval-augmented Llama2-chat on open-domain QA, reasoning, and fact verification tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "This is a restatement of claim 1, directly supported by the article.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG shows superior citation precision on ASQA, meaning its claims are more fully supported by evidence.",
+      "label": "supported",
+      "paragraphs": [
+        "P56",
+        "P69"
+      ],
+      "reason": "The article states SELF-RAG shows superior citation precision on ASQA and aims to improve factuality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG may still produce outputs not fully backed by citations.",
+      "label": "supported",
+      "paragraphs": [
+        "P69"
+      ],
+      "reason": "This is a restatement of claim 3, directly supported by the article.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users must verify facts using the model’s self-generated reflection tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P69"
+      ],
+      "reason": "The article states that users must verify factual errors in the model outputs and that explicit self-reflection may help with this.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG brings AI closer to self-aware reasoning.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention SELF-RAG bringing AI closer to self-aware reasoning.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 17,
+  "supported": 15,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8823529411764706,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

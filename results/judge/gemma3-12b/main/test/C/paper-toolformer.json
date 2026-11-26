@@ -1,0 +1,129 @@
+{
+  "doc_id": "paper-toolformer",
+  "category": "paper",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Toolformer enables language models to use external tools through simple APIs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "The abstract and introduction state that Toolformer enables LMs to use external tools via APIs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer outperforms top models and achieves strong results across benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P66",
+        "P72",
+        "P76"
+      ],
+      "reason": "The article states Toolformer achieves improved zero-shot performance and outperforms baselines on various tasks, including LAMA and math benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer achieves significant gains over existing models across three benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P72",
+        "P76"
+      ],
+      "reason": "Results in tables 3, 4, and 5 demonstrate Toolformer's significant gains over baseline models on LAMA, math benchmarks, and QA tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer outperforms large-scale models like GPT-3 and OPT.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P66",
+        "P72"
+      ],
+      "reason": "The article explicitly states Toolformer outperforms GPT-3 and OPT on several tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer uses machine translation in most cases, with 63.8% to 94.9% of calls.",
+      "label": "supported",
+      "paragraphs": [
+        "P80",
+        "P82"
+      ],
+      "reason": "Table 6 shows that the machine translation tool is used in a significant percentage of examples across different languages, ranging from 63.8% to 94.9%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On the DATESET benchmark, Toolformer's success comes almost entirely from using calendar tools in 54.8% of cases.",
+      "label": "supported",
+      "paragraphs": [
+        "P87",
+        "P89"
+      ],
+      "reason": "The text states that on the DATESET benchmark, Toolformer's improvement is largely due to calendar tool usage (54.8%).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer cannot chain tool use because API calls are generated independently.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The limitations section explicitly mentions that Toolformer cannot chain tool use due to independent API call generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training data lacks examples of sequential API call sequences.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The limitations section states that the training data lacks examples of sequential API calls.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI models rely on machine translation most of the time.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P80",
+        "P82"
+      ],
+      "reason": "The text states that Hindi usage is low at 7.3%, not that AI models rely on machine translation most of the time.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Hindi usage remains low at 7.3%.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 8,
+  "contradicted": 1,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.8,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 13,
+  "numbers_traced": 13,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -3,8 +3,8 @@
   "title": "Looking back at speculative decoding",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Ishaan",
   "key_points": [
     {
       "text": "Speculative decoding is a technique that significantly reduces inference time for large language models (LLMs) without compromising output quality.",
@@ -43,5 +43,10 @@
         "P21"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [],
+    "result": "no issues found"
+  }
 }

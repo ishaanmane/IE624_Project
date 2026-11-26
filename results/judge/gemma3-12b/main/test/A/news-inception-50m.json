@@ -1,0 +1,112 @@
+{
+  "doc_id": "news-inception-50m",
+  "category": "news",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Inception raised $50 million to build diffusion models for code and text.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states Inception is developing diffusion-based AI models (P3) and raised $50 million in seed funding (P2). It also mentions applying these models to a broader range of tasks, implying code",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception's new diffusion models generate code and text at scale with high speed and efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states Ermon believes diffusion models are faster and more efficient (P5), and that they allow for significantly lower latency (P4) and parallel processing (P8). It also mentions a speed 1",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception's diffusion models use parallel processing to surpass traditional autoregressive methods in performance and cost.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states diffusion models can process many operations simultaneously (P8), allowing for significantly lower latency and higher speeds than autoregressive models (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception's diffusion models achieve over 1,000 tokens per second.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "Ermon states they have been benchmarked at over 1,000 tokens per second (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models reduce latency and compute cost for real software tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states the diffusion approach will help conserve on latency and compute cost (P4), and Ermon says the models are much faster and more efficient (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models generate outputs through iterative refinement, not word-by-word, like image models.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P6"
+      ],
+      "reason": "The article states diffusion models generate outputs through iterative refinement rather than word-by-word (P3), and explains this is different from auto-regression models used for text (P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models still lag in general text tasks where autoregression remains preferred.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states the conventional wisdom is to use autoregression models for text applications (P7).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Traditional autoregressive models are still preferred for general text applications.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article explicitly states that traditional autoregressive models are still preferred for general text applications (P7).",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 8,
+  "supported": 8,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

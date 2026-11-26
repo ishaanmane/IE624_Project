@@ -1,0 +1,171 @@
+{
+  "doc_id": "paper-ragas",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ragas achieves 95% accuracy in faithfulness.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas achieves 95% accuracy in faithfulness, as seen in Table 1 and the discussion of agreement with human annotators.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 78% in answer relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas scores 78% in answer relevance, as seen in Table 1 and the discussion of agreement with human annotators.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 70% in context relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas scores 70% in context relevance, as seen in Table 1 and the discussion of agreement with human annotators.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance is hardest because ChatGPT struggles to spot key sentences in long texts.",
+      "label": "supported",
+      "paragraphs": [
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that context relevance is hardest because ChatGPT struggles to spot key sentences in long texts, as seen in the discussion of evaluation challenges.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas uses ChatGPT to fill gaps, which may cause bias or inconsistency.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention that Ragas uses ChatGPT to fill gaps, which may cause bias or inconsistency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores higher than human checks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P5",
+        "P59"
+      ],
+      "reason": "The article states that Ragas evaluates RAG pipelines automatically using LLM prompts, as seen in the introduction and description of the framework.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas evaluates RAG pipelines automatically using LLM prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas achieves high accuracy in faithfulness and relevance compared to human judgments, as seen in the discussion of agreement with human annotators.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas achieves high accuracy in faithfulness and relevance compared to human judgments.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas outperforms existing tools like GPT Score and GPT Ranking, as seen in the discussion of results and comparison with baselines.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas outperforms existing tools like GPT Score and GPT Ranking.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas uses LLM prompts to assess faithfulness, answer relevance, and context relevance with high accuracy—95%, 78%, and 70% respectively, as seen in Table 1 and the discussion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas uses LLM prompts to assess faithfulness, answer relevance, and context relevance with high accuracy—95%, 78%, and 70% respectively.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that Ragas outperforms existing benchmarks like GPT Score and GPT Ranking, as seen in the discussion of results and comparison with baselines.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas outperforms existing benchmarks like GPT Score and GPT Ranking.",
+      "label": "supported",
+      "paragraphs": [
+        "P58",
+        "P59"
+      ],
+      "reason": "The article states that context relevance remains the most difficult metric due to challenges in identifying key sentences within long documents, as seen in the discussion of evaluation challenges.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance remains the most difficult metric due to challenges in identifying key sentences within long documents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention that Ragas relies on ChatGPT to augment missing back-links which may introduce bias or inconsistency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas relies on ChatGPT to augment missing back-links which may introduce bias or inconsistency.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention that automation improves efficiency, and evaluation quality still depends on model capabilities and data integrity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Automation improves efficiency, and evaluation quality still depends on model capabilities and data integrity.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 14,
+  "supported": 10,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.7142857142857143,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 6,
+  "numbers_traced": 6,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

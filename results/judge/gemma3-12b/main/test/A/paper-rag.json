@@ -1,0 +1,187 @@
+{
+  "doc_id": "paper-rag",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "RAG uses external knowledge to boost language generation.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P7",
+        "P8",
+        "P14"
+      ],
+      "reason": "The article states RAG combines parametric and non-parametric memory for language generation (P1), uses a retriever to access Wikipedia (P14), and leverages retrieved text as additional context when g",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG blends pre-trained models with real-world data.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG beats baselines on four QA tasks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG outperforms parametric-only and retrieval-only models.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG-Sequence scores 2.6 BLEU and 2.6 ROUGE-L higher than BART.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG-Sequence does not use gold passages.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG-Token creates more factual Jeopardy questions.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Evaluators found RAG-Token factual in 42.7% of cases.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Each token retrieves different documents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG depends on Wikipedia's quality and coverage.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Gaps in knowledge hurt accuracy.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG uses external data to improve facts.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG combines pre-trained models with real-world knowledge sources like Wikipedia.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG uses neural retrieval to find relevant documents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG feeds retrieved documents into a language generator.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG achieves top results on QA tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P6",
+        "P26"
+      ],
+      "reason": "The article states RAG 'set the state of the art on three open domain QA tasks' (P1) and 'achieve state-of-the-art results on open Natural Questions, WebQuestions and CuratedTrec' (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG produces more factual responses than baseline models.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P30",
+        "P31"
+      ],
+      "reason": "The article states RAG models 'generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline' (P1) and that evaluators found RAG generations to be more ",
+      "article_mode": "full"
+    },
+    {
+      "text": "Evaluators found 42.7% of responses were more factual.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "The system's performance depends entirely on the quality and coverage of its external knowledge source.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Gaps in knowledge—like obscure facts—remain unaddressed.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 20,
+  "supported": 3,
+  "contradicted": 0,
+  "not_found": 17,
+  "judge_errors": 0,
+  "faithfulness": 0.15,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "contradicted",
+    "supported",
+    "supported",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.5714285714285714,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

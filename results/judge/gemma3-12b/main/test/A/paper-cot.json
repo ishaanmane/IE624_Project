@@ -1,0 +1,294 @@
+{
+  "doc_id": "paper-cot",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Large language models can reason step by step.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P14"
+      ],
+      "reason": "The abstract states that chain-of-thought prompting improves reasoning abilities and P14 describes the process of generating a chain of thought.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can think step by step by adding intermediate reasoning steps to prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13"
+      ],
+      "reason": "P1 introduces chain-of-thought as a method for improving reasoning. P13 explains that this involves adding intermediate reasoning steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought is a method where models generate reasoning steps to solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13",
+        "P14"
+      ],
+      "reason": "P1 introduces chain-of-thought prompting. P13 describes it as a series of intermediate reasoning steps. P14 elaborates on the concept.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B uses just eight examples.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "P2 states that prompting PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art accuracy.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B outperforms finetuned GPT-3 on GSM8K math.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "P2 explicitly states that PaLM 540B surpasses even finetuned GPT-3 with a verifier on the GSM8K benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM beats GPT-3.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "While PaLM performs well, the article does not state that it beats GPT-3 in all aspects. It only outperforms it on GSM8K.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM reaches within 2% of top performance on AQuA and ASDiv benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "P39 states that PaLM reaches within 2% of the state of the art on AQuA and ASDiv benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Strong on AQuA and ASDiv.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly mention that PaLM is strong on AQuA and ASDiv. It states it reaches close to the state of the art.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding reasoning steps is cheap in few-shot settings.",
+      "label": "supported",
+      "paragraphs": [
+        "P68"
+      ],
+      "reason": "P68 states that the cost of manually augmenting exemplars with chains of thought is minimal in the few-shot setting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding reasoning steps could grow expensive with large-scale finetuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P68"
+      ],
+      "reason": "P68 mentions that such annotation costs could be prohibitive for finetuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Cost matters.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that cost matters, but it implies it when discussing the limitations of finetuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models generate reasoning steps to solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "reason": "P13 describes chain-of-thought prompting as a series of intermediate reasoning steps. P14 explains that models generate chains of thought.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models solve problems step by step.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P14"
+      ],
+      "reason": "P1 introduces chain-of-thought prompting to improve reasoning. P14 describes the process of generating a chain of thought.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Output follows clear logic.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "P40 states that chains of thought were logically and mathematically correct except for two cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought helps AI reason.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "reason": "P13 describes chain-of-thought prompting as a method to improve reasoning. P14 explains how it mimics a step-by-step thought process.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting helps AI models solve complex problems by generating intermediate steps.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P14"
+      ],
+      "reason": "The abstract and paragraph P14 explicitly state that chain-of-thought prompting generates intermediate reasoning steps to improve problem-solving ability.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting boosts performance on math and logic benchmarks with minimal input.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P9"
+      ],
+      "reason": "Paragraph P2 mentions improvements on arithmetic, commonsense, and symbolic reasoning tasks. Paragraph P3 shows the prompting method. Paragraph P9 highlights that chain-of-thought prompting enables LL",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show significant gains over previous methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P39"
+      ],
+      "reason": "Paragraph P2 states that the empirical gains can be striking. Paragraph P39 mentions that chain-of-thought prompting compares favorably to prior state of the art.",
+      "article_mode": "full"
+    },
+    {
+      "text": "How AI models think: Models generate reasoning steps to solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "Paragraph P14 describes the goal as endowing models with the ability to generate a chain of thought. Paragraph P15 explains that the chain of thought resembles a solution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting boosts performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P39"
+      ],
+      "reason": "Paragraph P2 states that chain-of-thought prompting improves performance. Paragraph P39 summarizes that chain-of-thought prompting improves performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Few-shot use is cheap and effective.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "Paragraph P12 discusses few-shot learning via prompting. Paragraph P13 highlights that this approach does not require a large training dataset and is cost-effective.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting enables large language models to generate intermediate reasoning steps when solving complex problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13",
+        "P14"
+      ],
+      "reason": "Paragraph P1 introduces chain-of-thought prompting. Paragraph P13 describes it as a method for reasoning tasks. Paragraph P14 explains the process of generating intermediate reasoning steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This technique improves performance on math and logic benchmarks like GSM8K and AQua.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P39"
+      ],
+      "reason": "Paragraph P2 mentions improvements on arithmetic, commonsense, and symbolic reasoning tasks. Paragraph P39 highlights that chain-of-thought prompting achieves new state-of-the-art performance on GSM8K",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B using just eight examples outperforms finetuned GPT-3 on GSM8K.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "Paragraph P2 explicitly states that prompting PaLM 540B with eight exemplars achieves state-of-the-art accuracy on the GSM8K benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It also achieves near-state-of-the-art results on AQua and ASDiv.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "Paragraph P39 mentions that PaLM with chain-of-thought prompting reaches within 2% of the state of the art on AQuA and ASDiv.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method works well in few-shot settings with low cost.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "Paragraph P12 discusses few-shot learning. Paragraph P13 highlights that this approach is cost-effective because it does not require a large training dataset.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Scaling to large-scale fine-tuning may increase costs.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "Paragraph P13 states that chain-of-thought prompting does not require a large training dataset, implying lower costs compared to finetuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This approach shows that structured reasoning can be effectively transferred to models without extensive training.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "Paragraph P13 explicitly states that this approach allows models to learn via a few examples without a large training dataset.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 24,
+  "contradicted": 2,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8571428571428571,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 3,
+  "numbers_traced": 3,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

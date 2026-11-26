@@ -1,0 +1,198 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "category": "blog",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "DFlash uses block diffusion to generate entire blocks of draft tokens in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that DFlash uses block diffusion to generate entire blocks of draft tokens in one forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 2.29x end-to-end serving speedup on TPU v5p.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P20"
+      ],
+      "reason": "The article states that DFlash achieved a 2.29x end-to-end serving speedup on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 3.13x average speedup across datasets.",
+      "label": "supported",
+      "paragraphs": [
+        "P23",
+        "P24"
+      ],
+      "reason": "The article states that DFlash achieved a 3.13x average speedup across datasets.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A block size of K=16 captures over 90% of maximum speedup.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article states that a block size of K=16 captures over 90% of maximum speedup.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash performs best on structured reasoning tasks like math and coding.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "The article states that DFlash performs best on structured reasoning tasks like math and coding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speedup comes from block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that DFlash uses block diffusion to generate entire token blocks in one forward pass, reducing latency and boosting LLM inference speed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash uses block diffusion to generate entire token blocks in one forward pass reducing latency and boosting LLM inference speed.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that results show up to 3x faster generation on TPU v5p with Llama-3.1-8B across math and coding tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show up to 3x faster generation on TPU v5p with Llama-3.1-8B across math and coding tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that Google's DFlash introduces a paradigm shift in LLM inference using block diffusion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Google's DFlash introduces a paradigm shift in LLM inference using block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that DFlash drafts entire blocks of candidate tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash drafts entire blocks of candidate tokens in a single forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that DFlash reduces drafting latency to near zero.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces drafting latency to near zero.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that DFlash achieves up to 3.5x speedups on structured tasks like math and coding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves up to 3.5x speedups on structured tasks like math and coding.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that on TPU v5p with Llama-3.1-8B, DFlash cuts generation time from 9.81ms to just 3.48ms per token on mbpp.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On TPU v5p with Llama-3.1-8B, DFlash cuts generation time from 9.81ms to just 3.48ms per token on mbpp.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article states that the method shows diminishing returns beyond K=16.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method shows diminishing returns beyond K=16.",
+      "label": "supported",
+      "paragraphs": [
+        "P31",
+        "P32"
+      ],
+      "reason": "The article states that performance drops in conversational tasks due to early accuracy loss.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance drops in conversational tasks due to early accuracy loss.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Task structure impacts speculative decoding efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P31",
+        "P32",
+        "P21"
+      ],
+      "reason": "The article states that task structure impacts speculative decoding efficiency. It explains that structured reasoning tasks like math and coding have predictable sequences, allowing for longer blocks,",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 16,
+  "supported": 15,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9375,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 18,
+  "numbers_traced": 16,
+  "number_traceability": 0.8888888888888888,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

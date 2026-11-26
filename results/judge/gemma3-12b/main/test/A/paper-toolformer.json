@@ -1,0 +1,230 @@
+{
+  "doc_id": "paper-toolformer",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Toolformer is a language model that can teach itself to use tools without human help.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "The article states that Toolformer is trained to use external tools in a self-supervised way, requiring nothing more than a handful of demonstrations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer generates many API calls from few examples.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13"
+      ],
+      "reason": "The article states that Toolformer requires 'nothing more than a handful of demonstrations' for each API.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer picks only those API calls that improve predictions.",
+      "label": "supported",
+      "paragraphs": [
+        "P33",
+        "P34"
+      ],
+      "reason": "The article describes a filtering process where only API calls that reduce the loss are kept.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer fine-tunes on the best API calls.",
+      "label": "supported",
+      "paragraphs": [
+        "P35",
+        "P36"
+      ],
+      "reason": "The article states that Toolformer is finetuned on the API calls it considers useful.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer beats GPT-3 (175B) in several tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P66"
+      ],
+      "reason": "The article explicitly states that Toolformer achieves 'substantially improved zero-shot performance' and 'often competitive with much larger models,' and specifically mentions outperforming GPT-3.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer matches much larger models in performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states that Toolformer is 'competitive with much larger models.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "In math, Toolformer uses the calculator 97.9% of the time.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not specify the exact percentage of times Toolformer uses the calculator.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Using the calculator greatly improves results for Toolformer in math.",
+      "label": "supported",
+      "paragraphs": [
+        "P72"
+      ],
+      "reason": "The article states that allowing the model to make API calls more than doubles performance for all tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer cannot chain tools.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article explicitly states that Toolformer 'cannot use tools in a chain.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "No search result feeds into a calculator for Toolformer.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article states that no search result feeds into a calculator for Toolformer.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer cannot chain tool usage.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article explicitly states that Toolformer 'cannot chain tool usage.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer's training data lacks sequences of tool chains.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article states that Toolformer's training data lacks sequences of tool chains.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can learn tool use according to the source in the description.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "The article describes Toolformer as learning to use tools in a self-supervised way.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer teaches itself to use tools with minimal examples.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13"
+      ],
+      "reason": "The article states that Toolformer requires 'nothing more than a handful of demonstrations.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer outperforms large models in reasoning tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P66"
+      ],
+      "reason": "The article states that Toolformer outperforms baseline models in reasoning tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer learns by trial and error through API calls and examples.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P14",
+        "P35"
+      ],
+      "reason": "The article states Toolformer is trained to decide which APIs to call and how to best incorporate the results into future token prediction, implying a trial-and-error learning process. It also states,",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new AI model called Toolformer has proven that language models can learn to use external tools without human guidance.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Toolformer generates potential API calls from minimal examples.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Toolformer refines API calls through self-supervised training.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Toolformer outperforms larger models like GPT-3 on several tasks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Toolformer excels in math reasoning where it uses a calculator 97.9% of the time.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Toolformer achieves this by filtering calls that reduce prediction error.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Toolformer fine-tunes only the most helpful API calls.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 23,
+  "supported": 15,
+  "contradicted": 0,
+  "not_found": 8,
+  "judge_errors": 0,
+  "faithfulness": 0.6521739130434783,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 3,
+  "numbers_traced": 3,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

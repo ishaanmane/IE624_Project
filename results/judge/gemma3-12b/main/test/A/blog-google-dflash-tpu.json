@@ -1,0 +1,242 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A new method cuts inference time by 3x on TPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23",
+        "P25",
+        "P32",
+        "P33"
+      ],
+      "reason": "The article states DFlash achieves speedups, including an average of 3.13x and peaks reaching nearly 6x (P3, P23, P25, P32).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash replaces token-by-token drafting with block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article explicitly states DFlash replaces token-by-token drafting with block diffusion (P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash generates entire blocks in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states DFlash generates entire blocks in a single forward pass (P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "On average, DFlash achieves 3.13x speedup in tokens per second.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article explicitly mentions an average 3.13x increase in tokens per second on TPU v5p (P3).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Generation time drops from 9.81ms to than 3.48ms—2.83x faster.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states generation time drops from 9.81ms to 3.48ms on coding tasks (P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash beats EAGLE-3 with a 2.29x end-to-end serving speedup.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states DFlash achieved a 2.29x end-to-end serving speedup compared to EAGLE-3 (P3).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Beyond a point, larger blocks don’t help. Performance plateaus.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article explicitly states that beyond a point, larger blocks don’t help and performance plateaus (P29).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Block diffusion speeds up AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states block diffusion speeds up AI (P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash uses block diffusion to generate entire token blocks in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P14"
+      ],
+      "reason": "The article states DFlash uses block diffusion to generate entire token blocks in one forward pass (P8) and is a novel approach leveraging block-diffusion mechanisms (P9).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves up to 6x speedups on complex tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P25"
+      ],
+      "reason": "The article states peak speedups reaching nearly 6x for complex math tasks (P3) and over 3.5x on coding evaluations (P25).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces generation time by over 2.8x on coding benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states a 2.83x improvement on coding tasks (P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash enables faster, more efficient LLM inference on Google TPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P36"
+      ],
+      "reason": "The article describes DFlash as enabling faster and more efficient LLM inference on Google TPUs (P1, P3, P36).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Google's new DFlash system redefines how large language models generate text.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that DFlash redefines how large language models generate text.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash replaces slow sequential drafting with block diffusion.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P8"
+      ],
+      "reason": "The article states DFlash replaces slow sequential drafting with block diffusion (P7, P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash generates entire token blocks in one forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states DFlash generates entire token blocks in one forward pass (P8).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash cuts latency and boosts throughput significantly.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P21",
+        "P22",
+        "P25"
+      ],
+      "reason": "The article states DFlash reduces latency and boosts throughput (P1, P21). It also mentions significant speedups (P3, P25).",
+      "article_mode": "full"
+    },
+    {
+      "text": "On TPU v5p, DFlash achieves a 3.13x speedup with peaks near 6x for complex math tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P23",
+        "P25"
+      ],
+      "reason": "Paragraph P3 explicitly states a 3.13x average increase and peaks near 6x for math tasks. Paragraph P23 confirms an average speedup of 3.13x, and P25 mentions the same for mathematical reasoning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In head-to-head tests, DFlash outperforms EAGLE-3 by 2.29x.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "Paragraph P3 directly states DFlash achieved a 2.29x end-to-end serving speedup compared to EAGLE-3's 1.30x.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces coding task time from 9.81ms to 3.48ms—2.83x faster.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 states DFlash compressed coding task generation time from 9.81ms to 3.48ms, a 2.83x improvement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The verification cost stabilizes at high sequence lengths.",
+      "label": "supported",
+      "paragraphs": [
+        "P27"
+      ],
+      "reason": "Paragraph P27 explicitly states that the cost of verifying 1024 tokens is almost identical to verifying 16 tokens.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Larger blocks don't improve performance and may cause inefficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P29",
+        "P30"
+      ],
+      "reason": "Paragraph P29 states scaling K from 16 to 128 would likely net less than one additional accepted token. Paragraph P30 emphasizes that simply adding more tokens yields diminishing returns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Optimization must balance block size with actual gains.",
+      "label": "supported",
+      "paragraphs": [
+        "P30"
+      ],
+      "reason": "Paragraph P30 states that improving per-position acceptance probability is more valuable than increasing the block size.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 22,
+  "supported": 21,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9545454545454546,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 17,
+  "numbers_traced": 17,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

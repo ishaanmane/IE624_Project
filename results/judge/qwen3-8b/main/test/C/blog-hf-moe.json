@@ -1,0 +1,148 @@
+{
+  "doc_id": "blog-hf-moe",
+  "category": "blog",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "MoEs train faster.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11",
+        "P31",
+        "P32",
+        "P33"
+      ],
+      "reason": "The article states that MoEs provide efficient pretraining and faster inference compared to dense models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers achieved a 4x pre-train speed-up over T5-XXL.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "The article explicitly states that Switch Transformers achieved a 4x pre-train speed-up over T5-XXL.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Flan-MoE outperforms Flan-T5, showing MoEs benefit more from instruction tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P56"
+      ],
+      "reason": "The article states that Flan-MoE performed significantly better than Flan-T5, indicating MoEs benefit more from instruction tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixtral 8x7B outperforms Llama 2 70B and has much faster inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P73"
+      ],
+      "reason": "The article explicitly mentions that Mixtral 8x7B outperforms Llama 2 70B and has much faster inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers use a simplified single-expert strategy that reduces router computation and communication costs while preserving quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P35",
+        "P36"
+      ],
+      "reason": "The article states that Switch Transformers use a simplified single-expert strategy that reduces router computation and communication costs while preserving quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixture of Experts offer efficient pretraining and faster inference than dense models, but face challenges in training and fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11",
+        "P31",
+        "P32",
+        "P33"
+      ],
+      "reason": "The article states that MoEs provide efficient pretraining and faster inference compared to dense models, but they also face challenges in training and fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs train fast.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11",
+        "P31",
+        "P32",
+        "P33"
+      ],
+      "reason": "The article states that MoEs provide efficient pretraining and faster inference compared to dense models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixture of Experts models deliver faster training and inference than dense models.",
+      "label": "supported",
+      "paragraphs": [
+        "P35",
+        "P36"
+      ],
+      "reason": "The article states that Switch Transformers reduce router costs while maintaining quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers reduce router costs while maintaining quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "The article explicitly states that Switch Transformers achieved a 4x speed-up over T5-XXL during pretraining.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They achieved a 4x speed-up over T5-XXL during pretraining.",
+      "label": "supported",
+      "paragraphs": [
+        "P73"
+      ],
+      "reason": "The article explicitly mentions that Mixtral 8x7B surpasses Llama 2 70B in both performance and inference speed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixtral 8x7B surpasses Llama 2 70B in both performance and inference speed.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about efficiency not coming at the cost of capability.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This architecture shift proves that efficiency doesn't come at the cost of capability.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 10,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8333333333333334,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 10,
+  "numbers_traced": 10,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

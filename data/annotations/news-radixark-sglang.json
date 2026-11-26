@@ -15,10 +15,9 @@
       ]
     },
     {
-      "text": "Both RadixArk and vLLM focus on optimizing AI inference processing, which significantly reduces server costs for AI services, with tools like SGLang and vLLM gaining substantial popularity.",
+      "text": "SGLang and RadixArk focus on optimizing inference so models run faster on the same hardware, and inference is a large share of AI server costs.",
       "paragraphs": [
-        "P7",
-        "P11"
+        "P7"
       ]
     },
     {
@@ -29,7 +28,7 @@
       ]
     },
     {
-      "text": "vLLM, another open-source project turned startup, is reportedly valued at $1 billion and has raised over $160 million in funding, with Andreessen Horowitz leading the investment.",
+      "text": "vLLM has also turned into a company, reportedly in talks to raise upwards of $160 million at about a $1 billion valuation led by Andreessen Horowitz, which vLLM's co-founder called factually inaccurate.",
       "paragraphs": [
         "P8",
         "P9"
@@ -42,5 +41,25 @@
         "P14"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 1,
+        "severity": "major",
+        "note": "old KP1 swapped the entity (said 'RadixArk and vLLM'. The article says 'SGLang and RadixArk')",
+        "before": "Both RadixArk and vLLM focus on optimizing AI inference processing, which significantly reduces server costs for AI services, with tools like SGLang and vLLM gaining substantial popularity.",
+        "after": "SGLang and RadixArk focus on optimizing inference so models run faster on the same hardware, and inference is a large share of AI server costs."
+      },
+      {
+        "kp": 3,
+        "severity": "major",
+        "note": "old KP3 said vLLM 'has raised' $160M. The article reports talks only, disputed by vLLM",
+        "before": "vLLM, another open-source project turned startup, is reportedly valued at $1 billion and has raised over $160 million in funding, with Andreessen Horowitz leading the investment.",
+        "after": "vLLM has also turned into a company, reportedly in talks to raise upwards of $160 million at about a $1 billion valuation led by Andreessen Horowitz, which vLLM's co-founder called factually inaccurate."
+      }
+    ],
+    "result": "corrected"
+  }
 }

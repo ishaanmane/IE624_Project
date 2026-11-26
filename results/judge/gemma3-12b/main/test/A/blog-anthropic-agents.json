@@ -1,0 +1,237 @@
+{
+  "doc_id": "blog-anthropic-agents",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "AI agents can fix real software bugs without human help.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article mentions agents solving SWE-bench tasks but does not explicitly state they fix real software bugs without human help.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can solve real code problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "The article states that agents can solve real GitHub issues in the SWE-bench Verified benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Top AI agents use simple, composable patterns instead of complex frameworks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article explicitly states that the most successful implementations weren't using complex frameworks or specialized libraries, but simple, composable patterns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple patterns are more effective than complex frameworks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "While the article suggests simple patterns are effective, it doesn't directly state they are *more* effective than complex frameworks. It implies simplicity is preferred when possible.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents dynamically choose tools and guide their own workflow.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article defines agents as systems where LLMs dynamically direct their own processes and tool usage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents perform self-directed actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "This is a direct restatement of the definition of agents given in P4.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents resolve SWE-bench tasks using external tools and computer actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "The article states that agents can resolve SWE-bench tasks, which involves edits to many files based on a task description, using tools and computer actions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents solve real code tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "This is a restatement of claim 1, supported by P46.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents solve real GitHub issues using only a pull request description.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "The article explicitly states that agents can solve real GitHub issues based on the pull request description alone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents fix GitHub issues based on pull request descriptions.",
+      "label": "supported",
+      "paragraphs": [
+        "P46"
+      ],
+      "reason": "This is a restatement of claim 8.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents have higher costs compared to other methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "The article states that AI agents have higher costs compared to other methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents carry a risk of compounding errors that require guardrails.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "The article mentions the potential for compounding errors and the need for guardrails with AI agents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple patterns work effectively for AI agents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article suggests starting with simple prompts but doesn't explicitly state that simple patterns *always* work effectively for AI agents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents solve real code problems without training.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention whether AI agents require training or not.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents use tools and prompts to fix GitHub issues.",
+      "label": "supported",
+      "paragraphs": [
+        "P41"
+      ],
+      "reason": "The article states that tools are an important part of agentic systems and that Claude uses them to interact with external services.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can fix GitHub issues using only a PR description.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P45",
+        "P43",
+        "P44",
+        "P42"
+      ],
+      "reason": "[P46] states that 'A coding Agent to resolve SWE-bench tasks...can now solve real GitHub issues...' and [P45] confirms these are examples from their own implementations. [P43] mentions risks, implying",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents are transforming how large language models interact with the world.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that AI agents are transforming how LLMs interact with the world.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents act rather than just respond to inputs.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "[P4] states that 'Agents...dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents execute tasks like fixing real GitHub issues in SWE-bench using only a pull request description.",
+      "label": "supported",
+      "paragraphs": [
+        "P46",
+        "P45"
+      ],
+      "reason": "This is a restatement of claim 0, which is supported by [P46].",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents can solve complex problems without prior training.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention AI agents solving problems without prior training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI agents come with risks including higher costs and error compounding.",
+      "label": "supported",
+      "paragraphs": [
+        "P43"
+      ],
+      "reason": "[P43] explicitly states that 'AI agents come with risks including higher costs, and the potential for compounding errors.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Every action by AI agents must be carefully guarded.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that every action by AI agents must be carefully guarded.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Simple, composable patterns outperform complex frameworks in AI agent design.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "[P1] states that 'Consistently, the most successful implementations weren't using complex frameworks or specialized libraries. Instead, they were building with simple, composable patterns.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "The key to effective AI agents is not more AI but smarter design.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "[P48] states that 'Success in the LLM space isn't about building the most sophisticated system. It's about building the right system for your needs.'",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 24,
+  "supported": 17,
+  "contradicted": 0,
+  "not_found": 7,
+  "judge_errors": 0,
+  "faithfulness": 0.7083333333333334,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

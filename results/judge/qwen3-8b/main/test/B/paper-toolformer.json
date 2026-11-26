@@ -1,0 +1,221 @@
+{
+  "doc_id": "paper-toolformer",
+  "category": "paper",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Toolformer can learn to use tools using simple APIs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P13",
+        "P18",
+        "P35"
+      ],
+      "reason": "The article states that Toolformer learns to use tools via simple APIs in a self-supervised way.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer decides when and how to call tools using only a few examples per API.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P13",
+        "P18",
+        "P35"
+      ],
+      "reason": "The article states that Toolformer learns to use tools with only a few demonstrations per API.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For 97.9% of math problems, Toolformer uses the calculator tool.",
+      "label": "supported",
+      "paragraphs": [
+        "P71",
+        "P72"
+      ],
+      "reason": "The article states that for 97.9% of all examples, the model decides to ask the calculator tool for help.",
+      "article_mode": "full"
+    },
+    {
+      "text": "97.9% uses calculator.",
+      "label": "supported",
+      "paragraphs": [
+        "P71",
+        "P72"
+      ],
+      "reason": "The article states that for 97.9% of all examples, the model decides to ask the calculator tool for help.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer uses machine translation for 63.8% to 94.9% of multilingual questions.",
+      "label": "supported",
+      "paragraphs": [
+        "P80",
+        "P81"
+      ],
+      "reason": "The article states that the machine translation tool is used for 63.8% to 94.9% of all examples depending on the language.",
+      "article_mode": "full"
+    },
+    {
+      "text": "63.8% to 94.9% uses translation.",
+      "label": "supported",
+      "paragraphs": [
+        "P80",
+        "P81"
+      ],
+      "reason": "The article states that the machine translation tool is used for 63.8% to 94.9% of all examples depending on the language.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For 54.8% of date questions, Toolformer uses the calendar tool.",
+      "label": "supported",
+      "paragraphs": [
+        "P89"
+      ],
+      "reason": "The article states that Toolformer makes use of the calendar tool for 54.8% of all examples.",
+      "article_mode": "full"
+    },
+    {
+      "text": "54.8% uses calendar.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article states that Toolformer cannot use tools in a chain because training lacks such examples.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer cannot use tools in a chain because training lacks such examples.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article states that Toolformer cannot use tools in a chain because training lacks such examples.",
+      "article_mode": "full"
+    },
+    {
+      "text": "No tool chaining.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P13",
+        "P18",
+        "P35"
+      ],
+      "reason": "The article states that Toolformer learns to use tools via simple APIs in a self-supervised way.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can learn tool use.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P71",
+        "P72",
+        "P89"
+      ],
+      "reason": "The article states that Toolformer achieves strong performance in math, multilingual questions, and date-based tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer achieves high accuracy in math, translation and date tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P66",
+        "P71",
+        "P72",
+        "P89"
+      ],
+      "reason": "The article states that Toolformer achieves strong performance in math, multilingual questions, and date-based tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Toolformer achieves strong performance in math, multilingual questions, and date-based tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P71",
+        "P72"
+      ],
+      "reason": "The article states that for 97.9% of all examples, the model decides to ask the calculator tool for help.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For 97.9% of math problems it uses a calculator.",
+      "label": "supported",
+      "paragraphs": [
+        "P80",
+        "P81"
+      ],
+      "reason": "The article states that the machine translation tool is used for 63.8% to 94.9% of all examples depending on the language.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In multilingual queries it relies on translation 63.8% to 94.9% of the time.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "It still cannot chain tools because API calls are made independently.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article states that Toolformer cannot use tools in a chain (i.e., using the output of one tool as an input for another tool) because API calls for each tool are generated independently.",
+      "article_mode": "full"
+    },
+    {
+      "text": "No training examples show tool chaining.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article states that there are no examples of chained tool use in the finetuning dataset because API calls for each tool are generated independently.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shows AI can learn tool use but has limits in complex workflows.",
+      "label": "supported",
+      "paragraphs": [
+        "P117"
+      ],
+      "reason": "The article discusses the limitations of Toolformer, indicating that while it can learn to use tools, there are limits in complex workflows such as chaining tools.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Can we build systems that chain tools effectively?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not directly address whether systems can be built to chain tools effectively. It only discusses the limitations of Toolformer.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 17,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8947368421052632,
+  "citation_labels": [
+    "supported",
+    "contradicted",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 11,
+  "numbers_traced": 11,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

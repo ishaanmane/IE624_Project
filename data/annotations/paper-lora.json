@@ -3,20 +3,19 @@
   "title": "LORA: LOW-RANK ADAPTATION OF LARGE LAN- GUAGE MODELS",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Rijin",
   "key_points": [
     {
-      "text": "LoRA is a parameter-efficient adaptation method that reduces the number of trainable parameters by 10,000 times and GPU memory usage by 3 times compared to full fine-tuning.",
+      "text": "Compared with GPT-3 175B fine-tuned with Adam, LoRA reduces the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times.",
       "paragraphs": [
-        "P1",
-        "P5"
+        "P1"
       ]
     },
     {
-      "text": "LoRA injects low-rank decomposition matrices into each layer of the Transformer architecture, allowing for efficient training without freezing the pre-trained weights.",
+      "text": "LoRA freezes the pre-trained model weights and injects trainable low-rank decomposition matrices (W + BA, rank r much smaller than d) into each layer of the Transformer.",
       "paragraphs": [
-        "P5",
+        "P1",
         "P28"
       ]
     },
@@ -34,10 +33,37 @@
       ]
     },
     {
-      "text": "LoRA has limitations in batch processing different tasks with varying A and B matrices in a single forward pass, which can increase inference latency if not handled carefully.",
+      "text": "A limitation: if A and B are merged into W to avoid extra latency, inputs for different tasks with different A and B cannot easily be batched in one forward pass.",
       "paragraphs": [
         "P38"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 0,
+        "severity": "minor",
+        "note": "added the comparison condition",
+        "before": "LoRA is a parameter-efficient adaptation method that reduces the number of trainable parameters by 10,000 times and GPU memory usage by 3 times compared to full fine-tuning.",
+        "after": "Compared with GPT-3 175B fine-tuned with Adam, LoRA reduces the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times."
+      },
+      {
+        "kp": 1,
+        "severity": "major",
+        "note": "old KP1 said LoRA trains 'without freezing the pre-trained weights', the opposite of the method (passed human review)",
+        "before": "LoRA injects low-rank decomposition matrices into each layer of the Transformer architecture, allowing for efficient training without freezing the pre-trained weights.",
+        "after": "LoRA freezes the pre-trained model weights and injects trainable low-rank decomposition matrices (W + BA, rank r much smaller than d) into each layer of the Transformer."
+      },
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "made the condition precise",
+        "before": "LoRA has limitations in batch processing different tasks with varying A and B matrices in a single forward pass, which can increase inference latency if not handled carefully.",
+        "after": "A limitation: if A and B are merged into W to avoid extra latency, inputs for different tasks with different A and B cannot easily be batched in one forward pass."
+      }
+    ],
+    "result": "corrected"
+  }
 }

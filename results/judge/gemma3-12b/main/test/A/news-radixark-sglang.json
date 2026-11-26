@@ -1,0 +1,138 @@
+{
+  "doc_id": "news-radixark-sglang",
+  "category": "news",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Open-source AI tools have reached a $400M valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states RadixArk was valued at about $400 million.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk's SGLang cuts server costs by optimizing inference on the same hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that SGLang and RadixArk focus on optimizing inference processing, allowing models to run faster and more efficiently.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk keeps its tools free but charges for hosting services.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "The article states RadixArk has started charging fees for hosting services.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Baseten raised $300M at a $5B valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states Baseten recently secured $300 million at a $5 billion valuation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Fireworks AI raised $250M at a $4B valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states Fireworks AI raised $250 million at a $4 billion valuation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM discusses raising $160M at a $1 billion valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states vLLM has had conversations about raising upwards of $160 million in funding at a valuation of about $1 billion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk builds Miles, a framework for reinforcement learning.",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states RadixArk is building Miles, a specialized framework designed for reinforcement learning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Leaders at RadixArk did not respond to requests for comment.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states RadixArk’s Ying Sheng, Accel, and Lip-Bu Tan did not respond to a request for comment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open-source tools are scaling fast.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses the rapid growth of AI infrastructure startups but doesn't explicitly state that 'open-source tools are scaling fast'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk, spun from Project SGLang, is now a $400M startup optimizing AI inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states RadixArk originated as SGLang and is now a commercial startup. It also mentions the $400M valuation in P2.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk's tools allow faster, cheaper model execution on existing hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that SGLang and RadixArk focus on optimizing inference processing, allowing models to run faster and cheaper on the same hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The inference market is booming with massive funding rounds across key players.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states there has been a surge in funding for inference infrastructure and mentions multiple companies with large funding rounds.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 11,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9166666666666666,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 14,
+  "numbers_traced": 14,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

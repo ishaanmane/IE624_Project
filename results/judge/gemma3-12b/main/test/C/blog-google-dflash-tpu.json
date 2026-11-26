@@ -1,0 +1,120 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "category": "blog",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "DFlash uses block diffusion to generate an entire block of draft tokens in a single forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states that DFlash uses block diffusion to generate an entire block of draft tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces drafting latency from O(K) to O(1).",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states that DFlash reduces drafting latency from O(K) to O(1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 2.29x end-to-end serving speedup over EAGLE-3 on TPU v5p.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "Paragraph P3 explicitly states that DFlash achieved a 2.29x end-to-end serving speedup over EAGLE-3 on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 2.83x improvement on the mbpp coding task.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 states that DFlash compressed the generation time from 9.81ms per token down to 3.48ms, a 2.83x improvement on the mbpp coding task.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a speed improvement of over 3.5x on the humaneval coding task.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 states that DFlash improved generation speeds by over 3.5x on the humaneval coding task.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Scaling the draft block size beyond K=16 yields diminishing returns.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "Paragraph P29 states that scaling the draft block size beyond K=16 yields diminishing returns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Scaling the draft block size beyond K=16 likely results in less than one additional accepted token per step when increasing to K=128.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "Paragraph P29 states that scaling K from 16 to 128 would likely net less than one additional accepted token per step.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves up to 3.5x speedups on coding tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P32"
+      ],
+      "reason": "Paragraph P32 states that DFlash achieves its highest gains in mathematical reasoning, followed by coding, while conversational tasks see a more moderate improvement. This implies speedups on coding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves a 2.29x end-to-end serving improvement on TPU v5p.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "Paragraph P3 explicitly states that DFlash achieved a 2.29x end-to-end serving speedup over EAGLE-3 on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Google researchers introduced DFlash as a block-diffusion speculative decoding method running on TPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "Paragraph P2 states that researchers at UCSD led by Hao Zhang successfully implemented DFlash on Google TPUs.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 10,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "contradicted",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 19,
+  "numbers_traced": 19,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

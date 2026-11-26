@@ -1,0 +1,224 @@
+{
+  "doc_id": "blog-google-specdec",
+  "category": "blog",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Speculative decoding computes multiple tokens in parallel, inspired by speculative execution.",
+      "label": "supported",
+      "paragraphs": [
+        "P15",
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "reason": "The article states that speculative decoding is inspired by speculative execution and computes multiple tokens in parallel.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speed boost via parallelism",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "reason": "The article states that speculative decoding provides speed boosts through parallelism.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative sampling generates tokens while keeping the same output distribution.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that speculative sampling keeps the same output distribution while generating tokens.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Same output, faster flow",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about 'faster flow' or a direct connection to it.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A 60M model runs ~3x faster than an 11B model on translation tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "The article states that a 60M model runs ~3x faster than an 11B model on translation tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "3x faster in translation",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "The article states that the 60M model runs ~3x faster than the 11B model on translation tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In translation and summarization, inference speed improves by 2x to 3x.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P22"
+      ],
+      "reason": "The article states that inference speed improves by 2x to 3x in translation and summarization tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "2x–3x speed gains",
+      "label": "supported",
+      "paragraphs": [
+        "P24"
+      ],
+      "reason": "The article states that the technique is growing, with more innovations needed for full potential.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The technique is growing, with more innovations needed for full potential.",
+      "label": "supported",
+      "paragraphs": [
+        "P24"
+      ],
+      "reason": "The article states that the technique is still evolving and more innovations are needed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Still evolving",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P12",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states that speculative decoding accelerates inference without sacrificing output quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faster AI without loss.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P12",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states that speculative decoding accelerates inference without sacrificing output quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding accelerates large language model inference without sacrificing output quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P22"
+      ],
+      "reason": "The article states that speculative decoding achieves 2x–3x speedups in translation and summarization tasks by computing tokens in parallel.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It achieves 2x–3x speedups in translation and summarization tasks by computing tokens in parallel.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about 'Did you know AI can speed up inference without losing quality?'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know AI can speed up inference without losing quality?",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P23",
+        "P24"
+      ],
+      "reason": "The article states that speculative decoding is transforming how large language models perform inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding is transforming how large language models perform inference.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "It enables faster, cheaper outputs by computing multiple tokens in parallel, inspired by computer architecture techniques.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P15",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states that speculative decoding reduces inference times for LLMs significantly by computing several tokens in parallel, inspired by speculative execution techniques from computer hardware",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method maintains the same output distribution as standard decoding while boosting concurrency.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that speculative decoding guarantees an identical output distribution as standard decoding while increasing concurrency through parallel computation",
+      "article_mode": "full"
+    },
+    {
+      "text": "In translation and summarization tasks, it delivers 2x to 3.0x speedups over traditional methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article explicitly states that in translation and summarization tasks, the method saw ~2x–3x improvements",
+      "article_mode": "full"
+    },
+    {
+      "text": "A 60M model can match the performance of an 11B model with up to three times faster inference.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "The article states that a 60M model can provide reasonable approximations for an 11B model in easy cases, but does not claim it can match the performance of an 11B model",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 15,
+  "contradicted": 1,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.7894736842105263,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 14,
+  "numbers_traced": 14,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

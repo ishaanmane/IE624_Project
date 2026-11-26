@@ -1,0 +1,363 @@
+{
+  "doc_id": "paper-lora",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "LoRA replaces weight updates with a low-rank decomposition BA.",
+      "label": "supported",
+      "paragraphs": [
+        "P28",
+        "P29",
+        "P30",
+        "P31",
+        "P32"
+      ],
+      "reason": "The article states that W + ∆W = W + BA, where B and A are trainable matrices, and W is frozen.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Only two small matrices A and B are trained while original weights stay frozen.",
+      "label": "supported",
+      "paragraphs": [
+        "P28",
+        "P29",
+        "P30",
+        "P31"
+      ],
+      "reason": "The article explicitly states that matrices A and B are trainable while the original weights are frozen.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On WikiSQL, accuracy reaches 73.4%.",
+      "label": "supported",
+      "paragraphs": [
+        "P58",
+        "P59"
+      ],
+      "reason": "Table 4 shows WikiSQL accuracy of 73.4% using LoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On MultiNLI-matched, it hits 89.5%.",
+      "label": "supported",
+      "paragraphs": [
+        "P58",
+        "P59"
+      ],
+      "reason": "Table 4 shows MultiNLI-matched accuracy of 89.5% using LoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SAMSum Rouge-L scores 2.53.",
+      "label": "supported",
+      "paragraphs": [
+        "P58",
+        "P59"
+      ],
+      "reason": "Table 4 shows SAMSum Rouge-L score of 2.53 using LoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Accuracy on key tasks",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not list all the tasks that are covered.",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM usage drops from 1.2TB to 350GB.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that LoRA reduces VRAM consumption to 350GB.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoint size shrinks 10,000x—down to 35MB.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states the checkpoint size is reduced by roughly 10,000x (from 350GB to 35MB).",
+      "article_mode": "full"
+    },
+    {
+      "text": "VRAM drops to 350GB",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article explicitly states that VRAM usage drops to 350GB.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The adaptation matrix has a very low intrinsic rank.",
+      "label": "supported",
+      "paragraphs": [
+        "P82",
+        "P83",
+        "P84",
+        "P85",
+        "P86"
+      ],
+      "reason": "The article discusses and provides empirical evidence for the low rank of ∆W.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Most useful updates come from just one or two directions.",
+      "label": "supported",
+      "paragraphs": [
+        "P83",
+        "P84",
+        "P85",
+        "P86"
+      ],
+      "reason": "Figure 3 and related text show that only a few singular vectors are important.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Only one or two directions",
+      "label": "supported",
+      "paragraphs": [
+        "P83",
+        "P84",
+        "P85",
+        "P86"
+      ],
+      "reason": "The article states that a rank of one suffices for adapting certain weights.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA may fail on tasks in different languages.",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article explicitly mentions that LoRA might not work well in different languages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It misses features that need full model retraining.",
+      "label": "supported",
+      "paragraphs": [
+        "P31",
+        "P89"
+      ],
+      "reason": "The article states that full fine-tuning may be needed for certain tasks and that LoRA's effectiveness depends on the task.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Limitation in new languages",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article explicitly mentions that LoRA might fail if the downstream task is in a different language than the pre-training data.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA adapts with minimal changes.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article states LoRA freezes pretrained weights and injects trainable rank decomposition matrices, greatly reducing trainable parameters. It also highlights the efficiency gains and lack of latency",
+      "article_mode": "full"
+    },
+    {
+      "text": "Source in the description.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article explicitly states LoRA's purpose is to enable efficient fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Key takeaway",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention 'LoRA Explained #Shorts'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA Explained #Shorts",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article describes LoRA as adding trainable rank decomposition matrices and reducing the number of trainable parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA enables efficient fine-tuning of large language models by updating only low-rank matrices.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P37"
+      ],
+      "reason": "The article states LoRA reduces VRAM requirement by 3 times and checkpoint size by 10,000x.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It achieves strong performance on key benchmarks while drastically reducing VRAM and storage needs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37"
+      ],
+      "reason": "The article claims LoRA performs on-par or better than fine-tuning despite fewer trainable parameters and lower hardware requirements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This makes LLM adaptation accessible even on limited hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article explicitly states that LoRA lowers the hardware barrier to entry.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know you can fine-tune LLMs with almost zero cost?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention 'Did you know you can fine-tune LLMs with almost zero cost?'",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA revolutionizes how we adapt large language models.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article describes LoRA as a revolutionary approach to adapting large language models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Instead of retraining all parameters, it adds only low-rank matrices to the pre-trained weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P28"
+      ],
+      "reason": "The article explains that LoRA freezes pretrained weights and adds trainable rank decomposition matrices.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This drastically cuts VRAM usage and checkpoint size.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37"
+      ],
+      "reason": "The article states LoRA drastically reduces VRAM usage and checkpoint size.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA achieves strong performance on benchmarks like WikiSQL and MultiNLI without full fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article mentions LoRA achieves strong performance on benchmarks like WikiSQL and MultiNLI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It reduces VRAM from 1.2TB to just 350GB and checkpoints by 10,000x.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article quantifies the reduction in VRAM and checkpoint size with specific numbers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method relies on a small intrinsic rank—only one or two directions capture most useful updates.",
+      "label": "supported",
+      "paragraphs": [
+        "P28",
+        "P80"
+      ],
+      "reason": "The article hypothesizes and empirically demonstrates that the updates to weights have a low 'intrinsic rank'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This suggests that only a small portion of the model needs adjustment.",
+      "label": "supported",
+      "paragraphs": [
+        "P89"
+      ],
+      "reason": "The article states that only a small portion of the model needs adjustment based on their analysis of singular vectors.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA works best when tasks are similar to pre-training data.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses scenarios where LoRA might not perform well (e.g., tasks in different languages), but it states that LoRA works best when tasks are similar to pre-training data.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It may fail for tasks in different languages due to missing critical features.",
+      "label": "supported",
+      "paragraphs": [
+        "P80"
+      ],
+      "reason": "The article explicitly states that 'if the downstream task were in a different language than the one used for pre-training, retraining the entire model...could outperform LoRA with a small r.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "What would you do if you could fine-tune an LLM with minimal compute cost?",
+      "label": "supported",
+      "paragraphs": [
+        "P77",
+        "P78",
+        "P79"
+      ],
+      "reason": "The article proposes LoRA as an efficient adaptation strategy to reduce compute costs associated with fine-tuning large language models. It highlights the benefits of LoRA in terms of reducing memory,",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 33,
+  "supported": 29,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.8787878787878788,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 11,
+  "numbers_traced": 9,
+  "number_traceability": 0.8181818181818182,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

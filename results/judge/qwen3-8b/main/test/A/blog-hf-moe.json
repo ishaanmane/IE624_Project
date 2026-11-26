@@ -1,0 +1,421 @@
+{
+  "doc_id": "blog-hf-moe",
+  "category": "blog",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "MoEs replace dense layers with sparse ones.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P8",
+        "P7",
+        "P11",
+        "P34"
+      ],
+      "reason": "The article states that MoEs replace every FFN layer of the transformer model with an MoE layer, which is composed of a gate network and a certain number of experts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A gate network routes each token to one or more experts based on learned parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P22",
+        "P34"
+      ],
+      "reason": "The article states that the gate network or router determines which tokens are sent to which expert, and it is composed of learned parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Sparse Layers Replace Dense",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P7"
+      ],
+      "reason": "The article states that sparse MoE layers are used instead of dense feed-forward network (FFN) layers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Equivalence to a 12B model with 47B VRAM needs.",
+      "label": "supported",
+      "paragraphs": [
+        "P11"
+      ],
+      "reason": "The article states that a MoE like Mixtral 8x7B requires enough VRAM to hold a dense 47B parameter model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faster Inference",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11"
+      ],
+      "reason": "The article states that MoEs have faster inference compared to a model with the same number of parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reduces router computation.",
+      "label": "supported",
+      "paragraphs": [
+        "P35",
+        "P36"
+      ],
+      "reason": "The article states that Switch Transformers use a simplified single-expert strategy, which reduces router computation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Halves per-expert batch sizes.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article states that using a single-expert strategy reduces communication costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Cuts communication costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P34",
+        "P35",
+        "P36"
+      ],
+      "reason": "The article discusses Switch Transformers, which is a specific implementation of MoEs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers",
+      "label": "supported",
+      "paragraphs": [
+        "P35",
+        "P36"
+      ],
+      "reason": "The article states that Switch Transformers reduce router computation by using a simplified single-expert strategy.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reduces router computation",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article states that using a single-expert strategy reduces the batch size of each expert by at least half.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Halves per-expert batch sizes",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article states that using a single-expert strategy cuts communication costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Cuts communication costs",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that sparse models perform disproportionately well on knowledge-heavy tasks like TriviaQA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs excel on knowledge tasks like TriviaQA.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that sparse models do worse than dense counterparts in reasoning-heavy tasks like SuperGLUE.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They underperform on reasoning tasks like SuperGLUE.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that the performance of sparse models varies depending on the task, with better performance on larger tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Task Performance Varies",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "MoEs are more prone to overfitting.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P51",
+        "P55",
+        "P57",
+        "P60"
+      ],
+      "reason": "The article states that sparse models are more prone to overfitting compared to dense models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Stronger regularization like higher dropout is needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P51",
+        "P55",
+        "P57",
+        "P60"
+      ],
+      "reason": "The article states that sparse models are more prone to overfitting and suggests exploring higher regularization like dropout within the experts themselves.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Overfitting Risk",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P51",
+        "P55",
+        "P57",
+        "P60"
+      ],
+      "reason": "The article states that sparse models are more prone to overfitting, which is referred to as overfitting risk.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs balance speed and capacity.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11",
+        "P26",
+        "P32",
+        "P33"
+      ],
+      "reason": "The article states that MoEs provide benefits like efficient pretraining and faster inference compared to dense models, which implies a balance between speed and capacity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Source in the description.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about a source in the description.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Takeaway",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about a takeaway.",
+      "article_mode": "full"
+    },
+    {
+      "text": "How MoE Models Work #Shorts",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about how MoE Models Work #Shorts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Discover how Mixture of Experts models work and why they're changing AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P8",
+        "P9",
+        "P11",
+        "P12"
+      ],
+      "reason": "The article discusses the structure of MoEs, their training, and real-world performance differences across tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Learn about their structure, training, and real-world performance differences across tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P4",
+        "P11",
+        "P26",
+        "P32"
+      ],
+      "reason": "The article states that MoEs allow for efficient pretraining and faster inference without requiring a larger model, implying that AI can be smarter without being bigger.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know AI can be smarter without being bigger？",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P11"
+      ],
+      "reason": "The article states that MoEs split models into experts, with each expert being a neural network.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs split models into experts.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P11",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states that each token can be sent to one or more experts, depending on the routing mechanism.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Each token picks one or more experts.",
+      "label": "supported",
+      "paragraphs": [
+        "P51",
+        "P55",
+        "P57"
+      ],
+      "reason": "The article states that performance varies by task, with sparse models performing better on knowledge-heavy tasks and worse on reasoning-heavy tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance varies by task.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P51",
+        "P55",
+        "P57",
+        "P60"
+      ],
+      "reason": "The article states that overfitting is a risk for sparse models, which is referred to as overfitting risk.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Overfitting is a risk too.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P4",
+        "P8",
+        "P9",
+        "P11"
+      ],
+      "reason": "The article states that MoEs are reshaping large language model design by enabling efficient pretraining and faster inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixture of Experts (MoEs) are reshaping large language model design.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "They replace dense layers with sparse expert networks routed by a gate.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P21",
+        "P22",
+        "P34"
+      ],
+      "reason": "The article states that MoEs replace dense feed-forward network (FFN) layers with sparse MoE layers composed of a gate network and experts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This allows models to achieve dense-model-level performance with far less VRAM.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11"
+      ],
+      "reason": "The article states that MoEs allow models to achieve dense-model-level performance with far less VRAM, as only some parameters are used during inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For example, Mixtral 8x7B matches a 12B dense model's speed while using only 47B VRAM due to shared parameters.",
+      "label": "supported",
+      "paragraphs": [
+        "P11"
+      ],
+      "reason": "The article explicitly mentions that Mixtral 8x7B matches a 12B dense model's speed while using only 47B VRAM due to shared parameters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance peaks on knowledge tasks like TriviaQA but drops on reasoning tasks like SuperGLUE.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that sparse models perform disproportionately well on knowledge-heavy tasks like TriviaQA but worse on reasoning-heavy tasks like SuperGLUE.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shows MoEs are not universally superior.",
+      "label": "supported",
+      "paragraphs": [
+        "P49",
+        "P50"
+      ],
+      "reason": "The article states that sparse models are more prone to overfitting and require stronger regularization, such as higher dropout rates in the experts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They also face overfitting risks requiring stronger regularization.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P49",
+        "P51",
+        "P53"
+      ],
+      "reason": "The article states that MoEs are efficient but introduce tradeoffs in task suitability and stability, such as challenges in fine-tuning and overfitting risks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "While efficient, MoEs introduce tradeoffs in task suitability and stability.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not provide information on how to balance model efficiency with task-specific performance in real-world applications.",
+      "article_mode": "full"
+    },
+    {
+      "text": "How do you balance model efficiency with task-specific performance in real-world applications?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 38,
+  "supported": 31,
+  "contradicted": 0,
+  "not_found": 7,
+  "judge_errors": 0,
+  "faithfulness": 0.8157894736842105,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 5,
+  "numbers_traced": 5,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

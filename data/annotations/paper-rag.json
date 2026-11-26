@@ -3,46 +3,83 @@
   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Ishaan",
   "key_points": [
     {
-      "text": "The main contribution is introducing RAG models, which combine pre-trained parametric and non-parametric memory for language generation, achieving state-of-the-art results on open-domain QA tasks.",
+      "text": "RAG is a general-purpose fine-tuning recipe that combines a pre-trained seq2seq generator (parametric memory) with a dense vector index of Wikipedia accessed by a pre-trained neural retriever (non-parametric memory), in two formulations: RAG-Sequence and RAG-Token.",
       "paragraphs": [
         "P1",
-        "P24",
-        "P26"
+        "P4"
       ]
     },
     {
-      "text": "RAG models work by using a pre-trained retriever to access a dense vector index of Wikipedia and combining it with a pre-trained seq2seq model for generation, with two formulations: RAG-Sequence and RAG-Token.",
+      "text": "RAG sets a new state of the art on all four open-domain QA tasks (Natural Questions, TriviaQA, WebQuestions, CuratedTrec), e.g. RAG-Sequence reaches 44.5 exact match on Natural Questions.",
       "paragraphs": [
-        "P1",
-        "P4",
-        "P6"
+        "P26",
+        "P28"
       ]
     },
     {
-      "text": "RAG-Token achieves 44.1% Exact Match (EM) on Natural Questions (NQ), outperforming parametric-only models like BART (15.1%) and task-specific retrieve-and-extract architectures.",
+      "text": "In human evaluation of Jeopardy question generation, RAG was judged more factual than BART in 42.7% of cases versus 7.1% for BART.",
       "paragraphs": [
-        "P28",
-        "P29"
+        "P31"
       ]
     },
     {
-      "text": "A key limitation is that RAG relies on a fixed document index, which means it cannot update its world knowledge without retraining or replacing the non-parametric memory.",
+      "text": "On FEVER fact verification, RAG comes within 4.3% of state-of-the-art pipeline models without needing intermediate retrieval supervision.",
+      "paragraphs": [
+        "P5",
+        "P33"
+      ]
+    },
+    {
+      "text": "RAG's knowledge can be updated without retraining by swapping its document index: with matched indices it answers 70% (2016) and 68% (2018) of world-leader questions correctly, versus 12% and 4% with mismatched indices.",
       "paragraphs": [
         "P50",
         "P54"
       ]
-    },
-    {
-      "text": "RAG models generate more specific, diverse, and factual language than parametric-only baselines, with RAG-Token achieving 89.5% on the MS-MARCO task and 90.6% on the FVR-2 task.",
-      "paragraphs": [
-        "P30",
-        "P32",
-        "P34"
-      ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 0,
+        "severity": "minor",
+        "note": "merged method into contribution. Dropped irrelevant cite P24 (Jeopardy data splits)",
+        "before": "The main contribution is introducing RAG models, which combine pre-trained parametric and non-parametric memory for language generation, achieving state-of-the-art results on open-domain QA tasks.",
+        "after": "RAG is a general-purpose fine-tuning recipe that combines a pre-trained seq2seq generator (parametric memory) with a dense vector index of Wikipedia accessed by a pre-trained neural retriever (non-parametric memory), in two formulations: RAG-Sequence and RAG-Token."
+      },
+      {
+        "kp": 1,
+        "severity": "major",
+        "note": "old KP2 misread a merged table: '15.1' is BART's Jeopardy BLEU-1 (Table 2), not NQ exact match",
+        "before": "RAG models work by using a pre-trained retriever to access a dense vector index of Wikipedia and combining it with a pre-trained seq2seq model for generation, with two formulations: RAG-Sequence and RAG-Token.",
+        "after": "RAG sets a new state of the art on all four open-domain QA tasks (Natural Questions, TriviaQA, WebQuestions, CuratedTrec), e.g. RAG-Sequence reaches 44.5 exact match on Natural Questions."
+      },
+      {
+        "kp": 2,
+        "severity": "major",
+        "note": "old KP4: '89.5% on MS-MARCO' is actually FEVER-2 accuracy (merged table) and '90.6%' does not appear in the paper",
+        "before": "RAG-Token achieves 44.1% Exact Match (EM) on Natural Questions (NQ), outperforming parametric-only models like BART (15.1%) and task-specific retrieve-and-extract architectures.",
+        "after": "In human evaluation of Jeopardy question generation, RAG was judged more factual than BART in 42.7% of cases versus 7.1% for BART."
+      },
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "new point replacing a duplicate",
+        "before": "A key limitation is that RAG relies on a fixed document index, which means it cannot update its world knowledge without retraining or replacing the non-parametric memory.",
+        "after": "On FEVER fact verification, RAG comes within 4.3% of state-of-the-art pipeline models without needing intermediate retrieval supervision."
+      },
+      {
+        "kp": 4,
+        "severity": "major",
+        "note": "old KP3 stated the OPPOSITE of the paper (claimed RAG cannot update knowledge without retraining. The paper shows index hot-swapping as an advantage)",
+        "before": "RAG models generate more specific, diverse, and factual language than parametric-only baselines, with RAG-Token achieving 89.5% on the MS-MARCO task and 90.6% on the FVR-2 task.",
+        "after": "RAG's knowledge can be updated without retraining by swapping its document index: with matched indices it answers 70% (2016) and 68% (2018) of world-leader questions correctly, versus 12% and 4% with mismatched indices."
+      }
+    ],
+    "result": "corrected"
+  }
 }

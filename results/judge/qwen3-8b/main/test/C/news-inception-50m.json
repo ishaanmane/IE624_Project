@@ -1,0 +1,231 @@
+{
+  "doc_id": "news-inception-50m",
+  "category": "news",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A new method is changing how AI creates code.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P9",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models are being used for software development and that they offer significant improvements in efficiency and speed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI builds code differently compared to traditional methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P9",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models are being used for software development and that they offer significant improvements in efficiency and speed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models modify responses step by step.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P6",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models take a more holistic approach, modifying the overall structure of a response incrementally rather than step by step.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Auto-regression predicts words one at a time.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states that auto-regression models like GPT-5 and Gemini work sequentially, predicting each next word or word fragment based on the previously processed material.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models work differently from auto-regressive methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models are structurally different from auto-regression models and that they take a more holistic approach.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Latency drops with diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models can process many operations simultaneously, allowing for significantly lower latency in complex tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Compute cost falls with diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models conserve on compute cost and that they can process many operations simultaneously, reducing compute needs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Efficiency improves for real tasks with diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models conserve on latency and compute cost, indicating improved efficiency for real tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models generate text and code by gradually modifying responses.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models reduce latency and compute needs compared to traditional methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models reduce latency and compute needs compared to traditional methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models reduce latency and compute needs compared to traditional methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shift could reshape how AI supports real-world software development.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models are being used for software development and that they offer significant improvements in efficiency and speed, which could reshape how AI supports real-world软件.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models change how code and text are generated.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models take a more holistic approach, modifying the overall structure of a response incrementally rather than word-by-word.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They modify responses gradually instead of word-by-word.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models take a more holistic approach, modifying the overall structure of a response incrementally rather than word-by-word.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Real-world efficiency is rising with the shift to diffusion models.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P14"
+      ],
+      "reason": "The article states that diffusion models take a more holistic approach, modifying the overall structure of a response incrementally rather than predicting words sequentially.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models differ from traditional auto-regressive systems by modifying response structures incrementally rather than predicting words sequentially.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "This approach cuts latency and compute costs, making it more practical for daily software development.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models help conserve on latency and compute cost, and that they are faster and more efficient than existing autoregressive technologies.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Auto-regression remains dominant due to proven performance in current AI tools.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P7"
+      ],
+      "reason": "The article states that auto-regression models dominate text-based AI services and have been hugely successful, which implies their dominance due to proven performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models offer a promising alternative with better efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article highlights that diffusion models offer a different approach with potential advantages in efficiency and performance, suggesting they are a promising alternative.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Developers adopting new AI paradigms may see the next leap in code generation.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article suggests that diffusion models could lead to significant improvements in code generation efficiency and performance, implying a potential leap for developers adopting these paradigms.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 17,
+  "contradicted": 1,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.8947368421052632,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,133 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "category": "blog",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "DFlash uses block diffusion to generate an entire block of draft tokens in a single forward pass.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P13",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash uses block diffusion to generate an entire block of draft tokens in a single forward pass.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash reduces drafting latency from O(K) to O(1).",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P13",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that DFlash reduces drafting latency from O(K) to O(1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 2.29x end-to-end serving speedup over EAGLE-3 on TPU v5p.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that DFlash achieved a 2.29x end-to-end serving speedup over EAGLE-3 on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a 2.83x improvement on the mbpp coding task.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that DFlash achieved a 2.83x improvement on the mbpp coding task.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieved a speed improvement of over 3.5x on the humaneval coding task.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that DFlash achieved a speed improvement of over 3.5x on the humaneval coding task.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Scaling the draft block size beyond K=16 yields diminishing returns.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article states that scaling the draft block size beyond K=16 yields diminishing returns.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Scaling the draft block size beyond K=16 likely results in less than one additional accepted token per step when increasing to K=128.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that DFlash achieves up to 3.5x speedups on coding tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves up to 3.5x speedups on coding tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article states that DFlash achieved a 2.29x end-to-end serving improvement on TPU v5p.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DFlash achieves a 2.29x end-to-end serving improvement on TPU v5p.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P13",
+        "P14",
+        "P21"
+      ],
+      "reason": "The article states that Google researchers introduced DFlash as a block-diffusion speculative decoding method running on TPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Google researchers introduced DFlash as a block-diffusion speculative decoding method running on TPUs.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 19,
+  "numbers_traced": 19,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

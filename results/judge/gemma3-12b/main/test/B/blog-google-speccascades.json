@@ -1,0 +1,220 @@
+{
+  "doc_id": "blog-google-speccascades",
+  "category": "blog",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Speculative cascades combine speculative decoding and standard cascades to improve efficiency and reduce costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P6",
+        "P21",
+        "P29"
+      ],
+      "reason": "The article explicitly states that speculative cascades combine speculative decoding and standard cascades to improve efficiency and reduce costs. (P2, P6, P21, P29)",
+      "article_mode": "full"
+    },
+    {
+      "text": "A small model drafts an answer. A larger model verifies it in parallel. A rule decides per token whether to accept or defer.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "Paragraphs P21 and P22 describe the process of a small model drafting an answer, a larger model verifying it in parallel, and a deferral rule making per-token decisions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The deferral rule checks both models. It chooses based on output quality. This allows per-token flexibility.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P23",
+        "P24"
+      ],
+      "reason": "Paragraph P21 states the deferral rule checks both models. Paragraph P23 highlights the flexibility of the deferral rule. Paragraph P24 provides examples of how the rule can be implemented.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On GSM8K prompts, speculative cascades reach correct solutions faster than regular speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P27"
+      ],
+      "reason": "Paragraph P27 explicitly states that speculative cascades reach correct solutions faster than regular speculative decoding on GSM8K prompts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For same output quality, they generate more tokens per large model call than speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P28"
+      ],
+      "reason": "Paragraph P28 states that for the same quality level, speculative cascades generate more tokens per call to the larger model compared to speculative decoding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding can reject good drafts. This loses speed and harms output quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P19"
+      ],
+      "reason": "Paragraph P17 describes how speculative decoding can reject good drafts, leading to lost speed and potentially harming output quality. Paragraph P19 reinforces this point.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades avoid rejecting good drafts that speculative decoding might miss.",
+      "label": "supported",
+      "paragraphs": [
+        "P21"
+      ],
+      "reason": "Paragraph P21 explains that speculative cascades avoid rejecting good drafts by using a flexible deferral rule.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades use small model drafts verified by large models to speed up LLM inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P21"
+      ],
+      "reason": "Paragraph P21 describes speculative cascades as using small model drafts verified by large models to speed up LLM inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "They reduce computational costs while maintaining or improving output quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P29"
+      ],
+      "reason": "Paragraph P6 states that speculative cascades reduce computational costs while maintaining or improving output quality. Paragraph P29 reiterates this benefit.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show faster correct answers and better cost-efficiency on GSM8K prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P27",
+        "P28"
+      ],
+      "reason": "Paragraph P27 mentions faster correct answers and paragraph P28 highlights better cost-efficiency on GSM8K prompts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new AI method cuts LLM latency and cost.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "Paragraph P29 describes speculative cascades as cutting LLM latency and cost.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Uses small model drafts verified by large models.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "Paragraphs P21 and P22 describe the use of small model drafts verified by large models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Flexible deferral rule makes per-token decisions.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P24"
+      ],
+      "reason": "Paragraph P21 mentions a flexible deferral rule. Paragraph P24 explains that this rule makes per-token decisions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Delivers faster, better quality outputs.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P29"
+      ],
+      "reason": "Paragraph P6 states that speculative cascades deliver better output quality at a lower computational cost. Paragraph P29 describes them as delivering faster, better quality outputs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new hybrid approach called speculative cascades combines speculative decoding with standard cascades to boost LLM efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P29"
+      ],
+      "reason": "Paragraph P21 describes speculative cascades as a hybrid approach combining speculative decoding and standard cascades. Paragraph P29 states that this combination boosts LLM efficiency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It uses a smaller model to generate draft answers that are then verified in parallel by a larger model.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22",
+        "P5",
+        "P6",
+        "P20"
+      ],
+      "reason": "Paragraph P21 states that speculative cascades involve a smaller model generating a draft output that a larger model then quickly verifies in parallel. Paragraph P22 illustrates this with the Buzz Ald",
+      "article_mode": "full"
+    },
+    {
+      "text": "The flexible deferral rule dynamically decides per token whether to accept the draft or defer to the large model.",
+      "label": "supported",
+      "paragraphs": [
+        "P21"
+      ],
+      "reason": "Paragraph P21 explicitly states: 'The key innovation is replacing the strict verification of speculative decoding with a flexible “deferral rule”. This rule dynamically decides, on a token-by-token",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method achieves faster correct solutions on GSM8K and better cost-quality trade-offs.",
+      "label": "supported",
+      "paragraphs": [
+        "P27",
+        "P28"
+      ],
+      "reason": "Paragraph P27 mentions that speculative cascading can reach a correct solution faster than regular speculative decoding on the GSM8K dataset. Paragraph P28 states that speculative cascades provide",
+      "article_mode": "full"
+    },
+    {
+      "text": "For the same output quality it generates more tokens per large model call than standard speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P28"
+      ],
+      "reason": "Paragraph P28 explicitly states: 'This means for the same quality level as speculative decoding, our method is faster, i.e., generates more tokens per call to the larger model.'",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 19,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

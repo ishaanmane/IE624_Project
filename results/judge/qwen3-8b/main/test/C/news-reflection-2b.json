@@ -1,0 +1,236 @@
+{
+  "doc_id": "news-reflection-2b",
+  "category": "news",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Reflection AI raised $2B.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Reflection AI raised $2 billion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI has an $8B valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Reflection AI has an $8 billion valuation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's valuation increased 15x from $545M to $8B.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states the valuation increased 15x from $545 million to $8 billion, which is a 15x increase from $545M (which would be $8.175B), not exactly $8B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI trains frontier-scale models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that Reflection AI is aiming to release a frontier language model trained on 'tens of trillions of tokens' and mentions building a large-scale LLM and reinforcement learning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a large-scale LLM and reinforcement learning platform.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that Reflection AI built a large-scale LLM and reinforcement learning platform capable of training massive Mixture-of-Experts (MoEs) models at frontier scale.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI shared model weights.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that Reflection AI shared model weights, but rather that they will release model weights for public use.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anyone can use and modify Reflection AI's model weights freely.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states that Reflection AI will release model weights for public use, implying anyone can use and modify them.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Big enterprises benefit from Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that large enterprises benefit from open model weights as they can run them on their infrastructure and control costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gain ownership is possible through Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that large enterprises can have ownership over the models by using open model weights.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Control costs is achievable with Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that large enterprises can control costs with open model weights.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customize workloads is possible with Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that large enterprises can customize models for various workloads using open model weights.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DeepSeek and Qwen show non-American labs can lead.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that DeepSeek and Qwen show non-American labs can lead in AI development.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The global standard could shift fast due to open AI strategies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that if the U.S. doesn't act, the global standard of intelligence will be built by someone else, implying a fast shift due to open AI strategies.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI openness is growing.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P11"
+      ],
+      "reason": "The article states that American technologists have celebrated Reflection AI's mission, indicating growth in AI openness.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI raised $2B to build America’s open frontier AI lab.",
+      "label": "supported",
+      "paragraphs": [
+        "P16"
+      ],
+      "reason": "The article states that Reflection AI raised $2B to get compute resources needed to train new models, which aligns with building America’s open frontier AI lab.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's open model weights empower anyone to use and modify AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that Reflection AI will release model weights for public use, allowing anyone to use and modify AI systems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Big enterprises gain control and cost savings through customization.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that large enterprises can benefit from open models by having ownership, control over costs, and customization for various workloads.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI has raised $2B at an $8B valuation — a 15x jump from its prior $545M value.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article explicitly states that Reflection AI raised $2 billion at an $8 billion valuation, a 15x increase from its previous valuation of $545 million.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a large-scale LLM and reinforcement learning platform capable of training frontier-scale Mixture-of-Experts models.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that Reflection AI built a large-scale LLM and reinforcement learning platform capable of training frontier-scale Mixture-of-Experts models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A key innovation is releasing model weights — allowing anyone to use, modify, and build upon them.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states that Reflection AI's key innovation is releasing model weights, allowing anyone to use and modify them.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This opens the door for enterprises to own their AI, reduce costs, and customize solutions for unique workloads.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that DeepSeek and Qwen proved non-American labs can compete, making open strategies no longer optional for the U.S. and its allies.",
+      "article_mode": "full"
+    },
+    {
+      "text": "With DeepSeek and Qwen proving non-American labs can compete, open strategies are no longer optional.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 22,
+  "supported": 19,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8636363636363636,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.2,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 16,
+  "numbers_traced": 16,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

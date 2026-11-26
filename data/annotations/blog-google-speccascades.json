@@ -30,9 +30,10 @@
       ]
     },
     {
-      "text": "On a standard quality-versus-efficiency graph, speculative cascades consistently provide better trade-offs, generating more tokens per call to the larger model for the same quality level as speculative decoding.",
+      "text": "Standard cascades are sequential: if the small model is not confident, the time spent waiting for it is wasted before the large model starts from scratch.",
       "paragraphs": [
-        "P28"
+        "P4",
+        "P16"
       ]
     },
     {
@@ -42,5 +43,18 @@
         "P26"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "old KP3 duplicated KP2 (same paragraph, same claim)",
+        "before": "On a standard quality-versus-efficiency graph, speculative cascades consistently provide better trade-offs, generating more tokens per call to the larger model for the same quality level as speculative decoding.",
+        "after": "Standard cascades are sequential: if the small model is not confident, the time spent waiting for it is wasted before the large model starts from scratch."
+      }
+    ],
+    "result": "corrected"
+  }
 }

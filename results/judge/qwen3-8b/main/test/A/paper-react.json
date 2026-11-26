@@ -1,0 +1,248 @@
+{
+  "doc_id": "paper-react",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "ReAct is a new method that shows how language models can reason and act together.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P10",
+        "P11",
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states that ReAct is a new method that combines reasoning and acting in language models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct prompts models to mix reasoning and actions.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that ReAct prompts models to mix reasoning and actions in an interleaved manner.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Thoughts in ReAct update internal state without changing the world.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that thoughts in ReAct update the internal state without changing the external environment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct improves on HotpotQA and Fever with better factual grounding.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that ReAct improves on HotpotQA and Fever with better factual grounding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct achieves a 34% gain over imitation learning on ALFWorld.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P47",
+        "P51"
+      ],
+      "reason": "The article states that ReAct achieves a 34% gain over imitation learning on ALFWorld.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct achieves a 10% gain on WebShop compared to imitation learning.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P47",
+        "P51"
+      ],
+      "reason": "The article states that ReAct achieves a 10% gain on WebShop compared to imitation learning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct has higher error rates than Chain-of-Thought due to repeated thoughts.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P34",
+        "P37",
+        "P38"
+      ],
+      "reason": "The article states that ReAct has lower error rates than Chain-of-Thought, not higher.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct fails without clear goal breakdown and relies on manual patterns.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that ReAct improves task solving by combining reasoning and acting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct improves task solving.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that ReAct blends reasoning and action in AI models for better task solving.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct blends reasoning and action in AI models for better task solving.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that ReAct improves factual grounding and outperforms imitation learning on key benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct improves factual grounding and outperforms imitation learning on key benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that ReAct generates thoughts then actions in an interleaved manner.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct generates thoughts then actions.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that errors rise with repetition in ReAct, but the claim is contradicted by the article's statement that this is a specific error pattern.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Errors rise with repetition in ReAct.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P11",
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states that ReAct introduces a new way for language models to combine reasoning and acting in task solving.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct introduces a new way for language models to combine reasoning and acting in task solving.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that ReAct prompts models to generate interleaved thought sequences and actions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct prompts models to generate interleaved thought sequences and actions.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "ReAct updates internal context without altering the environment.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P21"
+      ],
+      "reason": "The article states that ReAct generates thoughts (language) which update the internal context without affecting the external environment. This is explicitly mentioned in P14, where it says 'a thought'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Re,Act outperforms standard methods on HotpotQA and Fever with stronger factual grounding.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P23",
+        "P32",
+        "P36",
+        "P40"
+      ],
+      "reason": "The article states that ReAct outperforms standard methods on HotpotQA and Fever, with stronger factual grounding. This is supported by the results in P10 and P23, which show ReAct's performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct's performance depends heavily on manually designed reasoning patterns and goal decomposition.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P10",
+        "P17",
+        "P23"
+      ],
+      "reason": "The article states that ReAct does not depend heavily on manually designed reasoning patterns and goal decomposition. Instead, it uses a flexible thought space and allows the language model to decide.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Without manual reasoning patterns and goal decomposition, the system may fail to solve complex tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P17"
+      ],
+      "reason": "The article states that without manual reasoning patterns and goal decomposition, the system may fail to solve complex tasks. This is supported by the discussion in P10 and P17 about the importance of",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 15,
+  "contradicted": 3,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.7894736842105263,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 2,
+  "numbers_traced": 2,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

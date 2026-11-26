@@ -31,10 +31,23 @@
       ]
     },
     {
-      "text": "Contextual Retrieval sets a new precedent for intelligent AI handling of information, potentially leading to more autonomous and context-aware systems.",
+      "text": "Adding a reranking step reduces retrieval errors by up to 67%.",
       "paragraphs": [
-        "P12"
+        "P3"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "old KP4 was generic praise rather than a fact",
+        "before": "Contextual Retrieval sets a new precedent for intelligent AI handling of information, potentially leading to more autonomous and context-aware systems.",
+        "after": "Adding a reranking step reduces retrieval errors by up to 67%."
+      }
+    ],
+    "result": "corrected"
+  }
 }

@@ -1,0 +1,123 @@
+{
+  "doc_id": "news-arcee-thinking",
+  "category": "news",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee's models can be downloaded for on-premises training or used via a cloud-hosted API.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that companies can download the model, train it to their own needs, and use it on premises. Companies can also use Arcee’s cloud-hosted version, accessible via API.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking performs comparably to top open-source models in benchmark tests.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity Large Thinking is comparable to some of the other top open source models, according to the benchmark results it shared with TechCrunch.",
+      "article_mode": "full"
+    },
+    {
+      "text": "OpenRouter data shows it has become one of the top models used with OpenClaw.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that McQuade proudly points to data from OpenRouter that says it has become one of the top models used with OpenClaw.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are released under the Apache 2.0 license.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article states that all of Arcee’s Trinity models are released under the gold standard for OS licenses, Apache 2.0.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models do not outperform leading closed-source models from Anthropic or OpenAI.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that Arcee’s models are not outperforming the closed source models from the big labs like Anthropic or OpenAI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's tiny open-source AI models deliver strong performance in benchmarks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about the performance of Arcee's models in benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models support on-premises training or cloud API use with full Apache 2.0 licensing.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about the compute resources required for Arcee's models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking model matches top open-source benchmarks without requiring massive compute resources.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about the compute resources required for Arcee's models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Apache 2.0 license ensures broad accessibility and collaboration across the community.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P9"
+      ],
+      "reason": "The article states that companies can download the model, train it to their own needs, and use it on premises. Companies can also use Arcee’s cloud-hosted version, accessible via API. Additionally, it",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are designed for on-premises training or cloud API use making them ideal for privacy-focused applications.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P9"
+      ],
+      "reason": "The article states that Arcee’s models are not outperforming the closed source models from the big labs like Anthropic or OpenAI. Additionally, it mentions that all of Arcee’s Trinity models are under",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee doesn't outperform Anthropic or OpenAI in capabilities but delivers strong value through openness and efficiency.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 11,
+  "supported": 7,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.6363636363636364,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

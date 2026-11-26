@@ -1,0 +1,230 @@
+{
+  "doc_id": "paper-selfrag",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "SELF-RAG retrieves information only when needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P17",
+        "P45",
+        "P46"
+      ],
+      "reason": "The article states that SELF-RAG adaptively retrieves passages on-demand and determines if augmenting the continued generation with retrieved passages would be helpful.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG significantly outperforms ChatGPT on open-domain QA, reasoning, and fact verification tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P12",
+        "P13",
+        "P48"
+      ],
+      "reason": "The article states that SELF-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG shows higher citation precision on ASQA, with claims fully supported by evidence.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P48",
+        "P49"
+      ],
+      "reason": "The article states that SELF-RAG shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Some outputs lack full citation support.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P48",
+        "P49"
+      ],
+      "reason": "The article states that SELF-RAG shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users must verify facts using self-generated reflection tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P48",
+        "P49"
+      ],
+      "reason": "The article states that SELF-RAG provides citations for each segment with its self-assessment of whether the output is supported by the passage, leading to easier fact verification.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG checks its own work.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P17",
+        "P45",
+        "P46"
+      ],
+      "reason": "The article states that SELF-RAG generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG uses retrieval and reflection to improve accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P17",
+        "P45",
+        "P46"
+      ],
+      "reason": "The article states that SELF-RAG generates critique tokens to criticize its own output and choose the best one in terms of factuality and overall quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG evaluates its own outputs for better fact verification.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P12",
+        "P13",
+        "P48"
+      ],
+      "reason": "The article states that SELF-RAG outperforms ChatGPT and Llama2-chat on key tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG outperforms ChatGPT and Llama2-chat on key tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P17",
+        "P45",
+        "P46"
+      ],
+      "reason": "The article states that SELF-RAG introduces a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-ref",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG introduces a new framework that improves large language model performance by combining retrieval with self-reflection.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P17",
+        "P45",
+        "P46"
+      ],
+      "reason": "The article states that SELF-RAG adaptively retrieves passages on-demand and determines if augmenting the continued generation with retrieved passages would be helpful.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG trains models to retrieve information only when needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P17",
+        "P45",
+        "P46"
+      ],
+      "reason": "The article states that SELF-RAG generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG uses reflection tokens to evaluate both retrieved content and generated output.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P12",
+        "P13",
+        "P48"
+      ],
+      "reason": "The article states that SELF-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG significantly outperforms ChatGPT and retrieval-augmented Llama2-chat on open-domain QA, reasoning, and fact verification tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P48",
+        "P49"
+      ],
+      "reason": "The article states that SELF-RAG shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG shows superior citation precision on ASQA, meaning its claims are more fully supported by evidence.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P48",
+        "P49"
+      ],
+      "reason": "The article states that SELF-RAG shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG may still produce outputs not fully backed by citations.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Users must verify facts using the model’s self-generated reflection tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P13",
+        "P28",
+        "P44",
+        "P67",
+        "P69"
+      ],
+      "reason": "The article states that SELF-RAG provides citations for each segment with its self-assessment of whether the output is supported by the passage, leading to easier fact verification. It also mentions a",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG brings AI closer to self-aware reasoning.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P13",
+        "P44"
+      ],
+      "reason": "The article states that SELF-RAG enables an LM to generate text with reflection tokens by unifying them as the next token prediction from the expanded model vocabulary. This allows the model to self-e",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 17,
+  "supported": 16,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9411764705882353,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

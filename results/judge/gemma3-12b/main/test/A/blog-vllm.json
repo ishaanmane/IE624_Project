@@ -1,0 +1,126 @@
+{
+  "doc_id": "blog-vllm",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "vLLM achieves up to 24x higher throughput than HuggingFace Transformers.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4"
+      ],
+      "reason": "Paragraph P2 states vLLM delivers up to 24x higher throughput than HuggingFace Transformers. Paragraph P4 confirms this as well.",
+      "article_mode": "full"
+    },
+    {
+      "text": "In real-world tests, vLLM reaches up to 30x higher throughput than the original HF backend.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 mentions an early internal micro-benchmark by LMSYS showed up to 30x higher throughput compared to an initial HF backend.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM cuts GPU usage by 50% for 60K daily requests.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "Paragraph P23 states that vLLM cut the number of GPUs used for serving traffic by 50% and handled an average of 30K requests daily and a peak of 60K.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance gains are best seen in specific sampling cases, not all use cases.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not discuss specific sampling cases or whether performance gains are best seen in those cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM reduces memory waste to under 4%.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "Paragraph P13 states that memory waste only happens in the last block of a sequence and results in near-optimal memory usage, with a mere waste of under 4%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM uses PagedAttention to divide the KV cache into blocks stored in non-contiguous memory space.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "reason": "Paragraphs P9, P10, and P11 describe PagedAttention as dividing the KV cache into blocks stored in non-contiguous memory space.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM introduces a new open-source library for fast and efficient LLM serving using PagedAttention.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "Paragraph P2 introduces vLLM as an open-source library for fast LLM inference and serving, utilizing PagedAttention.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM partitions the KV cache into blocks and stores them in non-contiguous memory, inspired by virtual memory systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P11"
+      ],
+      "reason": "Paragraphs P9 and P11 explain that PagedAttention partitions the KV cache into blocks and stores them in non-contiguous memory, drawing inspiration from virtual memory systems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "vLLM achieves up to 3.5x higher throughput than TGI.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "Paragraphs P4, P5, and P6 state that vLLM achieves up to 3.5x higher throughput than TGI in different settings.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Real-world tests show up to 30x improvement over initial HF backends in Chatbot Arena.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "Paragraph P20 mentions a micro-benchmark showing up to 30x improvement over initial HF backends in Chatbot Arena.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 19,
+  "numbers_traced": 19,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

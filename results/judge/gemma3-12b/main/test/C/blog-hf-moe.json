@@ -1,0 +1,143 @@
+{
+  "doc_id": "blog-hf-moe",
+  "category": "blog",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "MoEs train faster.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P10",
+        "P57",
+        "P77"
+      ],
+      "reason": "The article states that MoEs enable models to be pretrained with far less compute and achieve faster inference compared to dense models (P6). It also acknowledges challenges in fine-tuning (P10) but, ",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers achieved a 4x pre-train speed-up over T5-XXL.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "The article explicitly states that Switch Transformers achieved a 4x pre-train speed-up over T5-XXL (P33).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Flan-MoE outperforms Flan-T5, showing MoEs benefit more from instruction tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P55",
+        "P56"
+      ],
+      "reason": "The article states that Flan-MoE performed significantly better than the MoE and the T5 equivalent during instruction tuning (P56).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixtral 8x7B outperforms Llama 2 70B and has much faster inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P72",
+        "P73"
+      ],
+      "reason": "The article explicitly states that Mixtral 8x7B outperforms Llama 2 70B and has much faster inference (P73).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers use a simplified single-expert strategy that reduces router computation and communication costs while preserving quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "The article states that Switch Transformers use a simplified single-expert strategy that reduces router computation and communication costs while preserving quality (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixture of Experts offer efficient pretraining and faster inference than dense models, but face challenges in training and fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P6"
+      ],
+      "reason": "The article mentions both the benefits of efficient pretraining and faster inference (P6) and the challenges in training and fine-tuning (P10).",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs train fast.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article states that MoEs enable models to be pretrained with far less compute, implying faster training (P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixture of Experts models deliver faster training and inference than dense models.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P10"
+      ],
+      "reason": "The article explicitly states that MoEs offer efficient pretraining and faster inference compared to dense models (P6), while also acknowledging challenges in fine-tuning (P10).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers reduce router costs while maintaining quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "The article states that Switch Transformers use a simplified single-expert strategy that reduces router computation and communication costs while preserving quality (P35).",
+      "article_mode": "full"
+    },
+    {
+      "text": "They achieved a 4x speed-up over T5-XXL during pretraining.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "The article explicitly states that Switch Transformers achieved a 4x speed-up over T5-XXL during pretraining (P33).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Mixtral 8x7B surpasses Llama 2 70B in both performance and inference speed.",
+      "label": "supported",
+      "paragraphs": [
+        "P73"
+      ],
+      "reason": "The article explicitly states that Mixtral 8x7B surpasses Llama 2 70B in both performance and inference speed (P73).",
+      "article_mode": "full"
+    },
+    {
+      "text": "This architecture shift proves that efficiency doesn't come at the cost of capability.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not directly state that efficiency doesn't come at the cost of capability.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 11,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9166666666666666,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 10,
+  "numbers_traced": 10,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

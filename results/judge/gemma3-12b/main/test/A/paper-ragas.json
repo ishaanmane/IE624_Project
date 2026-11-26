@@ -1,0 +1,171 @@
+{
+  "doc_id": "paper-ragas",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ragas achieves 95% accuracy in faithfulness.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49",
+        "P50",
+        "P51"
+      ],
+      "reason": "Table 1 shows Ragas achieves 0.95 accuracy in faithfulness.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 78% in answer relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Table 1 shows Ragas achieves 0.78 accuracy in answer relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 70% in context relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Table 1 shows Ragas achieves 0.70 accuracy in context relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance is hardest because ChatGPT struggles to spot key sentences in long texts.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that ChatGPT often struggles with the task of selecting sentences from the context that are crucial, especially for longer contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas uses ChatGPT to fill gaps, which may cause bias or inconsistency.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention Ragas using ChatGPT to fill gaps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores higher than human checks.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49"
+      ],
+      "reason": "Table 1 shows that Ragas scores *with* human judgements, not higher than them. It is aligned with human judgements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas evaluates RAG pipelines automatically using LLM prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article introduces Ragas as a framework for automated assessment of RAG systems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas achieves high accuracy in faithfulness and relevance compared to human judgments.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49"
+      ],
+      "reason": "Table 1 shows that Ragas predictions are closely aligned with human predictions, especially for faithfulness and answer relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas outperforms existing tools like GPT Score and GPT Ranking.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49",
+        "P50",
+        "P51"
+      ],
+      "reason": "The article states that Ragas achieves high accuracy in faithfulness and relevance compared to human judgements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas uses LLM prompts to assess faithfulness, answer relevance, and context relevance with high accuracy—95%, 78%, and 70% respectively.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49",
+        "P50",
+        "P51"
+      ],
+      "reason": "The article states that Ragas achieves 95%, 78%, and 70% accuracy in faithfulness, answer relevance, and context relevance respectively.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas outperforms existing benchmarks like GPT Score and GPT Ranking.",
+      "label": "supported",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49"
+      ],
+      "reason": "Table 1 shows that Ragas outperforms GPT Score and GPT Ranking.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance remains the most difficult metric due to challenges in identifying key sentences within long documents.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that context relevance is the hardest quality dimension to evaluate.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas relies on ChatGPT to augment missing back-links which may introduce bias or inconsistency.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention Ragas relying on ChatGPT to augment missing back-links.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Automation improves efficiency, and evaluation quality still depends on model capabilities and data integrity.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that automation improves efficiency and evaluation quality depends on model capabilities and data integrity.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 14,
+  "supported": 10,
+  "contradicted": 1,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.7142857142857143,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 6,
+  "numbers_traced": 6,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

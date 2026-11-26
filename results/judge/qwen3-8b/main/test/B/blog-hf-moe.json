@@ -1,0 +1,192 @@
+{
+  "doc_id": "blog-hf-moe",
+  "category": "blog",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "The Hugging Face library makes MoEs first class citizens in its ecosystem.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that the transformers library has built around MoEs to make them 'first class citizens' of the library and the Hub.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Hugging Face supports MoEs",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states that the transformers library has built around MoEs to make them 'first class citizens' of the library and the Hub.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs activate only a subset of expert layers per token, enabling faster pretraining and inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that MoEs have faster inference compared to a model with the same number of parameters and that only some of them are used during inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Sparse activation powers efficiency",
+      "label": "supported",
+      "paragraphs": [
+        "P18",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article discusses sparsity as a concept that allows only some parts of the system to be active, which powers efficiency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers achieved a 4x pre-training speed-up compared to T5-XXL.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "The article states that Switch Transformers achieved a 4x pre-train speed-up over T5-XXL.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4x training speed-up achieved",
+      "label": "supported",
+      "paragraphs": [
+        "P42"
+      ],
+      "reason": "The article states that Switch Transformers uses Top-2 routing and much larger capacity factors for dynamic computational load control.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformers uses Top-2 routing and larger capacity factors for dynamic computational load control.",
+      "label": "supported",
+      "paragraphs": [
+        "P42"
+      ],
+      "reason": "The article states that Switch Transformers uses Top-2 routing and much larger capacity factors for dynamic computational load control.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Top-2 routing adjusts load",
+      "label": "supported",
+      "paragraphs": [
+        "P56"
+      ],
+      "reason": "The article states that Flan-MoE performed significantly better than Flan-T5 in instruction-tuning tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Flan-MoE outperformed Flan-T5 in instruction-tuning tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P56"
+      ],
+      "reason": "The article states that MoEs benefit much more from instruction tuning than dense models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs excel in instruction tuning",
+      "label": "contradicted",
+      "paragraphs": [
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that only some parameters are used during inference, not all, making them suitable for low-VRAM setups.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs require loading all parameters into memory, making them unsuitable for low-VRAM setups.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that only some parameters are used during inference, not all, making them suitable for low-VRAM setups.",
+      "article_mode": "full"
+    },
+    {
+      "text": "High VRAM usage limits use",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that MoEs require high VRAM as all experts are loaded in memory, but only some are used during inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs are efficient but VRAM-heavy. Source in the description.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P32"
+      ],
+      "reason": "The article states that MoEs require high VRAM as all experts are loaded in memory, but only some are used during inference.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Switch Transformer achieved a 4x speed-up over T5-XXL during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P33"
+      ],
+      "reason": "The article states that Switch Transformers achieved a 4x speed-up over T5-XXL during training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Flan-MoE outperformed Flan-T5 in instruction-tuning tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P56"
+      ],
+      "reason": "The article states that Flan-MoE performed significantly better than Flan-T5 in instruction-tuning tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "MoEs still demand high VRAM during inference.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P11"
+      ],
+      "reason": "The article states that MoEs require high VRAM as all experts are loaded in memory during inference.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 16,
+  "supported": 14,
+  "contradicted": 2,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 0.875,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "contradicted",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

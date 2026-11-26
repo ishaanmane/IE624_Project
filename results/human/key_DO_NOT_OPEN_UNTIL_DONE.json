@@ -1,0 +1,274 @@
+{
+  "O01": {
+    "doc_id": "news-ollama-65m",
+    "variant": "B"
+  },
+  "O02": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "C"
+  },
+  "O03": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "B"
+  },
+  "O04": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "C"
+  },
+  "O05": {
+    "doc_id": "news-ollama-65m",
+    "variant": "A"
+  },
+  "O06": {
+    "doc_id": "blog-hf-moe",
+    "variant": "B"
+  },
+  "O07": {
+    "doc_id": "blog-hf-moe",
+    "variant": "C"
+  },
+  "O08": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "A"
+  },
+  "O09": {
+    "doc_id": "paper-ragas",
+    "variant": "B"
+  },
+  "O10": {
+    "doc_id": "paper-ragas",
+    "variant": "A"
+  },
+  "O11": {
+    "doc_id": "news-ollama-65m",
+    "variant": "C"
+  },
+  "O12": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A"
+  },
+  "O13": {
+    "doc_id": "paper-react",
+    "variant": "B"
+  },
+  "O14": {
+    "doc_id": "paper-react",
+    "variant": "A"
+  },
+  "O15": {
+    "doc_id": "paper-react",
+    "variant": "C"
+  },
+  "O16": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "A"
+  },
+  "O17": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "B"
+  },
+  "O18": {
+    "doc_id": "paper-ragas",
+    "variant": "C"
+  },
+  "K001": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A",
+    "claim_index": 18
+  },
+  "K002": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A",
+    "claim_index": 5
+  },
+  "K003": {
+    "doc_id": "paper-react",
+    "variant": "C",
+    "claim_index": 1
+  },
+  "K004": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "B",
+    "claim_index": 16
+  },
+  "K005": {
+    "doc_id": "paper-react",
+    "variant": "A",
+    "claim_index": 16
+  },
+  "K006": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "A",
+    "claim_index": 5
+  },
+  "K007": {
+    "doc_id": "paper-ragas",
+    "variant": "A",
+    "claim_index": 2
+  },
+  "K008": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A",
+    "claim_index": 11
+  },
+  "K009": {
+    "doc_id": "paper-react",
+    "variant": "C",
+    "claim_index": 0
+  },
+  "K010": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "C",
+    "claim_index": 5
+  },
+  "K011": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "B",
+    "claim_index": 2
+  },
+  "K012": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "C",
+    "claim_index": 6
+  },
+  "K013": {
+    "doc_id": "news-ollama-65m",
+    "variant": "A",
+    "claim_index": 8
+  },
+  "K014": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A",
+    "claim_index": 23
+  },
+  "K015": {
+    "doc_id": "paper-react",
+    "variant": "A",
+    "claim_index": 1
+  },
+  "K016": {
+    "doc_id": "blog-hf-moe",
+    "variant": "C",
+    "claim_index": 10
+  },
+  "K017": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A",
+    "claim_index": 6
+  },
+  "K018": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "B",
+    "claim_index": 0
+  },
+  "K019": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "B",
+    "claim_index": 9
+  },
+  "K020": {
+    "doc_id": "paper-ragas",
+    "variant": "B",
+    "claim_index": 2
+  },
+  "K021": {
+    "doc_id": "news-ollama-65m",
+    "variant": "A",
+    "claim_index": 4
+  },
+  "K022": {
+    "doc_id": "paper-ragas",
+    "variant": "C",
+    "claim_index": 13
+  },
+  "K023": {
+    "doc_id": "news-ollama-65m",
+    "variant": "B",
+    "claim_index": 24
+  },
+  "K024": {
+    "doc_id": "paper-ragas",
+    "variant": "A",
+    "claim_index": 11
+  },
+  "K025": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "B",
+    "claim_index": 13
+  },
+  "K026": {
+    "doc_id": "paper-react",
+    "variant": "A",
+    "claim_index": 12
+  },
+  "K027": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "C",
+    "claim_index": 12
+  },
+  "K028": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "A",
+    "claim_index": 19
+  },
+  "K029": {
+    "doc_id": "paper-react",
+    "variant": "C",
+    "claim_index": 6
+  },
+  "K030": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "B",
+    "claim_index": 15
+  },
+  "K031": {
+    "doc_id": "paper-react",
+    "variant": "A",
+    "claim_index": 6
+  },
+  "K032": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "C",
+    "claim_index": 0
+  },
+  "K033": {
+    "doc_id": "news-arcee-thinking",
+    "variant": "C",
+    "claim_index": 7
+  },
+  "K034": {
+    "doc_id": "paper-ragas",
+    "variant": "C",
+    "claim_index": 2
+  },
+  "K035": {
+    "doc_id": "blog-hf-moe",
+    "variant": "C",
+    "claim_index": 9
+  },
+  "K036": {
+    "doc_id": "news-ollama-65m",
+    "variant": "B",
+    "claim_index": 4
+  },
+  "K037": {
+    "doc_id": "news-ollama-65m",
+    "variant": "B",
+    "claim_index": 16
+  },
+  "K038": {
+    "doc_id": "blog-hf-moe",
+    "variant": "A",
+    "claim_index": 8
+  },
+  "K039": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "C",
+    "claim_index": 2
+  },
+  "K040": {
+    "doc_id": "blog-anthropic-agents",
+    "variant": "A",
+    "claim_index": 20
+  }
+}

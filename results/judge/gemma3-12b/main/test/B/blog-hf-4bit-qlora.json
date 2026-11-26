@@ -1,0 +1,154 @@
+{
+  "doc_id": "blog-hf-4bit-qlora",
+  "category": "blog",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLoRA enables fine-tuning of 65B-parameter models on a single consumer GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P19",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that QLoRA reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU (P2, P3).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA uses 4-bit quantization and LoRA adapters to cut memory use without losing performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P20"
+      ],
+      "reason": "The article explicitly states that QLoRA uses 4-bit quantization and LoRA adapters to reduce memory usage without sacrificing performance (P2, P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit quantization reduces memory use.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P21"
+      ],
+      "reason": "The article states that QLoRA uses 4-bit quantization to compress a pretrained language model (P2, P21).",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco model reaches 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ],
+      "reason": "The article states that Guanaco outperforms all previous openly released models on the Vicuna benchmark, reaching 99.3% of the performance level of ChatGPT (P2, P3).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA trains 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P19"
+      ],
+      "reason": "The article states that QLoRA enables 33B model finetuning on a single 24GB GPU and 65B model finetuning on a single 46GB GPU (P19).",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method requires a GPU. It does not work on CPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article explicitly states that this method is only compatible with GPUs and not CPUs (P36).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA enables fine-tuning of massive models like 65B on consumer GPUs using 4-bit quantization.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P19",
+        "P22"
+      ],
+      "reason": "Combines information from multiple paragraphs: QLoRA reduces memory usage (P2), enables fine-tuning of large models (P3), uses 4-bit quantization (P19), and achieves near-ChatGPT performance (P22).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA achieves near-ChatGPT performance with minimal training time and memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ],
+      "reason": "The article states that Guanaco outperforms previous models and reaches 99.3% of ChatGPT's performance while requiring only 24 hours of finetuning (P2, P3).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA makes large language model fine-tuning accessible to everyone.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states a goal to make models more accessible and describes QLoRA as an efficient finetuning approach (P1, P2).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA uses 4-bit quantization and LoRA adapters to train massive models like 33B and 65B on consumer-grade GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P19",
+        "P20"
+      ],
+      "reason": "Combines information from multiple paragraphs: QLoRA uses 4-bit quantization (P2), enables training of large models (P3), and uses LoRA adapters (P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "The base model is frozen while only a small number of adapter parameters are trained, drastically reducing memory use.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article explicitly states that the LM parameters are frozen and only a small number of trainable parameters are added in the form of LoRA adapters (P20).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show Guanaco reaches 99.3% of ChatGPT's performance on the Vicuna benchmark in just 24 hours.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ],
+      "reason": "The article states that Guanaco reaches 99.3% of ChatGPT's performance on the Vicuna benchmark while requiring only 24 hours of finetuning (P2, P3).",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 12,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 22,
+  "numbers_traced": 22,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,127 @@
+{
+  "doc_id": "paper-qlora",
+  "category": "paper",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLORA runs a 65B-parameter model on a single 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "QLORA allows finetuning a 65B parameter model on a single 48GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA matches full 16-bit performance when running a 65B-parameter model on a single 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P7"
+      ],
+      "reason": "QLORA matches full 16-bit performance when running a 65B-parameter model on a single 48GB GPU. The best model reaches 99.3% of ChatGPT's performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA freezes the base model and updates only small LoRA adapters for fine-tuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P7",
+        "P16"
+      ],
+      "reason": "QLORA backpropagates gradients through a frozen, quantized model into LoRA adapters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco 65B reaches 99.3% of ChatGPT's performance in just 24 hours.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5"
+      ],
+      "reason": "The Guanaco model achieves 99.3% of ChatGPT's performance with 24 hours of finetuning on a single GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco 33B uses 21 GB of memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "Guanaco 33B uses 21 GB of memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco 33B outperforms Vicuna 13B by three percentage points.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "Guanaco 33B outperforms Vicuna 13B by three percentage points.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The paper does not confirm full 16-bit performance on 33B and 65B models due to high costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P125"
+      ],
+      "reason": "The paper states that they did not establish full 16-bit performance on 33B and 65B models due to high costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables training a 65B-parameter model on a single 48GB GPU with performance matching full 16-bit models.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P18"
+      ],
+      "reason": "QLORA uses low-precision quantization and LoRA adapters for efficient fine-tuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA allows efficient fine-tuning of large language models using low-precision quantization and LoRA adapters.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P6",
+        "P127"
+      ],
+      "reason": "QLORA enables training on consumer-grade hardware, specifically a single GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLORA enables training on consumer-grade hardware.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 33,
+  "numbers_traced": 33,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

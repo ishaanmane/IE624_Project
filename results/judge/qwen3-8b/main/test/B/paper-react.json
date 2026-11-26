@@ -1,0 +1,107 @@
+{
+  "doc_id": "paper-react",
+  "category": "paper",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "ReAct combines reasoning and acting in a single flow.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P13",
+        "P14",
+        "P15",
+        "P17"
+      ],
+      "reason": "The article states that ReAct interleaves reasoning and acting, allowing for synergy between the two.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Success rate improves by 34% on ALFWorld.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states that ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% on ALFWorld.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ALFWorld gain: It gains 10% success on WebShop over one-shot methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P48",
+        "P51"
+      ],
+      "reason": "The article states that ReAct achieves a 10% improvement over one-shot methods on WebShop.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Top success rate reaches 71% on ALF's world.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that ReAct outperforms existing methods on both ALFWorld and WebShop.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct outperforms existing methods on both ALFWorld and WebShop.",
+      "label": "supported",
+      "paragraphs": [
+        "P51"
+      ],
+      "reason": "The article states that ReAct achieves a 71% success rate on ALFWorld, surpassing Act and BUTLER methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct reaches 71% success on ALFWorld, surpassing Act and BUTLER methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P48",
+        "P51"
+      ],
+      "reason": "The article states that ReAct achieves a 10% absolute improvement over one-shot acting with sparse reasoning on WebShop.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On WebShop, ReAct achieves a 10% absolute improvement over one-shot acting with sparse reasoning.",
+      "label": "supported",
+      "paragraphs": [
+        "P52"
+      ],
+      "reason": "The article states that existing methods are still far from the performance of expert humans in real-world tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Current prompting-based methods still fall short of human-level performance in real-world tasks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 8,
+  "supported": 7,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.875,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 5,
+  "numbers_traced": 5,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

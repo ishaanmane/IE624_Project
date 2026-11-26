@@ -1,0 +1,126 @@
+{
+  "doc_id": "news-arcee-thinking",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee's models can be downloaded for on-premises training or used via a cloud-hosted API.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P10",
+        "P9",
+        "P1"
+      ],
+      "reason": "Paragraph P4 states companies can download the model for on-premises training and use Arcee’s cloud-hosted version. Paragraph P10 mentions countless other U.S. startups offering open source models, P9",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking performs comparably to top open-source models in benchmark tests.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "Paragraph P8 states Trinity Large Thinking is comparable to some of the other top open source models according to benchmark results.",
+      "article_mode": "full"
+    },
+    {
+      "text": "OpenRouter data shows it has become one of the top models used with OpenClaw.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states McQuade points to data from OpenRouter that says it has become one of the top models used with OpenClaw.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are released under the Apache 2.0 license.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "Paragraph P9 states all of Arcee’s Trinity models are released under the Apache 2.0 license.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models do not outperform leading closed-source models from Anthropic or OpenAI.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "Paragraph P5 states Arcee’s models are not outperforming the closed source models from Anthropic or OpenAI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's tiny open-source AI models deliver strong performance in benchmarks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention the performance of Arcee's models in benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models support on-premises training or cloud API use with full Apache 2.0 licensing.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P9"
+      ],
+      "reason": "Paragraph P4 states companies can download the model for on-premises training and use Arcee’s cloud-hosted version. Paragraph P9 states all of Arcee’s Trinity models are released under the Apache 2.0.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking model matches top open-source benchmarks without requiring massive compute resources.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention compute resources.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Apache 2.0 license ensures broad accessibility and collaboration across the community.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not discuss the implications of the Apache 2.0 license.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models are designed for on-premises training or cloud API use making them ideal for privacy-focused applications.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention privacy-focused applications.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee doesn't outperform Anthropic or OpenAI in capabilities but delivers strong value through openness and efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P7"
+      ],
+      "reason": "Paragraph P5 states Arcee’s models are not outperforming the closed source models from Anthropic or OpenAI. Paragraph P7 mentions McQuade points to data from OpenRouter that says it has become one of.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 11,
+  "supported": 7,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.6363636363636364,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

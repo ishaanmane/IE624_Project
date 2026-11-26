@@ -1,0 +1,122 @@
+{
+  "doc_id": "news-arcee-trinity",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee AI released a 400B-parameter open-source model.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states that Arcee AI released a 400B-parameter model called Trinity and specifies it is open source (Apache license).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee built small models like Trinity Mini and Nano, which were fully post-trained for reasoning and chat.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article mentions the release of Trinity Mini (26B parameters) and Trinity Nano (6B parameters) before the larger Trinity model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity uses an Apache license, whereas Meta's Llama has restricted terms.",
+      "label": "supported",
+      "paragraphs": [
+        "P18",
+        "P19",
+        "P20"
+      ],
+      "reason": "The article explicitly states Trinity uses an Apache license and contrasts this with Meta's Llama's more restrictive license.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity supports only text and lacks vision or speech features.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that Trinity currently supports only text.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is permanently open-source, fully post-trained, and designed for reasoning and chat.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "The claim combines multiple attributes. While Trinity is open-source (Apache license) and designed for reasoning, the article does not state it is 'fully post-trained'. It states the base model is in-",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee AI's 400B LLM rivals Meta's Llama in key benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity's base model is 'largely holding its own and, in some cases, slightly besting Llama' on benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is one of the largest open-source models from a U.S. company.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states that Trinity is among the largest open-source foundation models released by a U.S. company.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity evolved from small reasoning-focused versions to its large-scale 400B-parameter version.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article describes the progression from smaller models (Trinity Mini and Nano) to the larger Trinity model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity currently supports only text and lacks vision or speech features.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "This is a restatement of claim 3, which is supported by paragraph P4.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is a strong foundation for research and development in open AI.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P7",
+        "P21",
+        "P22"
+      ],
+      "reason": "The article states Trinity is targeted at developers and academics (P6), the goal is to win over developers (P7), and the models are free to download and customizable (P21, P22).",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 1,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.25,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 9,
+  "numbers_traced": 9,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

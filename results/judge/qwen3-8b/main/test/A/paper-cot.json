@@ -1,0 +1,353 @@
+{
+  "doc_id": "paper-cot",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Large language models can reason step by step.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article states that chain-of-thought prompting enables large language models to perform complex reasoning by generating intermediate steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can think step by step by adding intermediate reasoning steps to prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article describes how adding intermediate reasoning steps (chain-of-thought) to prompts improves the ability of large language models to perform complex reasoning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought is a method where models generate reasoning steps to solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article explicitly defines chain-of-thought prompting as a method where models generate reasoning steps to solve problems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B uses just eight examples.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P26",
+        "P36"
+      ],
+      "reason": "The article states that PaLM 540B uses just eight chain-of-thought exemplars to achieve state-of-the-art performance on the GSM8K benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B outperforms finetuned GPT-3 on GSM8K math.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P39"
+      ],
+      "reason": "The article states that PaLM 540B outperforms finetuned GPT-3 on the GSM8K math benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM beats GPT-3.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "The article states that PaLM with chain-of-thought prompting reaches within 2% of the state of the art on AQuA and ASDiv benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM reaches within 2% of top performance on AQuA and ASDiv benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "The article states that PaLM with chain-of-thought prompting performs strongly on AQuA and ASDiv benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Strong on AQuA and ASDiv.",
+      "label": "supported",
+      "paragraphs": [
+        "P41",
+        "P46"
+      ],
+      "reason": "The article states that adding reasoning steps is cheap in few-shot settings as it does not require large training datasets.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding reasoning steps is cheap in few-shot settings.",
+      "label": "supported",
+      "paragraphs": [
+        "P41",
+        "P46"
+      ],
+      "reason": "The article states that adding reasoning steps could grow expensive with large-scale finetuning as manual annotation is costly.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding reasoning steps could grow expensive with large-scale finetuning.",
+      "label": "supported",
+      "paragraphs": [
+        "P41",
+        "P46"
+      ],
+      "reason": "The article states that cost matters, as manually augmenting exemplars with chains of thought can be prohibitive for finetuning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Cost matters.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article states that models generate reasoning steps to solve problems through chain-of-thought prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models generate reasoning steps to solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article states that models solve problems step by step through the generation of intermediate reasoning steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models solve problems step by step.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article states that the output follows clear logic through the generation of intermediate reasoning steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Output follows clear logic.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P14",
+        "P15",
+        "P17-20"
+      ],
+      "reason": "The article states that chain-of-thought prompting helps AI reason by generating intermediate steps.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought helps AI reason.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Chain-of-thought prompting helps AI models solve complex problems by generating intermediate steps.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P14"
+      ],
+      "reason": "The article states that generating a chain of thought significantly improves the ability of large language models to perform complex reasoning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting boosts performance on math and logic benchmarks with minimal input.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show significant gains over previous methods.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that the empirical gains can be striking, with examples of significant improvements in performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "How AI models think: Models generate reasoning steps to solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18"
+      ],
+      "reason": "The article states that chain-of-thought prompting enables models to generate intermediate reasoning steps, which mimic a step-by-step thought process.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting boosts performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Few-shot use is cheap and effective.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P14"
+      ],
+      "reason": "The article states that chain-of-thought prompting enables large language models to generate intermediate reasoning steps when solving complex problems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting enables large language models to generate intermediate reasoning steps when solving complex problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that chain-of-thought prompting improves performance on math and logic benchmarks like GSM8K and AQua.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This technique improves performance on math and logic benchmarks like GSM8K and AQua.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that prompting a PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark, surpassing even finetuned GPT-3.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B using just eight examples outperforms finetuned GPT-3 on GSM8K.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that PaLM with chain-of-thought prompting reaches within 2% of the state of the art on AQua and ASDiv.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It also achieves near-state-of-the-art results on AQua and ASDiv.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P14"
+      ],
+      "reason": "The article states that chain-of-thought prompting is a simple method that can be used with few examples, making it cheap and effective.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method works well in few-shot settings with low cost.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about scaling to large-scale fine-tuning increasing costs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Scaling to large-scale fine-tuning may increase costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5",
+        "P14"
+      ],
+      "reason": "The article states that chain-of-thought prompting enables models to generate intermediate reasoning steps, which can be transferred to models without extensive training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This approach shows that structured reasoning can be effectively transferred to models without extensive training.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 25,
+  "contradicted": 0,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.8928571428571429,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 3,
+  "numbers_traced": 3,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

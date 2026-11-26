@@ -1,0 +1,146 @@
+{
+  "doc_id": "blog-google-speccascades",
+  "category": "blog",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Speculative cascades is a new method that makes large language models faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P6",
+        "P29"
+      ],
+      "reason": "The article states that speculative cascades improve LLM efficiency and computational costs, delivering better LLM output quality at a lower computational cost.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades uses a smaller model to generate a draft output that a larger model quickly verifies in parallel.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "The article describes speculative cascades as involving a smaller model generating a draft output that a larger model quickly verifies in parallel.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Tiered processing with speedup can use a deferral rule that is a simple confidence check or a cost-benefit analysis.",
+      "label": "supported",
+      "paragraphs": [
+        "P24",
+        "P25"
+      ],
+      "reason": "The article mentions that the deferral rule can be based on a simple confidence check, a comparative check, a cost-benefit analysis, or a token-specific check.",
+      "article_mode": "full"
+    },
+    {
+      "text": "For the same quality level, speculative cascades generates more tokens per call to the larger model.",
+      "label": "supported",
+      "paragraphs": [
+        "P28"
+      ],
+      "reason": "The article states that for the same quality level as speculative decoding, speculative cascades is faster, i.e., generates more tokens per call to the larger model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Token-by-token matching can force rejections, losing speed and leading to worse answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P19"
+      ],
+      "reason": "The article explains that token-by-token matching can force rejections, losing speed and leading to answers that are not necessarily superior.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades offer better trade-offs than speculative decoding alone.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P6"
+      ],
+      "reason": "The article states that the research was conducted by Google Research and introduces speculative cascades as a new approach developed by them.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Research from Google developed speculative cascades.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "The article describes speculative cascades as combining speed and accuracy by using a smaller model to draft answers and a larger model to verify them quickly.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades combines speed and accuracy by using a smaller model to draft answers and a larger model to verify them quickly.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "The article explains that speculative cascades replaces strict token-by-token matching with a flexible deferral rule, avoiding rejections and slowing performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades avoids strict token-by-token matching which can cause rejections and slow performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P24",
+        "P25"
+      ],
+      "reason": "The article states that flexible deferral rules allow users to tailor the process to their needs, including simple confidence checks or cost-benefit analysis.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Flexible deferral rules allow users to tailor the process to their needs, whether simple confidence checks or cost-benefit analysis.",
+      "label": "supported",
+      "paragraphs": [
+        "P28"
+      ],
+      "reason": "The article mentions that on quality-versus-efficiency graphs, speculative cascades outperforms existing techniques by generating more tokens per call to the large model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On quality-versus-efficiency graphs, speculative cascades outperforms existing techniques by generating more tokens per call to the large model.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P6",
+        "P29"
+      ],
+      "reason": "The article states that speculative cascades improves LLM efficiency and computational costs, delivering better LLM output quality at a lower computational cost, implying faster responses without loss",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades means faster responses without sacrificing accuracy.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 11,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9166666666666666,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

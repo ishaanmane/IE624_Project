@@ -31,10 +31,11 @@
       ]
     },
     {
-      "text": "QLoRA allows training on smaller datasets and smaller models than previous state-of-the-art methods, achieving state-of-the-art results.",
+      "text": "The 4-bit method is integrated into Hugging Face transformers through bitsandbytes: a model is loaded in 4-bit by passing load_in_4bit=True to from_pretrained.",
       "paragraphs": [
-        "P2",
-        "P3"
+        "P1",
+        "P24",
+        "P26"
       ]
     },
     {
@@ -44,5 +45,18 @@
         "P41"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "old KP3 misread 'small high-quality dataset'. Replaced with the blog's own contribution (the integration)",
+        "before": "QLoRA allows training on smaller datasets and smaller models than previous state-of-the-art methods, achieving state-of-the-art results.",
+        "after": "The 4-bit method is integrated into Hugging Face transformers through bitsandbytes: a model is loaded in 4-bit by passing load_in_4bit=True to from_pretrained."
+      }
+    ],
+    "result": "corrected"
+  }
 }

@@ -1,0 +1,248 @@
+{
+  "doc_id": "paper-rag",
+  "category": "paper",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "RAG uses external knowledge to boost language generation.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P5",
+        "P26",
+        "P29"
+      ],
+      "reason": "The article states that RAG models combine pre-trained parametric and non-parametric memory for language generation, with the non-parametric memory being a dense vector index of Wikipedia.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG blends pre-trained models with real-world data.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that RAG models use pre-trained models with a non-parametric memory of Wikipedia, which is considered real-world data.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG beats baselines on four QA tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P26",
+        "P27"
+      ],
+      "reason": "The article states that RAG sets the state of the art on three open domain QA tasks and outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG outperforms parametric-only and retrieval-only models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P26"
+      ],
+      "reason": "The article states that RAG outperforms parametric-only and retrieval-only models on various tasks, including QA and generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence scores 2.6 BLEU and 2.6 ROUGE-L higher than BART.",
+      "label": "supported",
+      "paragraphs": [
+        "P30"
+      ],
+      "reason": "The article states that RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Rouge-L points.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence does not use gold passages.",
+      "label": "supported",
+      "paragraphs": [
+        "P31"
+      ],
+      "reason": "The article states that RAG-Token performs better than RAG-Sequence on Jeopardy question generation, with both models outperforming BART on Q-BLEU-1.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Token creates more factual Jeopardy questions.",
+      "label": "supported",
+      "paragraphs": [
+        "P31"
+      ],
+      "reason": "The article states that evaluators found RAG-Token factual in 42.7% of cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Evaluators found RAG-Token factual in 42.7% of cases.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "reason": "The article states that RAG-Token can predict each target token based on a different document, which implies that each token retrieves different documents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Each token retrieves different documents.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that RAG uses a dense vector index of Wikipedia as its non-parametric memory, which implies it depends on Wikipedia's quality and coverage.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG depends on Wikipedia's quality and coverage.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article states that RAG can generate correct answers even when the correct answer is not in any retrieved document, implying that gaps in knowledge can hurt accuracy.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gaps in knowledge hurt accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P26"
+      ],
+      "reason": "The article states that RAG models use external knowledge sources like Wikipedia to improve factual accuracy in generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG uses external data to improve facts.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that RAG models combine pre-trained models with real-world knowledge sources like Wikipedia.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG combines pre-trained models with real-world knowledge sources like Wikipedia.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that RAG uses a pre-trained neural retriever to find relevant documents from Wikipedia.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG uses neural retrieval to find relevant documents.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that RAG models use retrieved documents as additional context when generating the target sequence.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG feeds retrieved documents into a language generator.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG achieves top results on QA tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P26",
+        "P27",
+        "P28",
+        "P29",
+        "P30"
+      ],
+      "reason": "The article states that RAG sets a new state of the art on three open domain QA tasks and outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG produces more factual responses than baseline models.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P30",
+        "P31",
+        "P37",
+        "P47"
+      ],
+      "reason": "The article states that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Evaluators found 42.7% of responses were more factual.",
+      "label": "supported",
+      "paragraphs": [
+        "P31",
+        "P51"
+      ],
+      "reason": "The article states that evaluators found RAG was more factual in 42.7% of cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The system's performance depends entirely on the quality and coverage of its external knowledge source.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P5",
+        "P14"
+      ],
+      "reason": "The article states that RAG models can be updated by replacing the non-parametric memory, indicating that performance is not entirely dependent on the external knowledge source.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gaps in knowledge—like obscure facts—remain unaddressed.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about gaps in knowledge like obscure facts remaining unaddressed.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 20,
+  "supported": 17,
+  "contradicted": 1,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.85,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "contradicted",
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.42857142857142855,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

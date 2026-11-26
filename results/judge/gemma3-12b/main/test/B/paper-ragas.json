@@ -1,0 +1,162 @@
+{
+  "doc_id": "paper-ragas",
+  "category": "paper",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "RAG systems lack human answers.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article states that Ragas can be used without ground truth human annotations, but does not explicitly state that RAG systems lack human answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas achieves 95% agreement with humans on faithfulness.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Table 1 shows that Ragas achieves 95% accuracy in agreement with human annotators for faithfulness.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faithfulness score scores 90% agreement with human judgments.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "The article states that Ragas achieves 95% agreement on faithfulness, not 90%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Answer relevance only 70% agreement is reached on context relevance.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "The article states that context relevance has 70% agreement, not answer relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance LLMs struggle to spot key sentences in long contexts.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article explicitly states that LLMs often struggle with the task of selecting sentences from the context, especially for longer contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas is less effective at context relevance due to LLM limits.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that Ragas is less effective at context relevance due to LLM limits. It states that context relevance is difficult *because* of LLM limitations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 90% on answer relevance.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "The article states that Ragas achieves 90% agreement on answer relevance, not 90%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 95% on faithfulness.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Table 1 shows that Ragas achieves 95% accuracy in agreement with human annotators for faithfulness.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas evaluates RAG systems using LLM prompts without human answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P12"
+      ],
+      "reason": "The article states that Ragas focuses on metrics that are fully self-contained and reference-free, and uses LLM prompts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas measures faithfulness, answer relevance, and context relevance with high accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that Ragas predictions are closely aligned with human predictions, especially for faithfulness and answer relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faithfulness shows strong alignment with human judgments at 95% agreement.",
+      "label": "supported",
+      "paragraphs": [
+        "P58",
+        "P47"
+      ],
+      "reason": "The article states that faithfulness shows strong alignment with human judgments at 95% agreement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Answer relevance scores 90%—subtle differences make evaluation tricky.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that answer relevance scores 90% and that subtle differences make evaluation tricky.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance is the most difficult due to long passage analysis challenges.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article explicitly states that context relevance is the most difficult quality dimension to evaluate.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The LLM struggles to identify crucial sentences in lengthy contexts.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article explicitly states that LLMs struggle to identify crucial sentences in lengthy contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This reveals a key limitation in current RAG evaluation methods.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not state that this reveals a key limitation in current RAG evaluation methods. It simply describes the limitation.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 15,
+  "supported": 9,
+  "contradicted": 3,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.6,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "not_found",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 6,
+  "numbers_traced": 6,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

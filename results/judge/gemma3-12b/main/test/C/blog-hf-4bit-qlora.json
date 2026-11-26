@@ -1,0 +1,205 @@
+{
+  "doc_id": "blog-hf-4bit-qlora",
+  "category": "blog",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "A new method makes it possible to train large language models on a laptop.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses making models more accessible but doesn't explicitly state they can run on a laptop.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Small GPUs can run large language models.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "QLoRA allows finetuning a 65B parameter model on a single 48GB GPU, implying it can run on smaller GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A major contribution is making large language models accessible by enabling 4-bit precision running and training on consumer hardware, especially through integration with the bitsandbytes library.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article explicitly states the goal is to make models more accessible through 4-bit precision and integration with bitsandbytes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit precision enabled.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article mentions allowing users to run models in 4-bit precision.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA works by freezing a 4-bit quantized pretrained model and backpropagating gradients only through low-rank adapters, which are the only parameters updated during training.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The description of QLoRA accurately describes its mechanism: freezing the model and backpropagating through LoRA adapters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA adapts models.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "QLoRA uses Low Rank Adapters (LoRA), implying they are used for adaptation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco model achieves 99.3% of ChatGPT's performance on the Vicuna benchmark with just 24 hours of training on a single GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states Guanaco achieves 99.3% of ChatGPT's performance with 24 hours of training on a single GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA allows finetuning of 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "QLoRA enables finetuning 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method is only compatible with GPUs and requires CUDA version 11.2 or higher.",
+      "label": "supported",
+      "paragraphs": [
+        "P35"
+      ],
+      "reason": "The article explicitly states the method is only compatible with GPUs and requires CUDA>=11.2.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA makes LLMs accessible.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The entire article revolves around making LLMs more accessible.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Train 33B LLMs on Your GPU.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "While the article mentions training on GPUs, it doesn't explicitly state you can train 33B models on your own GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Learn how 4-bit quantization and QLoRA make large language models accessible on consumer hardware.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article's purpose is to explain how 4-bit quantization and QLoRA make LLMs accessible.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Did you know you can train massive LLMs on your own GPU?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article doesn't explicitly state you can train massive LLMs on your own GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Large language models are now accessible to everyone thanks to 4-bit quantization and QLoRA.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article emphasizes making LLMs accessible through 4-bit quantization and QLoRA.",
+      "article_mode": "full"
+    },
+    {
+      "text": "These techniques allow users to run and fine-tune massive models like 33B and 65B parameters on consumer-grade GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "QLoRA allows finetuning models with 33B and 65B parameters on consumer-grade GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "By freezing most of the model and updating only low-rank adapters, memory usage drops dramatically without losing performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P19",
+        "P20",
+        "P21",
+        "P22"
+      ],
+      "reason": "Paragraph P2 and P19 describe QLoRA as reducing memory usage by freezing most of the model and updating low-rank adapters. Paragraph P20 explains that LoRA parameters are updated during finetuning.  P",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco model achieves 99.3% of ChatGPT's performance with just 24 hours of training.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "Paragraph P2 states that the Guanaco model achieves 99.3% of ChatGPT's performance with 24 hours of training.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This means anyone can experiment with advanced AI models without needing high-end hardware or cloud access.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P35"
+      ],
+      "reason": "Paragraph P1 states the goal is to make models more accessible and Paragraph P35 discusses the positive consequences of this integration, including enabling experimentation without high-end hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "With CUDA 11.2 or higher, users can deploy these methods on standard GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "Paragraph P36 states that the method is compatible with GPUs and requires CUDA>=11.2.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 19,
+  "supported": 16,
+  "contradicted": 0,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.8421052631578947,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 22,
+  "numbers_traced": 22,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

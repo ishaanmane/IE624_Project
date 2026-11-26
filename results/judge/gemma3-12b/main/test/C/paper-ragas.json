@@ -1,0 +1,208 @@
+{
+  "doc_id": "paper-ragas",
+  "category": "paper",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ragas is a framework for reference-free evaluation of RAG pipelines.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P10",
+        "P47"
+      ],
+      "reason": "The abstract introduces Ragas as a framework for reference-free evaluation of RAG pipelines. P5 confirms it's a framework and P10 states it is reference-free. P47 confirms this.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas enables automated assessment of RAG pipelines without needing human-annotated answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "Paragraph P4 introduces Ragas as a framework for automated assessment, and P5 explicitly states it doesn't need human annotations.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas measures faithfulness, answer relevance, and context relevance by automatically prompting an LLM to evaluate each dimension.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "reason": "Paragraph P11 describes the three quality aspects Ragas measures. P12 states it uses LLMs to evaluate these dimensions, and P13-P15 describe how faithfulness is assessed through prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LLM evaluates each dimension of RAG systems using prompts.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P20"
+      ],
+      "reason": "Paragraph P12 states that Ragas uses prompts. P13-P15 describe the prompting process for faithfulness, and P20 describes the prompting process for answer relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ChatGPT often struggles with the task of selecting the sentences from the context that are crucial, especially for longer contexts.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "Paragraph P58 explicitly states that ChatGPT often struggles with long contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas evaluates RAG pipelines without human answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P10"
+      ],
+      "reason": "P5 states Ragas doesn't need human answers and P10 confirms it is reference-free.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas uses LLMs to assess faithfulness and context relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "Paragraph P58 states that ChatGPT struggles with long contexts, implying difficulty in evaluating them.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ChatGPT struggles with long contexts making evaluation harder.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P10"
+      ],
+      "reason": "P5 states Ragas doesn't need human answers and P10 confirms it is reference-free.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas evaluates faithfulness without human answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P12",
+        "P20",
+        "P24"
+      ],
+      "reason": "Paragraph P11 describes the quality aspects. P12 states Ragas uses LLMs to evaluate them. P20 and P24 describe how relevance and context are assessed through prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas auto-prompts LLMs to judge relevance and context.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5"
+      ],
+      "reason": "The abstract introduces Ragas as a framework for reference-free evaluation (P1), and P5 confirms this.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas enables reference-free evaluation of retrieval augmented generation pipelines.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5"
+      ],
+      "reason": "The abstract introduces Ragas as a framework for reference-free evaluation (P1), and P5 confirms this.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas automates faithfulness, answer relevance, and context relevance by prompting LLMs to assess each dimension.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "reason": "Paragraph P11 describes the three quality aspects Ragas measures. P12 states it uses LLMs to evaluate these dimensions, and P13-P15 describe how faithfulness is assessed through prompting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas eliminates the need for human-annotated answers which are costly and time-consuming.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that human annotations are costly or time-consuming. It only mentions the benefit of avoiding them.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The framework detects when models fail to extract critical information from long contexts.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article doesn't mention that Ragas detects when models fail to extract critical information from long contexts. It only states that ChatGPT struggles with long contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ChatGPT often misses crucial sentences in extended documents.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "Paragraph P58 explicitly states that ChatGPT often misses crucial sentences in extended documents.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This highlights a gap in current LLM reasoning capabilities.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article discusses limitations of LLMs but doesn't explicitly state a 'gap in reasoning capabilities'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "When evaluating RAG systems, can we trust automated metrics over human judgment?",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P4",
+        "P5",
+        "P9"
+      ],
+      "reason": "The article directly addresses the challenge of evaluating RAG systems and questions the reliability of automated metrics compared to human judgment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Source: arxiv.org",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention arxiv.org.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 18,
+  "supported": 14,
+  "contradicted": 0,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.7777777777777778,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

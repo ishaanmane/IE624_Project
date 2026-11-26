@@ -1,0 +1,281 @@
+{
+  "doc_id": "paper-selfrag",
+  "category": "paper",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "SELF-RAG checks if retrieval is needed.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P5",
+        "P6",
+        "P17",
+        "P25"
+      ],
+      "reason": "The article states SELF-RAG determines if augmenting the continued generation with retrieved passages would be helpful (Step 1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG pulls passages only when necessary.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P12",
+        "P17",
+        "P26"
+      ],
+      "reason": "The article states that conventional RAG retrieves passages indiscriminately regardless of whether the factual grounding is helpful. SELF-RAG avoids this by retrieving only when necessary.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG judges each passage’s support and relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P24",
+        "P26"
+      ],
+      "reason": "The article states that SELF-RAG generates critique tokens to evaluate the relevance and support of retrieved passages (ISREL and ISSUP).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Only useful info moves forward from SELF-RAG.",
+      "label": "supported",
+      "paragraphs": [
+        "P26"
+      ],
+      "reason": "The article states that SELF-RAG processes passages in parallel and filters out irrelevant ones through self-reflection.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG beats ChatGPT and others on PubHealth and PopQA tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P55"
+      ],
+      "reason": "The article states that SELF-RAG outperforms ChatGPT and Llama2-chat on Open-domain QA, reasoning and fact verification tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Success is measured by correct answers, not exact matches.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "The article states that performance is evaluated based on whether gold answers are included in the model generations instead of strictly requiring exact matching.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Poor robustness to noise is a limitation of old methods.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly mention poor robustness to noise as a limitation of old methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Slower runtime is a limitation of old methods.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly mention slower runtime as a limitation of old methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "No clear attributions is a limitation of old methods.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly mention lack of attributions as a limitation of old methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Self-reflection improves AI factuality.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P2"
+      ],
+      "reason": "The article states that SELF-RAG enhances quality and factuality through retrieval and self-reflection.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG improves AI factuality through on-demand retrieval and self-evaluation.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P17"
+      ],
+      "reason": "The article explicitly describes SELF-RAG as improving factuality through on-demand retrieval and self-evaluation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG ensures only relevant content shapes responses.",
+      "label": "supported",
+      "paragraphs": [
+        "P26"
+      ],
+      "reason": "The article states that SELF-RAG filters out irrelevant passages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance is judged by correctness, not exact matches.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "The article explicitly states that performance is judged by correctness, not exact matches.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG makes LLMs reflect on their answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P25"
+      ],
+      "reason": "The article states that SELF-RAG trains an LM to learn to retrieve, generate, and critique text passages and its own generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG retrieves only relevant info.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P26"
+      ],
+      "reason": "The article states that SELF-RAG retrieves only relevant information.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG evaluates factuality before responding.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P26",
+        "P44",
+        "P45",
+        "P46"
+      ],
+      "reason": "SELF-RAG assesses the utility of retrieval and evaluates the relevance and support of retrieved passages, indicating a check for factuality before responding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new approach to AI reasoning is reshaping how large language models think.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention a new approach to AI reasoning reshaping how large language models think.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG introduces self-reflection into retrieval-augmented generation.",
+      "label": "supported",
+      "paragraphs": [
+        "P17"
+      ],
+      "reason": "SELF-RAG is explicitly described as introducing self-reflection into retrieval-augmented generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG allows models to assess their own outputs for accuracy and relevance.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P26"
+      ],
+      "reason": "The article states that SELF-RAG trains an LM to generate text and critique its own output, indicating self-assessment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG checks if retrieved content supports the response.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "The ISSUP token specifically evaluates whether a passage supports the model's generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG leads to more factual, reliable outputs.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P48",
+        "P62"
+      ],
+      "reason": "The article claims SELF-RAG improves factuality and citation accuracy, leading to more reliable outputs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance is judged by whether correct answers are included—not exact matches.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "The article explicitly states that performance is evaluated based on whether gold answers are included, not exact matches.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method improves robustness and reduces errors from irrelevant data.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P26"
+      ],
+      "reason": "The article mentions that SELF-RAG improves robustness and reduces errors from irrelevant data by filtering passages.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG outperforms ChatGPT and other models on real-world tasks like public health and pop culture questions.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P48",
+        "P58"
+      ],
+      "reason": "SELF-RAG outperforms ChatGPT and other models on various tasks, including public health and pop culture questions.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG integrates self-critique into the workflow.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P26"
+      ],
+      "reason": "The article describes SELF-RAG as integrating self-critique into the generation workflow through reflection tokens.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SELF-RAG builds trust in AI decisions.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that SELF-RAG builds trust in AI decisions.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 26,
+  "supported": 21,
+  "contradicted": 0,
+  "not_found": 5,
+  "judge_errors": 0,
+  "faithfulness": 0.8076923076923077,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

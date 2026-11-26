@@ -1,0 +1,261 @@
+{
+  "doc_id": "news-ollama-65m",
+  "category": "news",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ollama helps developers run large AI models on their PCs in minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama helps devs run open-weight AI models on their PCs, getting them up and running in minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has grown to nearly 9 million users.",
+      "label": "contradicted",
+      "paragraphs": [],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month, not nearly 9 million users.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama offers cloud access with tiered subscriptions.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that developers can use Ollama to find models and access larger, more complex ones via several subscription tiers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Billing for Ollama's cloud service is by GPU time, not token counts.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that Ollama tracks usage based on GPU time, not token limits.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Over 8.9 million developers use Ollama monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adoption of Ollama spans 85% of Fortune 500 companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month, sitting in 85% of the Fortune 500.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Companies with high AI costs are moving to open-weight models for cost and scalability.",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that companies with high inference expenses have a 'vital existential project' pushing them to move to open-weight models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Some users say Ollama's cloud service shifts focus from its free desktop tool.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that some users say Ollama's cloud business is drawing attention away from its free project, citing 'Enshittification' of dev tools.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama's cloud service is called 'Enshittification' by some users.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama helps devs run open-weight AI models on their PCs, getting them up and running in minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama runs AI on PCs in minutes.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama has amassed 176,000 stars and nearly 17,000 forks on GitHub.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has strong GitHub adoption.",
+      "label": "supported",
+      "paragraphs": [
+        "P17"
+      ],
+      "reason": "The article states that there's zero change to the premise that this is the place you can discover and run local models, implying a free desktop tool is available.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A free desktop tool is available for Ollama.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states that Ollama is another example of how AI is birthing a large new crop of open source projects that are turning into companies pursued by VCs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama grows with open tools. Source in the description.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has reached nearly 9 million users monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama helps devs run open-weight AI models on their PCs, getting them up and running in minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama helps developers run AI models on PCs quickly.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Ollama is used by millions with adoption across major companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month and sits in 85% of the Fortune 500.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65M.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Ollama has raised a $65 million Series B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama allows developers to run large AI models on their PCs quickly.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama helps devs run open-weight AI models on their PCs, getting them up and running in minutes.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has strong community support on GitHub.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that Ollama has amassed 176,000 stars and nearly 17,000 forks on GitHub, indicating strong community support.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The platform now offers a cloud service with tiered subscriptions billed by GPU time, not tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that Ollama offers a cloud service with tiered subscriptions billed by GPU time, not tokens.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The shift to cloud services appeals to companies facing high AI inference costs.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states that companies with high inference expenses are pushing to move to open-weight models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Many are moving to open-weight models for cost and scalability.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article mentions that some users criticize Ollama for prioritizing its cloud business over the free desktop tool.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Some users criticize the cloud service for prioritizing paid features over the original free desktop tool.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that Ollama is an example of AI birthing open source projects that are turning into companies, reflecting a broader trend.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This reflects a broader trend in software: open-source tools evolving into commercial services.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about trust and accessibility being eroded by changes to open-source tools.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The concern is that such changes may erode trust and accessibility.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not directly address the question of what happens when open-source tools become less accessible to developers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "What happens when open-source tools become less accessible to developers?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 26,
+  "supported": 21,
+  "contradicted": 1,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.8076923076923077,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 10,
+  "numbers_traced": 9,
+  "number_traceability": 0.9,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

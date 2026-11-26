@@ -1,0 +1,169 @@
+{
+  "doc_id": "blog-hf-4bit-qlora",
+  "category": "blog",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLoRA enables fine-tuning of 65B-parameter models on a single consumer GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that QLoRA enables fine-tuning of 65B-parameter models on a single consumer GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA uses 4-bit quantization and LoRA adapters to cut memory use without losing performance.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that QLoRA uses 4-bit quantization and LoRA adapters to cut memory use without losing performance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit quantization reduces memory use.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that 4-bit quantization reduces memory use.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The Guanaco model reaches 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that the Guanaco model reaches 99.3% of ChatGPT's performance on the Vicuna benchmark.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA trains 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that QLoRA trains 33B models on a 24GB GPU and 65B models on a 46GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method requires a GPU. It does not work on CPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "The article states that this method requires a GPU. It does not work on CPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA enables fine-tuning of massive models like 65B on consumer GPUs using 4-bit quantization.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that QLoRA enables fine-tuning of massive models like 65B on consumer GPUs using 4-bit quantization.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA achieves near-ChatGPT performance with minimal training time and memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "reason": "The article states that QLoRA makes large language model fine-tuning accessible to everyone.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA makes large language model fine-tuning accessible to everyone.",
+      "label": "supported",
+      "paragraphs": [
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that QLoRA uses 4-bit quantization and LoRA adapters to train massive models like 33B and 65B on consumer-grade GPUs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA uses 4-bit quantization and LoRA adapters to train massive models like 33B and 65B on consumer-grade GPUs.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that the base model is frozen while only a small number of adapter parameters are trained, drastically reducing memory use.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The base model is frozen while only a small number of adapter parameters are trained, drastically reducing memory use.",
+      "label": "supported",
+      "paragraphs": [
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ],
+      "reason": "The article states that results show Guanaco reaches 99.3% of ChatGPT's performance on the Vicuna benchmark in just 24 hours.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show Guanaco reaches 99.3% of ChatGPT's performance on the Vicuna benchmark in just 24 hours.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 11,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9166666666666666,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "contradicted",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 22,
+  "numbers_traced": 22,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

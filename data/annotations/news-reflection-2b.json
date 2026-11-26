@@ -19,7 +19,7 @@
       ]
     },
     {
-      "text": "The company aims to release a frontier language model trained on 'tens of trillions of tokens' by early next year.",
+      "text": "The company has secured a compute cluster and hopes to release a frontier language model next year trained on 'tens of trillions of tokens'.",
       "paragraphs": [
         "P4"
       ]
@@ -38,5 +38,18 @@
         "P8"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 2,
+        "severity": "minor",
+        "note": "article says 'next year', not 'early next year'",
+        "before": "The company aims to release a frontier language model trained on 'tens of trillions of tokens' by early next year.",
+        "after": "The company has secured a compute cluster and hopes to release a frontier language model next year trained on 'tens of trillions of tokens'."
+      }
+    ],
+    "result": "corrected"
+  }
 }

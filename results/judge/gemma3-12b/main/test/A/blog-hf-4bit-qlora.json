@@ -1,0 +1,200 @@
+{
+  "doc_id": "blog-hf-4bit-qlora",
+  "category": "blog",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "QLoRA enables fine-tuning large models on single GPUs using 4-bit quantization and small adapters.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2",
+        ":P19"
+      ],
+      "reason": "QLoRA reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU and enables finetuning with adapters.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA delivers full performance with minimal memory usage.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2",
+        ":P22"
+      ],
+      "reason": "QLoRA preserves full 16-bit finetuning task performance and matches 16-bit finetuning methods in experiments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA works across hundreds of models and datasets.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2"
+      ],
+      "reason": "QLoRA has been used to finetune more than 1,000 models across 8 instruction datasets.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA allows training a 65B model on one GPU.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2",
+        ":P19"
+      ],
+      "reason": "QLoRA enables fine-tuning a 65B parameter model on a single 48GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA trains tiny adapters on frozen 4-bit models.",
+      "label": "supported",
+      "paragraphs": [
+        ":P20"
+      ],
+      "reason": "QLoRA backpropagates gradients through a frozen, 4-bit quantized pretrained language model into Low Rank Adapters (LoRA).",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA uses NF4 precision and paged optimizers for memory efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2"
+      ],
+      "reason": "QLoRA introduces NF4 and double quantization to reduce memory footprint.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Over 1000 models across 8 datasets have been fine-tuned.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2"
+      ],
+      "reason": "QLoRA has been used to finetune more than 1,000 models across 8 instruction datasets.",
+      "article_mode": "full"
+    },
+    {
+      "text": "33B and 65B models were once infeasible.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2",
+        ":P19"
+      ],
+      "reason": "QLoRA enables training of 33B and 65B parameter models which were previously infeasible.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Now they can be trained with QLoRA.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2"
+      ],
+      "reason": "QLoRA finetuning on a small high-quality dataset leads to state-of-the-art results.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Only a small, high-quality dataset is required for top performance.",
+      "label": "supported",
+      "paragraphs": [
+        ":P36"
+      ],
+      "reason": "This method is only compatible with GPUs, hence it is not possible to quantize models in 4bit on a CPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit quantization needs CUDA 11.2 or higher.",
+      "label": "supported",
+      "paragraphs": [
+        ":P36"
+      ],
+      "reason": "This method is only compatible with GPUs, hence it is not possible to quantize models in 4bit on a CPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "4-bit quantization does not work on CPUs.",
+      "label": "supported",
+      "paragraphs": [
+        ":P36"
+      ],
+      "reason": "This method is only compatible with GPUs, hence it is not possible to quantize models in 4bit on a CPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA makes large model fine-tuning accessible even with limited hardware.",
+      "label": "supported",
+      "paragraphs": [
+        ":P1",
+        ":P2",
+        ":P19"
+      ],
+      "reason": "QLoRA aims to make models more accessible and reduces memory usage for finetuning large models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA uses 4-bit quantization and small LoRA adapters to achieve high performance with minimal memory.",
+      "label": "supported",
+      "paragraphs": [
+        ":P20"
+      ],
+      "reason": "QLoRA uses 4-bit quantization and LoRA adapters to achieve high performance with minimal memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training 33B and 65B parameter models is now feasible on a single 48GB GPU.",
+      "label": "supported",
+      "paragraphs": [
+        ":P2",
+        ":P19"
+      ],
+      "reason": "QLoRA enables fine-tuning a 65B parameter model on a single 48GB GPU.",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLo-rA achieves state-of-the-art results using just a small, high-quality dataset.",
+      "label": "supported",
+      "paragraphs": [
+        ""
+      ],
+      "reason": "According to [P2], \"Our results show that QLoRA finetuning on a small high-quality dataset leads to state-of-the-art results\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "With NF4 precision and paged optimizers, it handles memory spikes efficiently.",
+      "label": "supported",
+      "paragraphs": [
+        ""
+      ],
+      "reason": "QLoRA introduces NF4 (NormalFloat) and paged optimizers as memory-saving innovations, as stated in [P2].",
+      "article_mode": "full"
+    },
+    {
+      "text": "QLoRA proves that powerful AI models don’t require massive infrastructure to be fine-tuned.",
+      "label": "supported",
+      "paragraphs": [
+        ""
+      ],
+      "reason": "The article states that the goal is to make models more accessible, implying that powerful AI models don’t require massive infrastructure to be fine-tuned. This is explicitly stated in [P1] and [P2].",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 18,
+  "supported": 18,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 14,
+  "numbers_traced": 14,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

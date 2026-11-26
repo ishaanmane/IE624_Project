@@ -1,0 +1,231 @@
+{
+  "doc_id": "paper-rag",
+  "category": "paper",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "RAG uses Wikipedia to generate answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P6",
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that RAG uses a dense vector index of Wikipedia as non-parametric memory for language generation [P1, P7, P14].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG fuses a pre-trained transformer with a neural retriever accessing Wikipedia via a dense vector index.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P4"
+      ],
+      "reason": "The article explicitly describes RAG as combining a pre-trained seq2seq model (parametric memory) and a dense vector index of Wikipedia accessed with a pre-trained neural retriever (non-parametric) [P",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG combines two parts.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P6"
+      ],
+      "reason": "The article states that RAG models combine parametric and non-parametric memory [P4] and describes the two components [P6].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence uses one doc for all tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8"
+      ],
+      "reason": "The article describes RAG-Sequence as using the same document to predict each target token [P4, P8].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Token assigns docs per token.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8",
+        "P10"
+      ],
+      "reason": "The article describes RAG-Token as being able to use different passages per token [P4, P8, P10].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Two variants exist.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8"
+      ],
+      "reason": "The article mentions two RAG formulations [P4, P8].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence uses one doc for all tokens.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8"
+      ],
+      "reason": "The article describes RAG-Sequence as using the same document to predict each target token [P4, P8].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Token assigns docs per token.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8",
+        "P10"
+      ],
+      "reason": "The article describes RAG-Token as being able to use different passages per token [P4, P8, P10].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG achieves state-of-the-art results on Natural Questions, TriviaQA, WebQuestions, and CuratedTrec.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P26"
+      ],
+      "reason": "The article states that RAG achieves state-of-the-art results on several open domain QA tasks [P1, P5, P26].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG wins on four tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P26"
+      ],
+      "reason": "The article states that RAG achieves state-of-the-art results on four tasks [P1, P5, P26].",
+      "article_mode": "full"
+    },
+    {
+      "text": "It reaches 11.8% accuracy on Natural Questions, while extractive models score 0%.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P29"
+      ],
+      "reason": "The article states that RAG achieves 11.8% accuracy in cases where the answer is not in any retrieved document [P5, P29].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Answers without matches.",
+      "label": "supported",
+      "paragraphs": [
+        "P29"
+      ],
+      "reason": "The article mentions that RAG can generate correct answers even when the correct answer is not in any retrieved document [P29].",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence generates more diverse outputs than RAG-Token and both beat BART without special decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "The article states that RAG-Sequence generates more diverse outputs than RAG-Token and both are more diverse than BART [P47].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diversity outperforms BART.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "The article states that RAG generations are more diverse than BART [P47].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Joint pre-training of memory and model could improve performance.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention joint pre-training of memory and model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG uses Wikipedia's dense vector index with neural retrievers to generate accurate answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article states that RAG models use a dense vector index of Wikipedia accessed with a pre-trained neural retriever and are used for language generation. It also mentions the combination of pre-trai",
+      "article_mode": "full"
+    },
+    {
+      "text": "It outperforms extractive models and works even when answers aren't in retrieved documents.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG achieves state-of-the-art results on open-domain QA tasks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RAG outperforms models like BART in generation diversity.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "The method relies on pre-trained components but future work could explore joint training of parametric and non-parametric memory.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "This approach shows how retrieval can enhance language models without requiring massive fine-tuning.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 15,
+  "contradicted": 0,
+  "not_found": 6,
+  "judge_errors": 0,
+  "faithfulness": 0.7142857142857143,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.14285714285714285,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 2,
+  "numbers_traced": 2,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,118 @@
+{
+  "doc_id": "news-river-ai",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "River AI raised $1.1 billion.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states River AI raised $1.1 billion in early-stage funding [P1].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Models can be up to four times more cost-efficient than proprietary alternatives.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that models customized using the River API can be up to four times more cost-efficient than proprietary alternatives [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Users can customize a model in 15 to 20 minutes using River API.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that the River API enables users to customize a model in 15 to 20 minutes [P7].",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI plans to develop a custom system-on-chip and compiler for efficient on-device LLM execution, but this is still in development and not yet available.",
+      "label": "supported",
+      "paragraphs": [
+        "P10"
+      ],
+      "reason": "The article mentions River AI plans to develop a custom system-on-chip and compiler [P10], but does not explicitly state it is not yet available.",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI is building an expansive product suite, with future features focused on personalization and continual learning for AI agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that the next addition to the product suite will be features for personalization and continual learning for agents [P8].",
+      "article_mode": "full"
+    },
+    {
+      "text": "River AI has raised $1.1 billion to build personalized AI tools for enterprises.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ],
+      "reason": "The article states River AI helps enterprises customize open-source AI models and raised $1.1 billion [P1, P2].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Their API allows users to customize models in just 15 to 20 minutes, with results up to four times more cost-efficient than traditional solutions.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Combines information from P7 regarding customization time and cost efficiency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The company is expanding its product suite with a focus on personalization and continual learning for AI agents.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states the company is expanding its product suite with a focus on personalization and continual learning [P8].",
+      "article_mode": "full"
+    },
+    {
+      "text": "A custom system-on-chip and compiler for on-device LLM execution is in development but not yet available.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article mentions the development of a custom system-on-chip and compiler [P10], but does not explicitly state it is not yet available.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shift enables enterprises to deploy AI closer to data sources, reducing latency and costs.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention deploying AI closer to data sources or reducing latency and costs. This is an inference not directly stated.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 8,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.8,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "not_found",
+    "supported"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 18,
+  "numbers_traced": 18,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

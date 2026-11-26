@@ -3,8 +3,8 @@
   "title": "Tiny startup Arcee AI built a 400B-parameter open source LLM from scratch to best Meta's Llama",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Vishwas",
   "key_points": [
     {
       "text": "Arcee AI has developed Trinity, a 400B parameter open-source foundation model, claiming it is among the largest ever trained and released by a U.S. company.",
@@ -14,10 +14,10 @@
       ]
     },
     {
-      "text": "Trinity performs competitively with Llama on coding and math tasks, but lacks multi-modal support and is still in preview with limited post-training.",
+      "text": "In base-model benchmarks the Trinity preview largely holds its own against Llama and in some cases slightly beats it on coding, math, common sense, knowledge and reasoning.",
       "paragraphs": [
-        "P8",
-        "P4"
+        "P3",
+        "P8"
       ]
     },
     {
@@ -41,5 +41,18 @@
         "P5"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 1,
+        "severity": "minor",
+        "note": "removed the text-only limitation duplicated in KP4",
+        "before": "Trinity performs competitively with Llama on coding and math tasks, but lacks multi-modal support and is still in preview with limited post-training.",
+        "after": "In base-model benchmarks the Trinity preview largely holds its own against Llama and in some cases slightly beats it on coding, math, common sense, knowledge and reasoning."
+      }
+    ],
+    "result": "corrected"
+  }
 }

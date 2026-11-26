@@ -1,0 +1,131 @@
+{
+  "doc_id": "paper-react",
+  "category": "paper",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "ReAct combines reasoning and acting in language models to solve complex tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P12",
+        "P10"
+      ],
+      "reason": "The article explicitly states that ReAct combines reasoning and acting in language models for task solving (P3, P10, P12).",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct adds a language-based 'thought' action for internal reasoning without changing the environment.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "Paragraph P14 describes the 'thought' action as a language-based action that doesn't affect the environment.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The 'thought' action in ReAct updates context for better future decisions.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "Paragraph P14 states that thoughts update the context for future reasoning or acting.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct achieves 71% success rate on ALFWorld.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Table 3 in paragraph P47 shows a success rate of 71% on ALFWorld using ReAct.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Success rate improves by 34% on ALFWorld using ReAct.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Paragraph P47 states that ReAct improves over other methods by 34% on ALFWorld.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct improves over imitation learning by 34% on ALFWorld.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Paragraph P47 explicitly mentions that ReAct outperforms imitation learning by 34% on ALFWorld.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Success rate improves by 10% on WebShop using ReAct.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "Table 4 in paragraph P48 shows a success rate improvement of 10% on WebShop using ReAct.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct improves over imitation learning by 10% on WebShop.",
+      "label": "supported",
+      "paragraphs": [
+        "P48"
+      ],
+      "reason": "Paragraph P48 explicitly mentions that ReAct improves over imitation learning by 10% on WebShop.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The best performance of ReAct reaches 71% success rate on ALFWorld.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Paragraph P47 states that the best ReAct trial achieves an average success rate of 71% on ALFWorld.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct can suffer from repetitive thought generation and fail to progress in reasoning.",
+      "label": "supported",
+      "paragraphs": [
+        "P36"
+      ],
+      "reason": "Paragraph P36 mentions repetitive thought generation as a reasoning error in ReAct.",
+      "article_mode": "full"
+    },
+    {
+      "text": "ReAct outperforms Act and BUTLER methods on ALFWorld.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "Paragraph P47 states that ReAct outperforms Act and BUTLER methods on ALFWorld.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 11,
+  "supported": 11,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 9,
+  "numbers_traced": 9,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

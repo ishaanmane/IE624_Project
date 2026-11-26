@@ -15,23 +15,20 @@
       ]
     },
     {
-      "text": "Toolformer improves zero-shot performance significantly, outperforming much larger models like GPT-3 on various tasks, with results competitive with larger models.",
+      "text": "Toolformer achieves substantially better zero-shot performance across many tasks, often competitive with much larger models: it beats OPT (66B) and GPT-3 (175B) on the LAMA and math benchmarks, though GPT-3 stays ahead on question answering.",
       "paragraphs": [
         "P1",
-        "P44",
-        "P49",
-        "P50",
-        "P68",
-        "P70",
+        "P66",
+        "P71",
         "P75"
       ]
     },
     {
-      "text": "Toolformer achieves a 11.7-point improvement over the best baseline on the SQuAD subset, and a 40.4-point improvement on the MAWPS benchmark.",
+      "text": "Toolformer improves on the best same-size baseline by 11.7, 5.2 and 18.6 points on the LAMA subsets SQuAD, Google-RE and T-REx, and scores 44.0 on MAWPS versus 19.8 for GPT-3 (175B).",
       "paragraphs": [
-        "P68",
-        "P70",
-        "P75"
+        "P66",
+        "P67",
+        "P70"
       ]
     },
     {
@@ -49,5 +46,25 @@
         "P36"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 1,
+        "severity": "minor",
+        "note": "old text said it outperforms GPT-3 generally. GPT-3 is better on QA",
+        "before": "Toolformer improves zero-shot performance significantly, outperforming much larger models like GPT-3 on various tasks, with results competitive with larger models.",
+        "after": "Toolformer achieves substantially better zero-shot performance across many tasks, often competitive with much larger models: it beats OPT (66B) and GPT-3 (175B) on the LAMA and math benchmarks, though GPT-3 stays ahead on question answering."
+      },
+      {
+        "kp": 2,
+        "severity": "major",
+        "note": "old KP2 called 40.4 a 'MAWPS improvement'. 40.4 is the ASDiv score and MAWPS is 44.0. Also re-cited 11.7 to the right paragraph",
+        "before": "Toolformer achieves a 11.7-point improvement over the best baseline on the SQuAD subset, and a 40.4-point improvement on the MAWPS benchmark.",
+        "after": "Toolformer improves on the best same-size baseline by 11.7, 5.2 and 18.6 points on the LAMA subsets SQuAD, Google-RE and T-REx, and scores 44.0 on MAWPS versus 19.8 for GPT-3 (175B)."
+      }
+    ],
+    "result": "corrected"
+  }
 }

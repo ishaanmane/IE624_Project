@@ -1,0 +1,187 @@
+{
+  "doc_id": "paper-cot",
+  "category": "paper",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Chain-of-thought prompting mimics human reasoning by showing intermediate steps, like breaking down math problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18"
+      ],
+      "reason": "The article states that chain-of-thought prompting mimics human reasoning by showing intermediate steps, like breaking down math problems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance more than doubled on GSM8K for GPT-3 175B and PaLM 540B.",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that performance more than doubled on GSM8K for GPT-3 175B and PaLM 540B.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B reaches results within 2% of best on AQuA and ASDiv benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "The article states that PaLM 540B reaches results within 2% of best on AQuA and ASDiv benchmarks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting does not guarantee correct reasoning paths. It can produce both right and wrong answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P68"
+      ],
+      "reason": "The article states that chain-of-thought prompting does not guarantee correct reasoning paths. It can produce both right and wrong answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Even with step-by-step thinking, models may still make errors in logic or math.",
+      "label": "supported",
+      "paragraphs": [
+        "P40",
+        "P41",
+        "P44"
+      ],
+      "reason": "The article states that even with step-by-step thinking, models may still make errors in logic or math.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI can reason step by step.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that chain-of-thought prompting boosts AI reasoning by showing intermediate steps. It helps models solve complex problems like math word puzzles.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting boosts AI reasoning by showing intermediate steps. It helps models solve complex problems like math word puzzles.",
+      "label": "supported",
+      "paragraphs": [
+        "P38",
+        "P39"
+      ],
+      "reason": "The article states that performance on key benchmarks jumps dramatically with this method.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Performance on key benchmarks jumps dramatically with this method.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that chain-of-thought prompting enhances large language models' reasoning by guiding them through intermediate steps, similar to how humans solve problems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Chain-of-thought prompting enhances large language models' reasoning by guiding them through intermediate steps, similar to how humans solve problems.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that this method uses natural language to break down complex tasks into manageable parts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This method uses natural language to break down complex tasks into manageable parts.",
+      "label": "supported",
+      "paragraphs": [
+        "P38",
+        "P39"
+      ],
+      "reason": "The article states that results show significant gains on benchmarks like GSM8K where performance more than doubles for top models.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show significant gains on benchmarks like GSM8K where performance more than doubles for top models.",
+      "label": "supported",
+      "paragraphs": [
+        "P39"
+      ],
+      "reason": "The article states that PaLM 540B achieves near-state-of-the-art results on AQuA and ASDiv with this technique.",
+      "article_mode": "full"
+    },
+    {
+      "text": "PaLM 540B achieves near-state-of-the-art results on AQuA and ASDiv with this technique.",
+      "label": "supported",
+      "paragraphs": [
+        "P68"
+      ],
+      "reason": "The article states that despite improvements, chain-of-thought prompting does not ensure correct answers as it can generate flawed reasoning paths.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Despite improvements, chain-of-thought prompting does not ensure correct answers as it can generate flawed reasoning paths.",
+      "label": "supported",
+      "paragraphs": [
+        "P68"
+      ],
+      "reason": "The article states that the approach reflects human-like cognitive processes but remains imperfect.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The approach reflects human-like cognitive processes but remains imperfect.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that it demonstrates how structured prompting can unlock deeper AI capabilities.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It demonstrates how structured prompting can unlock deeper AI capabilities.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 15,
+  "supported": 14,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9333333333333333,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 5,
+  "numbers_traced": 5,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

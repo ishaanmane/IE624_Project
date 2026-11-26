@@ -1,0 +1,23 @@
+{
+  "doc_id": "paper-selfrag",
+  "category": "paper",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": true,
+  "claims": [],
+  "n_claims": 0,
+  "supported": 0,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": null,
+  "citation_labels": [],
+  "citation_correct": null,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

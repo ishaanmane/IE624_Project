@@ -1,0 +1,136 @@
+{
+  "doc_id": "news-arcee-trinity",
+  "category": "news",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee AI released a 400B-parameter open-source model.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "reason": "The article states that Arcee AI released a 400B-parameter open-source model called Trinity.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee built small models like Trinity Mini and Nano, which were fully post-trained for reasoning and chat.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article states that Arcee built small models like Trinity Mini and Nano, which were fully post-trained for reasoning and chat.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity uses an Apache license, whereas Meta's Llama has restricted terms.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P18",
+        "P19"
+      ],
+      "reason": "The article states that Trinity uses an Apache license, whereas Meta's Llama has restricted terms.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity supports only text and lacks vision or speech features.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that Trinity supports only text and lacks vision or speech features.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is permanently open-source, fully post-trained, and designed for reasoning and chat.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "reason": "The article states that Trinity is permanently open-source, fully post-trained, and designed for reasoning and chat.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee AI's 400B LLM rivals Meta's Llama in key benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P8"
+      ],
+      "reason": "The article states that Trinity is one of the largest open-source models from a U.S. company.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is one of the largest open-source models from a U.S. company.",
+      "label": "supported",
+      "paragraphs": [
+        "P9",
+        "P17"
+      ],
+      "reason": "The article states that Trinity evolved from small reasoning-focused versions to its large-scale 400B-parameter version.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity evolved from small reasoning-focused versions to its large-scale 400B-parameter version.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that Trinity currently supports only text and lacks vision or speech features.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity currently supports only text and lacks vision or speech features.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P7",
+        "P9",
+        "P10",
+        "P20"
+      ],
+      "reason": "The article states that Trinity is a strong foundation for research and development in open AI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity is a strong foundation for research and development in open AI.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 9,
+  "numbers_traced": 9,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,168 @@
+{
+  "doc_id": "paper-ragas",
+  "category": "paper",
+  "variant": "B",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "RAG systems lack human answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that RAG systems are evaluated without reference answers, implying that human answers are not available.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas achieves 95% agreement with humans on faithfulness.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "The article states that for faithfulness, the two annotators agreed in around 95% of cases.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faithfulness score scores 90% agreement with human judgments.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "The article states that for answer relevance, the two annotators agreed in around 90% of the cases, not 90% agreement with human judgments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Answer relevance only 70% agreement is reached on context relevance.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about answer relevance and context relevance reaching 70% agreement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance LLMs struggle to spot key sentences in long contexts.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that ChatGPT often struggles with the task of selecting the sentences from the context that are crucial, especially for longer contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas is less effective at context relevance due to LLM limits.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about Ragas being less effective at context relevance due to LLM limits.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 90% on answer relevance.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "The article states that for answer relevance, the two annotators agreed in around 90% of the cases, not that Ragas scores 90% on answer relevance.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas scores 95% on faithfulness.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that Ragas is a framework for reference-free evaluation of RAG systems, implying it uses LLM prompts without human answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas evaluates RAG systems using LLM prompts without human answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P11",
+        "P12",
+        "P49"
+      ],
+      "reason": "The article states that Ragas measures faithfulness, answer relevance, and context relevance with high accuracy as it aligns closely with human judgments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ragas measures faithfulness, answer relevance, and context relevance with high accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P40"
+      ],
+      "reason": "The article states that for faithfulness, the two annotators agreed in around 95% of cases, showing strong alignment with human judgments at 95% agreement.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faithfulness shows strong alignment with human judgments at 95% agreement.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that answer relevance is the hardest quality dimension to evaluate due to subtle differences between candidate answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Answer relevance scores 90%—subtle differences make evaluation tricky.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that context relevance is the hardest quality dimension to evaluate, especially for longer contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Context relevance is the most difficult due to long passage analysis challenges.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "The article states that ChatGPT often struggles with the task of selecting the sentences from the context that are crucial, especially for longer contexts.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The LLM struggles to identify crucial sentences in lengthy contexts.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention anything about a key limitation in current RAG evaluation methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This reveals a key limitation in current RAG evaluation methods.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 15,
+  "supported": 9,
+  "contradicted": 2,
+  "not_found": 4,
+  "judge_errors": 0,
+  "faithfulness": 0.6,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 6,
+  "numbers_traced": 6,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

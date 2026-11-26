@@ -1,0 +1,142 @@
+{
+  "doc_id": "news-arcee-thinking",
+  "category": "news",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Arcee's Trinity Model is now one of the most capable non-Chinese open-weight models ever made.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Arcee's CEO Mark McQuade claims Trinity Large Thinking is the most capable open-weight model “ever released by a non-Chinese company.”",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking matches top open-source models in performance tests.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity Large Thinking is 'comparable to some of the other top open source models, according to the benchmark results it shared with TechCrunch.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Companies can download Trinity Large Thinking. Train it on their own data. Use it on-premises or via cloud API.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that companies can 'download the model, train it to their own needs, and use it on premises. Companies can also use Arcee’s cloud-hosted version, accessible via API.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "OpenRouter data shows Trinity Large Thinking is one of the top models used with OpenClaw.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that McQuade 'proudly points to data from OpenRouter that says it has become one of the top models used with OpenClaw.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's models don't outperform big labs like Anthropic or OpenAI.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that Arcee’s models 'are not outperforming the closed source models from the big labs like Anthropic or OpenAI.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic removed OpenClaw access. Users now pay extra. This shows closed-source risks.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article describes Anthropic pulling access for OpenClaw users and requiring them to pay extra.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open-source AI grows. Source in the description.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention a 'source in the description' or discuss the growth of open-source AI as a force.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Arcee's Trinity Large Thinking is an open-weight AI model that matches top benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity Large Thinking is 'comparable to some of the other top open source models' and refers to it as an open-weight model.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Trinity Large Thinking allows companies to train and deploy on-premises or via API, giving companies full control.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that companies can download the model, train it to their own needs, and use it on premises or via API.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Benchmark results show it matches leading open-source models.",
+      "label": "supported",
+      "paragraphs": [
+        "P8"
+      ],
+      "reason": "The article states that Trinity Large Thinking is 'comparable to some of the other top open source models, according to the benchmark results it shared with TechCrunch.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "The model is now one of the top choices in OpenClaw usage.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that McQuade 'proudly points to data from OpenRouter that says it has become one of the top models used with OpenClaw.'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open-source AI isn't just a niche — it’s becoming a force.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not discuss open-source AI becoming a force.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Can open-weight models truly challenge closed-source dominance?",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not pose the question 'Can open-weight models truly challenge closed-source dominance?'",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 13,
+  "supported": 10,
+  "contradicted": 0,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.7692307692307693,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "contradicted",
+    "not_found",
+    "supported"
+  ],
+  "citation_correct": 0.6666666666666666,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

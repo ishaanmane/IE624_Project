@@ -1,0 +1,241 @@
+{
+  "doc_id": "news-reflection-2b",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Reflection AI raised $2B.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P17"
+      ],
+      "reason": "The article states Reflection AI raised $2 billion (P1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI has an $8B valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states Reflection AI has an $8 billion valuation (P1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's valuation increased 15x from $545M to $8B.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states the valuation increased 15x from $545 million to $8 billion (P1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI trains frontier-scale models.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "reason": "The article states Reflection AI trains frontier-scale models (P3, P5, P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a large-scale LLM and reinforcement learning platform.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states Reflection AI built a large-scale LLM and reinforcement learning platform (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI shared model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states Reflection AI will release model weights for public use (P12, P13, P14).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anyone can use and modify Reflection AI's model weights freely.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "The article states anyone can use and start tinkering with the model weights (P13).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Big enterprises benefit from Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states large enterprises want open models (P15).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Gain ownership is possible through Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states enterprises want ownership over the model (P15).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Control costs is achievable with Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states enterprises want to control costs (P15).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Customize workloads is possible with Reflection AI's open model weights.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states enterprises want to customize workloads (P15).",
+      "article_mode": "full"
+    },
+    {
+      "text": "DeepSeek and Qwen show non-American labs can lead.",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P6"
+      ],
+      "reason": "The article mentions DeepSeek and Qwen as examples of non-American labs (P7, P6).",
+      "article_mode": "full"
+    },
+    {
+      "text": "The global standard could shift fast due to open AI strategies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article implies the global standard could shift fast due to open AI strategies (P7).",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI openness is growing.",
+      "label": "supported",
+      "paragraphs": [
+        "P10",
+        "P11"
+      ],
+      "reason": "The article states American technologists are celebrating AI openness (P10, P11).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI raised $2B to build America’s open frontier AI lab.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that Reflection AI is building America’s open frontier AI lab. It implies it, but doesn't state it directly.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's open model weights empower anyone to use and modify AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "reason": "The article states that Reflection AI will release model weights for public use (P12, P13) and that this is key to their definition of 'open' (P12). It also mentions enterprises wanting ownership and/",
+      "article_mode": "full"
+    },
+    {
+      "text": "Big enterprises gain control and cost savings through customization.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states that large enterprises want ownership, cost control, and customization options, which aligns with the claim about control and cost savings (P14, P15).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI has raised $2B at an $8B valuation — a 15x jump from its prior $545M value.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article explicitly states that Reflection AI raised $2 billion at an $8 billion valuation, and that this represents a 15x increase from its previous valuation of $545 million (P1).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a large-scale LLM and reinforcement learning platform capable of training frontier-scale Mixture-of-Experts models.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article quotes Reflection AI as stating they built a large-scale LLM and reinforcement learning platform capable of training frontier-scale Mixture-of-Experts models (P5).",
+      "article_mode": "full"
+    },
+    {
+      "text": "A key innovation is releasing model weights — allowing anyone to use, modify, and build upon them.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article explicitly states that Reflection AI will release model weights for public use (P12) and that this is a key aspect of their open strategy (P13).",
+      "article_mode": "full"
+    },
+    {
+      "text": "This opens the door for enterprises to own their AI, reduce costs, and customize solutions for unique workloads.",
+      "label": "supported",
+      "paragraphs": [
+        "P14",
+        "P15"
+      ],
+      "reason": "The article states enterprises want ownership, cost control, and customization options (P14, P15), which directly supports the claim about enterprises gaining these benefits.",
+      "article_mode": "full"
+    },
+    {
+      "text": "With DeepSeek and Qwen proving non-American labs can compete, open strategies are no longer optional.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Laskin's quote in P7 states that DeepSeek and Qwen's success means open strategies are no longer optional.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 22,
+  "supported": 21,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9545454545454546,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.4,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 16,
+  "numbers_traced": 16,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

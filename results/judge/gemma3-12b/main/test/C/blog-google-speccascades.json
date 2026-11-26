@@ -1,0 +1,155 @@
+{
+  "doc_id": "blog-google-speccascades",
+  "category": "blog",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Speculative cascades combine speculative decoding with standard cascades to improve large language model efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P6",
+        "P21",
+        "P26",
+        "P29"
+      ],
+      "reason": "The article explicitly states that speculative cascades combine speculative decoding with standard cascades to improve LLM efficiency (P2, P6, P21, P29).",
+      "article_mode": "full"
+    },
+    {
+      "text": "A smaller model drafts answers in parallel with a larger model.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P17",
+        "P22",
+        "P21"
+      ],
+      "reason": "The article describes speculative decoding as using a smaller model to draft tokens in parallel with a larger model (P5, P17, P22). Speculative cascades also use this approach (P21).",
+      "article_mode": "full"
+    },
+    {
+      "text": "A flexible rule checks each token to accept or defer to the larger model.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article describes a 'flexible deferral rule' that dynamically decides whether to accept or defer to the larger model on a token-by-token basis (P21, P22, P23, P24, P25).",
+      "article_mode": "full"
+    },
+    {
+      "text": "On GSM8K, speculative cascades reach correct solutions faster than regular speculative decoding by using key tokens from the small model.",
+      "label": "supported",
+      "paragraphs": [
+        "P27"
+      ],
+      "reason": "The article states that speculative cascades can reach correct solutions faster than regular speculative decoding on the GSM8K dataset (P27).",
+      "article_mode": "full"
+    },
+    {
+      "text": "For the same output quality, speculative cascades generate more tokens per call to the large model than speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P28"
+      ],
+      "reason": "The article explicitly states that speculative cascades generate more tokens per call to the larger model compared to speculative decoding (P28).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades improve quality-efficiency trade-offs in summarization, reasoning, and coding tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P28"
+      ],
+      "reason": "The article mentions testing speculative cascades on summarization, reasoning, and coding tasks and finding better trade-offs (P6, P28).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Smaller models help larger ones work faster.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that smaller models help larger ones work faster. It describes how they are used in conjunction to improve efficiency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades reduce computational costs while maintaining high output quality across tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P29"
+      ],
+      "reason": "The article states speculative cascades reduce computational costs while maintaining high output quality (P6, P29).",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new hybrid approach called speculative cascades uses a smaller model to generate draft answers in parallel with a larger model.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P21"
+      ],
+      "reason": "The article describes speculative cascades as a hybrid approach using a smaller model for drafts in parallel with a larger model (P6, P21).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades apply a flexible deferral rule on a token-by-token basis.",
+      "label": "supported",
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "reason": "The article explicitly mentions the deferral rule being applied on a token-by-token basis (P21, P22).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades allow accepting drafts when confident, reducing the need for expensive large model calls.",
+      "label": "supported",
+      "paragraphs": [
+        "P23",
+        "P24",
+        "P25"
+      ],
+      "reason": "The article describes the flexibility of the deferral rule allowing for acceptance of drafts when the system is confident (P23, P24, P25).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative cascades achieve better quality-efficiency trade-offs on GSM8K and across multiple tasks like summarization and coding.",
+      "label": "supported",
+      "paragraphs": [
+        "P6",
+        "P28"
+      ],
+      "reason": "The article states speculative cascades achieve better quality-efficiency trade-offs on GSM8K and across multiple tasks (P6, P28).",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 12,
+  "supported": 11,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9166666666666666,
+  "citation_labels": [
+    "supported",
+    "contradicted",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 0,
+  "numbers_traced": 0,
+  "number_traceability": null,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

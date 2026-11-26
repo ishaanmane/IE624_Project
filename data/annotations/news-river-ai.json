@@ -27,7 +27,7 @@
       ]
     },
     {
-      "text": "River AI plans to develop a custom system-on-chip with an onboard machine learning accelerator and a compiler for PyTorch-based models.",
+      "text": "A job posting indicates River AI plans a custom system-on-chip with an onboard machine learning accelerator, plus a compiler that turns PyTorch models into a form that runs on it.",
       "paragraphs": [
         "P10"
       ]
@@ -38,5 +38,18 @@
         "P9"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "added the qualifier that the plan comes from a job posting",
+        "before": "River AI plans to develop a custom system-on-chip with an onboard machine learning accelerator and a compiler for PyTorch-based models.",
+        "after": "A job posting indicates River AI plans a custom system-on-chip with an onboard machine learning accelerator, plus a compiler that turns PyTorch models into a form that runs on it."
+      }
+    ],
+    "result": "corrected"
+  }
 }

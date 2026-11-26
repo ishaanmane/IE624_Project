@@ -1,0 +1,94 @@
+{
+  "doc_id": "news-inception-50m",
+  "category": "news",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Inception's new diffusion model processes over 1,000 tokens per second.",
+      "label": "supported",
+      "paragraphs": [
+        "P9']}, 0, "
+      ],
+      "reason": "Ermon states 'We’ve been benchmarked at over 1,000 tokens per second'",
+      "article_mode": "full"
+    },
+    {
+      "text": "The model achieves over 1,000 tokens per second thanks to parallel processing.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "Ermon attributes the speed to the model being 'built to be parallel'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models process over 1,000 tokens per second, which is faster than any auto-regressive model.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "Ermon states that their model is 'way higher than anything that’s possible using the existing autoregressive technologies'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models reduce latency and compute costs compared to traditional auto-regressive models.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "P4 mentions diffusion approach helps conserve latency and compute cost. P5 states diffusion-based LLMs are 'much faster and much more efficient'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception has raised $50 million to build diffusion-based AI models for code and text.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states Inception 'just raised $50 million in seed funding' and is developing 'diffusion-based AI models'",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models offer a faster alternative to traditional auto-regressive systems by modifying responses incrementally rather than predicting words one at a time.",
+      "label": "supported",
+      "paragraphs": [
+        "P6"
+      ],
+      "reason": "The article explains diffusion models 'modify the overall structure of a response incrementally until it matches the desired result' compared to auto-regression models which 'predict each next word or",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models are not yet the standard in text applications where auto-regression has historically dominated.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states 'The conventional wisdom is to use auto-regression models for text applications'",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 7,
+  "supported": 7,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 6,
+  "numbers_traced": 6,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

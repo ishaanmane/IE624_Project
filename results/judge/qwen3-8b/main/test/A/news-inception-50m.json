@@ -1,0 +1,106 @@
+{
+  "doc_id": "news-inception-50m",
+  "category": "news",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Inception raised $50 million to build diffusion models for code and text.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "reason": "The article states that Inception raised $50 million in seed funding and is developing diffusion-based AI models, including for software development.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception's new diffusion models generate code and text at scale with high speed and efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P9"
+      ],
+      "reason": "The article mentions that Inception's new diffusion models are designed for software development and are faster and more efficient than existing autoregressive methods.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception's diffusion models use parallel processing to surpass traditional autoregressive methods in performance and cost.",
+      "label": "supported",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that diffusion models can process many operations simultaneously, allowing for significantly lower latency, and that Inception's models are built to be parallel and fast.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inception's diffusion models achieve over 1,000 tokens per second.",
+      "label": "supported",
+      "paragraphs": [
+        "P9"
+      ],
+      "reason": "The article directly states that Inception's models have been benchmarked at over 1,000 tokens per second.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models reduce latency and compute cost for real software tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P8"
+      ],
+      "reason": "The article states that diffusion models help conserve on latency and compute cost for software tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models generate outputs through iterative refinement, not word-by-word, like image models.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article suggests that diffusion models may perform better in large text or data-constrained scenarios, contradicting the claim that they lag in general text tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Diffusion models still lag in general text tasks where autoregression remains preferred.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that conventional wisdom prefers autoregressive models for general text applications.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Traditional autoregressive models are still preferred for general text applications.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 8,
+  "supported": 6,
+  "contradicted": 1,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.75,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

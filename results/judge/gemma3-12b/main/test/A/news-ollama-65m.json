@@ -1,0 +1,186 @@
+{
+  "doc_id": "news-ollama-65m",
+  "category": "news",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ollama has surged to 9 million developers.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states \"used by over 8.9 million developers every month\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65 million in funding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "Paragraph P1 explicitly states that Ollama has raised $65 million.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama uses GPU time, not token limits, to track usage.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "Paragraph P4 states \"It also tracks usage based on GPU time, not token limits.\"",
+      "article_mode": "full"
+    },
+    {
+      "text": "Over 8.9 million developers use Ollama monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states \"used by over 8.9 million developers every month\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama is used in 85% of Fortune 500 companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states \"sitting in 85% of the Fortune 500\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama is used in daily operations by startups and firms.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "Paragraph P13 states \"startups and enterprises are already turning to open models for their daily needs.\"",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65M and serves 8.9M developers monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "Combines information from P1 ($65 million funding) and P7 (8.9 million developers monthly).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama powers 85% of Fortune 500 companies with GPU-based AI access.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P7"
+      ],
+      "reason": "Combines information from P7 (85% of Fortune 500) and P4 (GPU time tracking).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama just hit 8.9M devs.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states \"used by over 8.9 million developers every month\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama is in 85% of Fortune 500s.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states \"sitting in 85% of the Fortune 500\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65 million in a Series B round.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "Paragraph P1 explicitly states that Ollama has raised $65 million in a Series B round.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama now serves over 8.9 million developers monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Paragraph P7 states \"used by over 8.9 million developers every month\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama's cloud service offers AI model access via GPU time tracking, not token limits.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "Paragraph P4 states \"It also tracks usage based on GPU time, not token limits.\"",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adoption is strong across Fortune 500 companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "Paragraph P13 states \"There’s plenty of evidence that such startups and enterprises are already turning to open models...\".",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama's shift toward a paid cloud service undermines its original open-source mission.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "Paragraph P15 describes complaints that the cloud business is drawing attention away from the free project.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The tension between accessibility and monetization is central to AI tool evolution.",
+      "label": "supported",
+      "paragraphs": [
+        "P15",
+        "P16"
+      ],
+      "reason": "Paragraph P15 discusses complaints about Ollama's cloud business drawing attention away from the free project, highlighting a tension between accessibility and monetization. Paragraph P16 explains how",
+      "article_mode": "full"
+    },
+    {
+      "text": "As Ollama grows, the debate over what it means to keep dev tools open increases.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "Paragraph P15 explicitly mentions complaints about Ollama's cloud business and refers to the 'Enshittification' of dev tools, directly relating to the debate over keeping tools open.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 17,
+  "supported": 17,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 20,
+  "numbers_traced": 18,
+  "number_traceability": 0.9,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

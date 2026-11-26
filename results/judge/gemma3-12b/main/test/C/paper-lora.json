@@ -1,0 +1,221 @@
+{
+  "doc_id": "paper-lora",
+  "category": "paper",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "LoRA cuts memory use 3 times.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37"
+      ],
+      "reason": "The article states that LoRA can reduce GPU memory requirement by 3 times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "GPU memory use drops 3 times.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37"
+      ],
+      "reason": "The article states that LoRA can reduce GPU memory requirement by 3 times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "GPU memory drops 3 times.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that the checkpoint size is reduced by roughly 10,000×.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoint size drops from 350GB to 35MB. That's 10,000 times smaller.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37"
+      ],
+      "reason": "The article states that LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. Checkpoint size is also mentioned as being reduced by 10,000x.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoints shrink 10,000x.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that LoRA can reduce the number of trainable parameters by 10,000 times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "10,000×",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that LoRA can reduce the number of trainable parameters by 10,000 times.",
+      "article_mode": "full"
+    },
+    {
+      "text": "On GPT-3 175B, LoRA achieves 73.4% on WikiSQL and 91.7% on SAMSum.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "Table 4 shows that LoRA achieves 73.4% on WikiSQL and 91.7% on SAMSum.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Accuracy beats full tuning",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not explicitly state that LoRA beats full tuning in all cases, although it implies it does in some experiments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training is 25% faster due to less gradient computation.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that training is 25% faster.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training is 25% faster",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that training is 25% faster.",
+      "article_mode": "full"
+    },
+    {
+      "text": "25%",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that training is 25% faster.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA cannot batch inputs from different tasks when weights are merged.",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that it is not straightforward to batch inputs to different tasks with different A and B when the weights are merged.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Task batching fails",
+      "label": "supported",
+      "paragraphs": [
+        "P38"
+      ],
+      "reason": "The article states that it is not straightforward to batch inputs to different tasks when the weights are merged.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA cuts memory and training time.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that LoRA cuts memory and training time by reducing parameters and memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA cuts training costs and time by reducing parameters and memory.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states that LoRA cuts memory and training costs and time by reducing parameters and memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA maintains high accuracy on key benchmarks.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P43",
+        "P55"
+      ],
+      "reason": "The article states LoRA performs 'on-par or better' than fine-tuning on several benchmarks (RoBERTa, DeBERTa, GPT-2, and GPT-3) and achieves competitive results on WikiSQL and SAMSum (P1, P58).",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA enables efficient fine-tuning of large language models by reducing trainable parameters by 10,000 times.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P37"
+      ],
+      "reason": "The article explicitly states LoRA can reduce the number of trainable parameters by '10,000 times' compared to GPT-3 fine-tuning (P1) and provides a concrete example of its efficiency (P37).",
+      "article_mode": "full"
+    },
+    {
+      "text": "LoRA achieves high accuracy on benchmarks like WikiSQL and SAMSum matching or exceeding full fine-tuning results.",
+      "label": "supported",
+      "paragraphs": [
+        "P58"
+      ],
+      "reason": "Table 4 shows LoRA matching or exceeding full fine-tuning on WikiSQL and SAMSum benchmarks (P58).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Training is 25% faster due to less gradient computation.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article states training is '25% speedup' due to reduced gradient computation (P37).",
+      "article_mode": "full"
+    },
+    {
+      "text": "Checkpoint size drops from 350GB to just 35MB — a 10,000× reduction.",
+      "label": "supported",
+      "paragraphs": [
+        "P37"
+      ],
+      "reason": "The article explicitly states the checkpoint size reduction from 350GB to 35MB (P37).",
+      "article_mode": "full"
+    },
+    {
+      "text": "While it performs well, merging weights limits batch diversity across tasks.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention a limitation regarding batch diversity when merging weights. It only mentions that it's 'not straightforward to batch inputs to different tasks with different A and B' if,",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 19,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.9047619047619048,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "not_found",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 0.8,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 20,
+  "numbers_traced": 18,
+  "number_traceability": 0.9,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

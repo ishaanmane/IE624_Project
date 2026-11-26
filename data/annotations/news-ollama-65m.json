@@ -3,8 +3,8 @@
   "title": "Popular open source AI developer tool Ollama raises $65M, grows to nearly 9M users",
   "drafted_by": "qwen3-8b",
   "article_mode": "full",
-  "reviewed": false,
-  "reviewer": "",
+  "reviewed": true,
+  "reviewer": "Ishaan",
   "key_points": [
     {
       "text": "Ollama raised $65 million in Series B funding led by Theory Ventures, bringing its total raised to $88 million.",
@@ -38,5 +38,10 @@
         "P15"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [],
+    "result": "no issues found"
+  }
 }

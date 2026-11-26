@@ -1,0 +1,312 @@
+{
+  "doc_id": "news-radixark-sglang",
+  "category": "news",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Open source tools grow",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P8",
+        "P14"
+      ],
+      "reason": "The article states that open source tools are transforming into venture-backed startups and mentions multiple examples of this trend.",
+      "article_mode": "full"
+    },
+    {
+      "text": "An open source AI tool became a venture-backed startup",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P5"
+      ],
+      "reason": "The article states that RadixArk, which is behind SGLang, has become a venture-backed startup.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk's SGLang helps AI models run faster and more efficiently on the same hardware",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that both SGLang and RadixArk focus on optimizing inference processing to allow models to run faster and more efficiently on the same hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faster on same hardware",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that tools like SGLang and RadixArk help AI models run faster and more efficiently on the same hardware.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Inference costs large portions of server bills",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that inference represents a large portion of the server costs associated with AI services.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Optimized tools save money almost immediately",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that tools that optimize the inference process can create enormous savings almost immediately.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Big server cost savings",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that tools that optimize the inference process can create enormous savings almost immediately, which implies big server cost savings.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SGLang is open source",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that Miles is a specialized framework designed for reinforcement learning, allowing businesses to train AI models to become smarter over time.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Miles enables AI to learn over time",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that RadixArk is continuing to develop SGLang as an open source AI model engine and is building Miles, a specialized framework for reinforcement learning.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open source engine and learning tool",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that RadixArk is continuing to develop SGLang as an open source AI model engine.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SGLang is open source",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that Miles is a specialized framework designed for reinforcement learning, allowing businesses to train AI models to become smarter over time.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Miles enables AI to learn over time",
+      "label": "supported",
+      "paragraphs": [
+        "P11"
+      ],
+      "reason": "The article states that several large tech companies already run their inference workloads using vLLM.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Several large tech companies use vLLM",
+      "label": "supported",
+      "paragraphs": [
+        "P11"
+      ],
+      "reason": "The article states that SGLang has gained significant popularity over the last six months.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SGLang gained popularity in six months",
+      "label": "supported",
+      "paragraphs": [
+        "P11"
+      ],
+      "reason": "The article states that several large tech companies already run their inference workloads using vLLM, implying that vLLM is popular in big tech.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Popular in big tech",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "RadixArk is building SGLang and Miles for AI model performance",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "reason": "The article states that RadixArk is building SGLang and Miles.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SGL.ang powers AI tools",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention that SGLang powers AI tools.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI runs faster, cheaper. Source in the description",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "The article states that SGLang helps AI models run faster and cheaper.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI runs faster, cheaper",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "The article states that SGLang helps AI models run faster and cheaper.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open source AI hits $400M valuation #Shorts",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states that RadixArk was recently valued at about $400 million.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SGLang is transforming AI inference efficiency",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that SGLang and RadixArk focus on optimizing inference processing, which improves AI inference efficiency.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open source tools are now backed by hundreds of millions in venture capital",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P8",
+        "P9"
+      ],
+      "reason": "The article states that open source tools are transforming into venture-backed startups worth hundreds of millions of dollars.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Companies can save dramatically on server costs with optimized AI processing",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention that AI tools are evolving fast.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI tools are evolving fast",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7"
+      ],
+      "reason": "The article states that SGLang helps AI models run faster and cheaper.",
+      "article_mode": "full"
+    },
+    {
+      "text": "SGLang powers faster AI models",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that RadixArk is building Miles, a specialized framework designed for reinforcement learning, which allows businesses to train AI models to become smarter over time.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RadixArk builds smarter systems",
+      "label": "supported",
+      "paragraphs": [
+        "P12"
+      ],
+      "reason": "The article states that RadixArk is building Miles, a specialized framework designed for reinforcement learning, which allows businesses to train AI models to become smarter over time.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Open source meets enterprise scale",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that startups providing inference infrastructure for developers have seen a surge in funding, underscoring the continued importance of the inference layer for AI.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The inference market is exploding as AI services demand faster, cheaper processing",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that tools like SGLang are optimizing how AI models run on existing hardware and that startups providing inference infrastructure have seen a surge in funding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Tools like SGLang are optimizing how AI models run on existing hardware—cutting costs without new infrastructure",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that tools like SGLang are optimizing how AI models run on existing hardware and that the inference layer is important for AI services.",
+      "article_mode": "full"
+    },
+    {
+      "text": "This shift shows open source isn't just for developers—it's driving real enterprise AI innovation",
+      "label": "supported",
+      "paragraphs": [
+        "P7",
+        "P14"
+      ],
+      "reason": "The article states that open source tools are transforming into venture-backed startups and that the inference layer is important for AI services, showing that open source is driving enterprise AI.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 30,
+  "supported": 27,
+  "contradicted": 0,
+  "not_found": 3,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "contradicted",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 1,
+  "numbers_traced": 1,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -10,40 +10,75 @@
       "text": "QLORA enables efficient fine-tuning of large language models by reducing memory usage to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit performance.",
       "paragraphs": [
         "P1",
-        "P6",
-        "P12"
+        "P6"
       ]
     },
     {
       "text": "QLORA introduces innovations like 4-bit NormalFloat (NF4), Double Quantization, and Paged Optimizers to reduce memory usage without sacrificing performance.",
       "paragraphs": [
         "P1",
-        "P7",
-        "P12"
+        "P7"
       ]
     },
     {
       "text": "Guanaco, a model fine-tuned with QLORA, achieves 99.3% of ChatGPT's performance on the Vicuna benchmark and outperforms previous openly released models.",
       "paragraphs": [
-        "P1",
-        "P6",
-        "P12"
+        "P1"
       ]
     },
     {
       "text": "QLORA allows for training over 1,000 models across various instruction datasets and model sizes, demonstrating that data quality is more important than dataset size for chatbot performance.",
       "paragraphs": [
-        "P8",
-        "P12"
+        "P8"
       ]
     },
     {
-      "text": "The study highlights limitations in current chatbot benchmarks and the need for more reliable evaluation methods, as well as the potential for bias in model outputs.",
+      "text": "Limitations: evaluation covers MMLU, the Vicuna benchmark and the OA benchmark but not BigBench, RAFT or HELM, and only a limited responsible-AI (bias) evaluation of Guanaco was done.",
       "paragraphs": [
-        "P12",
         "P125",
         "P127"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 0,
+        "severity": "minor",
+        "note": "removed irrelevant cite P12 (generic quantization background) from all points",
+        "before": "QLORA enables efficient fine-tuning of large language models by reducing memory usage to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit performance.",
+        "after": "QLORA enables efficient fine-tuning of large language models by reducing memory usage to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit performance."
+      },
+      {
+        "kp": 1,
+        "severity": "minor",
+        "note": "removed P12",
+        "before": "QLORA introduces innovations like 4-bit NormalFloat (NF4), Double Quantization, and Paged Optimizers to reduce memory usage without sacrificing performance.",
+        "after": "QLORA introduces innovations like 4-bit NormalFloat (NF4), Double Quantization, and Paged Optimizers to reduce memory usage without sacrificing performance."
+      },
+      {
+        "kp": 2,
+        "severity": "minor",
+        "note": "removed P6/P12",
+        "before": "Guanaco, a model fine-tuned with QLORA, achieves 99.3% of ChatGPT's performance on the Vicuna benchmark and outperforms previous openly released models.",
+        "after": "Guanaco, a model fine-tuned with QLORA, achieves 99.3% of ChatGPT's performance on the Vicuna benchmark and outperforms previous openly released models."
+      },
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "removed P12",
+        "before": "QLORA allows for training over 1,000 models across various instruction datasets and model sizes, demonstrating that data quality is more important than dataset size for chatbot performance.",
+        "after": "QLORA allows for training over 1,000 models across various instruction datasets and model sizes, demonstrating that data quality is more important than dataset size for chatbot performance."
+      },
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "old text implied Guanaco is biased. The paper reports lower bias than raw models and flags only the limited evaluation",
+        "before": "The study highlights limitations in current chatbot benchmarks and the need for more reliable evaluation methods, as well as the potential for bias in model outputs.",
+        "after": "Limitations: evaluation covers MMLU, the Vicuna benchmark and the OA benchmark but not BigBench, RAFT or HELM, and only a limited responsible-AI (bias) evaluation of Guanaco was done."
+      }
+    ],
+    "result": "corrected"
+  }
 }

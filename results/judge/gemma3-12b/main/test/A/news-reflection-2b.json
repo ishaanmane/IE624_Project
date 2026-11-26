@@ -1,0 +1,159 @@
+{
+  "doc_id": "news-reflection-2b",
+  "category": "news",
+  "variant": "A",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Reflection AI raised $2B in funding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Reflection AI raised $2 billion.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI's valuation jumped to $8B, a 15x increase from its prior valuation of $545M.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states the valuation jumped to $8B and mentions the 15x increase from $545M.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI built a large-scale LLM and reinforcement learning platform.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article quotes Reflection AI stating they built a large-scale LLM and reinforcement learning platform.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI plans to launch a frontier language model with tens of trillions of tokens next year.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that Reflection AI hopes to release a frontier language model next year trained on 'tens of trillions of tokens'.",
+      "article_mode": "full"
+    },
+    {
+      "text": "DeepSeek and Qwen show AI leadership could shift outside America.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "Laskin says DeepSeek and Qwen are a wake-up call because they show AI leadership could shift outside America.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Enterprises use models for products.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that enterprises will use the models for products.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Governments build sovereign AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article mentions governments developing 'sovereign AI' systems.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Model weights are open. Infrastructure stays behind a select few.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "The article states model weights are open while the infrastructure stack is proprietary.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI has raised $2B at an $8B valuation, marking a 15x jump from its prior $545M valuation.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "This is a restatement of information in P1.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI is building a large-scale LLM platform capable of training frontier-scale Mixture-of-Experts models, validated through autonomous coding.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article quotes Reflection AI stating they built a large-scale LLM platform capable of training frontier-scale Mixture-of-Experts models, validated through autonomous coding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI plans to release a language model trained on tens of trillions of tokens next year.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "This is a restatement of information in P4.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reflection AI positions itself as an open-source alternative to closed labs like OpenAI and Anthropic.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states Reflection AI positions itself as an open-source alternative to OpenAI and Anthropic.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Revenue comes from enterprises and governments using its models for products and sovereign AI systems.",
+      "label": "supported",
+      "paragraphs": [
+        "P14"
+      ],
+      "reason": "The article states revenue will come from enterprises and governments.",
+      "article_mode": "full"
+    },
+    {
+      "text": "While model weights are open, the infrastructure stack remains accessible only to select companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ],
+      "reason": "This is a restatement of information in P12 and P13.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 14,
+  "supported": 14,
+  "contradicted": 0,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 1.0,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 11,
+  "numbers_traced": 11,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,284 @@
+{
+  "doc_id": "news-infoq-contextual",
+  "category": "news",
+  "variant": "C",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Anthropic's new method fixes how AI handles data.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P12",
+        "P3",
+        "P4"
+      ],
+      "reason": "The article states Contextual Retrieval is a significant advancement and sets a precedent for how AI handles information. It also highlights its potential to redefine how AI systems manage and interep",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual Retrieval starts with contextual embeddings.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states that Contextual Retrieval comprises contextual embeddings.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual embeddings enrich text chunks with context before embedding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that contextual embeddings enrich text chunks with contextual information before embedding or indexing.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual BM25 uses expanded context.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states Contextual BM25 considers expanded context from embeddings.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual BM25 is a modified version of BM-25.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article explicitly states that Contextual BM25 is a modified version of the traditional BM25 algorithm.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual BM25 improves search accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ],
+      "reason": "The article states that Contextual BM25 improves semantic understanding and exact lexical matching, reducing retrieval failures. This implies improved accuracy.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Using only contextual embeddings, retrieval failures drop by 35%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states a 35% reduction in retrieval failures using only Contextual Embeddings.",
+      "article_mode": "full"
+    },
+    {
+      "text": "With both methods, retrieval failures fall by 49%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states a 49% decrease with the integration of Contextual Embeddings and Contextual BM25.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding reranking cuts errors by up to 67%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states adding a reranking step further reduces errors by up to 67%.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI now remembers context better.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P12"
+      ],
+      "reason": "The article states Contextual Retrieval addresses context loss and enhances the reliability of AI responses, implying better memory.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic's AI Breakthrough Reduces Errors by 67%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states a reduction in errors by up to 67%, which aligns with the claim's description.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic's new Contextual Retrieval improves AI data handling by reducing retrieval failures.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "reason": "Combines information from multiple paragraphs about Contextual Retrieval's purpose and impact on reducing retrieval failures.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Contextual Retrieval uses enhanced embeddings and a modified BM25 algorithm for better accuracy.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article states Contextual Retrieval comprises contextual embeddings and Contextual BM25, a modified version of BM25.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Results show up to 67% fewer errors with reranking.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article explicitly mentions up to 67% fewer errors with reranking.",
+      "article_mode": "full"
+    },
+    {
+      "text": "AI just got smarter.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P12"
+      ],
+      "reason": "The article states the AI community expressed enthusiasm and highlights its potential to redefine how AI systems manage data, implying increased intelligence.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic launches Contextual Retrieval.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P5",
+        "P7",
+        "P8"
+      ],
+      "reason": "The article states Anthropic announced Contextual Retrieval [P1].",
+      "article_mode": "full"
+    },
+    {
+      "text": "It cuts retrieval errors by up to 67%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P4",
+        "P8"
+      ],
+      "reason": "The article mentions a reduction in retrieval failures by up to 67% with a reranking step [P3].",
+      "article_mode": "full"
+    },
+    {
+      "text": "New tech for better data handling.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P12"
+      ],
+      "reason": "The article describes Contextual Retrieval as a significant advancement and highlights its potential to redefine how AI systems manage and interpret data [P1, P5, P12].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic has introduced Contextual Retrieval, a breakthrough in how AI systems retrieve and use information from large knowledge bases.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P12"
+      ],
+      "reason": "The article states Contextual Retrieval is a significant advancement in AI systems' interaction with extensive knowledge bases and sets a precedent for how AI can handle information [P1, P12].",
+      "article_mode": "full"
+    },
+    {
+      "text": "This innovation tackles context loss in Retrieval-Augmented Generation (RAG) by enriching text chunks with contextual data before embedding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article explicitly states that Contextual Retrieval addresses context loss in RAG by enriching text chunks [P1].",
+      "article_mode": "full"
+    },
+    {
+      "text": "The technique combines contextual embeddings and a modified BM25 algorithm.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "The article describes Contextual Retrieval as comprising contextual embeddings and a modified BM25 algorithm [P2].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reducing retrieval failures by 35% with just embeddings.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states a 35% reduction in retrieval failures using only Contextual Embeddings [P3].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Reducing retrieval failures by 49% when both methods are used.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states a 49% decrease with the integration of Contextual Embeddings and Contextual BM25 [P3].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding a reranking step cuts errors by up to 67%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P4"
+      ],
+      "reason": "The article mentions reducing errors by up to 67% with a reranking step [P3] and lowering processing costs [P4].",
+      "article_mode": "full"
+    },
+    {
+      "text": "This means AI can now access relevant information more accurately and efficiently.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P5",
+        "P12"
+      ],
+      "reason": "The article describes Contextual Retrieval as a significant advancement and highlights its potential to redefine how AI systems manage and interpret data [P1, P5, P12].",
+      "article_mode": "full"
+    },
+    {
+      "text": "Source: infoq.com",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention infoq.com.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 26,
+  "supported": 25,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9615384615384616,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.75,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 12,
+  "numbers_traced": 12,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

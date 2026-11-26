@@ -1,0 +1,101 @@
+{
+  "doc_id": "news-infoq-contextual",
+  "category": "news",
+  "variant": "B",
+  "judge": "gemma3-12b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Anthropic's Contextual Retrieval reduces retrieval failures by 35% when using only contextual embeddings.",
+      "label": "supported",
+      "paragraphs": [
+        "P3']}, 0, "
+      ],
+      "reason": "The article states a 35% reduction in retrieval failures using only Contextual Embeddings. [P3]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Combining contextual embeddings with contextual BM25 reduces retrieval failures by 49%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states a 49% decrease with the integration of Contextual Embeddings and Contextual BM25. [P3]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adding a reranking step to Anthropic's Contextual Retrieval reduces errors by up to 67%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that adding a reranking step further reduces errors by up to 67%. [P3]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic's Contextual Retrieval improves AI accuracy by reducing retrieval errors.",
+      "label": "supported",
+      "paragraphs": [
+        "P3",
+        "P5"
+      ],
+      "reason": "The article mentions performance enhancements and reducing context loss, which implies improved accuracy. [P3, P5]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic's Contextual Retrieval uses enhanced embeddings and modified search algorithms for better results.",
+      "label": "supported",
+      "paragraphs": [
+        "P2"
+      ],
+      "reason": "Contextual Retrieval comprises contextual embeddings and Contextual BM25, a modified version of the traditional BM25 algorithm. [P2]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic's Contextual Retrieval cuts retrieval errors by up to 67%.",
+      "label": "supported",
+      "paragraphs": [
+        "P3"
+      ],
+      "reason": "The article states that adding a reranking step further reduces errors by up to 67%. [P3]",
+      "article_mode": "full"
+    },
+    {
+      "text": "Anthropic's Contextual Retrieval enriches text chunks with contextual embeddings before processing.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Contextual Retrieval enriches text chunks with contextual information before embedding or indexing. [P1]",
+      "article_mode": "full"
+    },
+    {
+      "text": "The evidence does not state any explicit limitations for Anthropic's Contextual Retrieval.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "The article does not mention any limitations.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 8,
+  "supported": 7,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.875,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.6,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 10,
+  "numbers_traced": 10,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -10,16 +10,13 @@
       "text": "Chain-of-thought prompting significantly improves the performance of large language models on complex reasoning tasks such as arithmetic, commonsense, and symbolic reasoning.",
       "paragraphs": [
         "P1",
-        "P2",
-        "P13",
-        "P21"
+        "P2"
       ]
     },
     {
-      "text": "Chain-of-thought prompting enables PaLM 540B to achieve state-of-the-art accuracy on the GSM8K benchmark with just eight chain-of-thought exemplars, surpassing even finetuned GPT-3.",
+      "text": "Prompting PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K math word problem benchmark, surpassing even fine-tuned GPT-3 with a verifier.",
       "paragraphs": [
         "P2",
-        "P13",
         "P22",
         "P39"
       ]
@@ -27,25 +24,62 @@
     {
       "text": "Chain-of-thought reasoning is an emergent ability of model scale, with significant performance gains observed for models with around 100B parameters and above.",
       "paragraphs": [
-        "P13",
         "P38",
         "P43"
       ]
     },
     {
-      "text": "Chain-of-thought prompting leads to strong performance improvements on commonsense reasoning tasks, with PaLM 540B outperforming prior state of the art on StrategyQA and sports understanding.",
+      "text": "With chain-of-thought prompting, PaLM 540B outperforms the prior state of the art on StrategyQA (75.6% vs 69.4%) and an unaided sports enthusiast on sports understanding (95.4% vs 84%).",
       "paragraphs": [
-        "P53",
-        "P54",
-        "P55"
+        "P53"
       ]
     },
     {
-      "text": "The effectiveness of chain-of-thought prompting is limited by the need for manual annotation of exemplars, which can be costly and time-consuming, especially for finetuning.",
+      "text": "Limitations: there is no guarantee of correct reasoning paths, and because chain-of-thought reasoning only emerges at large model scale it is costly to serve in real-world applications.",
       "paragraphs": [
-        "P68",
-        "P69"
+        "P68"
       ]
     }
-  ]
+  ],
+  "cross_check": {
+    "by": "Claude Opus 5.5 (LLM cross-check against source text, 2026-11-26)",
+    "changes": [
+      {
+        "kp": 0,
+        "severity": "minor",
+        "note": "removed loosely related cites",
+        "before": "Chain-of-thought prompting significantly improves the performance of large language models on complex reasoning tasks such as arithmetic, commonsense, and symbolic reasoning.",
+        "after": "Chain-of-thought prompting significantly improves the performance of large language models on complex reasoning tasks such as arithmetic, commonsense, and symbolic reasoning."
+      },
+      {
+        "kp": 1,
+        "severity": "minor",
+        "note": "restored the qualifier 'with a verifier'",
+        "before": "Chain-of-thought prompting enables PaLM 540B to achieve state-of-the-art accuracy on the GSM8K benchmark with just eight chain-of-thought exemplars, surpassing even finetuned GPT-3.",
+        "after": "Prompting PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K math word problem benchmark, surpassing even fine-tuned GPT-3 with a verifier."
+      },
+      {
+        "kp": 2,
+        "severity": "minor",
+        "note": "removed P13",
+        "before": "Chain-of-thought reasoning is an emergent ability of model scale, with significant performance gains observed for models with around 100B parameters and above.",
+        "after": "Chain-of-thought reasoning is an emergent ability of model scale, with significant performance gains observed for models with around 100B parameters and above."
+      },
+      {
+        "kp": 3,
+        "severity": "minor",
+        "note": "sports result is vs an unaided sports enthusiast, not prior state of the art",
+        "before": "Chain-of-thought prompting leads to strong performance improvements on commonsense reasoning tasks, with PaLM 540B outperforming prior state of the art on StrategyQA and sports understanding.",
+        "after": "With chain-of-thought prompting, PaLM 540B outperforms the prior state of the art on StrategyQA (75.6% vs 69.4%) and an unaided sports enthusiast on sports understanding (95.4% vs 84%)."
+      },
+      {
+        "kp": 4,
+        "severity": "minor",
+        "note": "old KP4 overstated annotation cost (paper: minimal for few-shot, could be prohibitive only for fine-tuning). Replaced with the paper's main stated limitations",
+        "before": "The effectiveness of chain-of-thought prompting is limited by the need for manual annotation of exemplars, which can be costly and time-consuming, especially for finetuning.",
+        "after": "Limitations: there is no guarantee of correct reasoning paths, and because chain-of-thought reasoning only emerges at large model scale it is costly to serve in real-world applications."
+      }
+    ],
+    "result": "corrected"
+  }
 }

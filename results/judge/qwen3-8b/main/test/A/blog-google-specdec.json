@@ -1,0 +1,236 @@
+{
+  "doc_id": "blog-google-specdec",
+  "category": "blog",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Large language models can generate text faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that speculative decoding can reduce inference times for LLMs significantly without affecting output quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A new method allows large language models to generate text faster without losing quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that speculative decoding is a new method that allows large language models to generate text faster without losing quality.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speed improves by ~3x in translation tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that in translation tasks, the method saw ~2x–3x improvements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speed boost via parallel work.",
+      "label": "supported",
+      "paragraphs": [
+        "P15"
+      ],
+      "reason": "The article states that speculative decoding aims to increase concurrency by computing several tokens in parallel.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding runs multiple tokens at once, verifying results later.",
+      "label": "supported",
+      "paragraphs": [
+        "P21"
+      ],
+      "reason": "The article states that speculative decoding allows us to efficiently calculate a token and the tokens following it, in parallel.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Parallel token generation keeps the same output distribution as original models.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that speculative decoding guarantees an identical output distribution as those produced by naïve decoding.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Same output quality is maintained with speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article states that the method guarantees an identical output distribution, which implies same output quality is maintained.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Improvements range from 2x to 3x in translation and summarization.",
+      "label": "supported",
+      "paragraphs": [
+        "P5"
+      ],
+      "reason": "The article states that in translation and summarization tasks, the method saw ~2x–3x improvements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Efficiency in real tasks includes image generation, speech generation, and real-world apps.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article states that speculative decoding was applied to domains such as image and speech generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Image generation is one of the real-world applications of speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article states that speculative decoding was applied to domains such as image and speech generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speech generation is another real-world application of speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that direct application of speculative execution to generate outputs from LLMs is very inefficient.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Direct speculative execution is inefficient.",
+      "label": "supported",
+      "paragraphs": [
+        "P20"
+      ],
+      "reason": "The article states that speculative decoding makes use of speculative sampling to overcome the inefficiency of direct speculative execution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Sampling is used instead of direct speculative execution.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that speculative decoding can reduce inference times for LLMs significantly without affecting output quality, implying faster inference without loss of quality is achievable.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Faster inference without loss of quality is achievable with speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that speculative decoding can reduce inference times for LLMs significantly without affecting output quality, implying speculative decoding boosts LLM inference speed without loss.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding boosts LLM inference speed without quality loss.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    },
+    {
+      "text": "Speculative decoding uses parallel sampling and verification to achieve 2–3x faster performance in translation and summarization tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P5",
+        "P22"
+      ],
+      "reason": "The article states that speculative decoding was applied to translation and summarization tasks, where they saw ~2x–3x improvements.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding is a breakthrough technique that accelerates large language model inference without sacrificing output quality.",
+      "label": "supported",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "reason": "The article states that speculative decoding is an effective technique for faster and cheaper inference from LLMs without compromising quality, and that it has been applied in Google products with the",
+      "article_mode": "full"
+    },
+    {
+      "text": "Speculative decoding leverages parallel computation through speculative sampling.",
+      "label": "supported",
+      "paragraphs": [
+        "P15",
+        "P20",
+        "P21"
+      ],
+      "reason": "The article states that speculative decoding is inspired by speculative execution and uses speculative sampling to leverage parallel computation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Fast models generate token candidates while the main model verifies them in speculative decoding.",
+      "label": "supported",
+      "paragraphs": [
+        "P17",
+        "P21"
+      ],
+      "reason": "The article describes how speculative decoding works by having a fast model generate token candidates while the main model verifies them, similar to speculative execution.",
+      "article_mode": "full"
+    },
+    {
+      "text": "A 60M parameter T5-small model can approximate an 11B parameter T5-XXL model with high efficiency.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "The article states that using a smaller 60M parameter T5-small model as the guessing mechanism for an 11B parameter T5-XXL model results in ~3x improvement in speed.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The method avoids inefficient direct speculative execution by using sampling instead.",
+      "label": "supported",
+      "paragraphs": [
+        "P23"
+      ],
+      "reason": "The article states that speculative decoding has been applied to domains such as image and speech generation, indicating growing industry adoption in these areas.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Industry adoption is growing across image and speech generation domains.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 22,
+  "supported": 20,
+  "contradicted": 0,
+  "not_found": 2,
+  "judge_errors": 0,
+  "faithfulness": 0.9090909090909091,
+  "citation_labels": [
+    "supported",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found",
+    "not_found"
+  ],
+  "citation_correct": 0.14285714285714285,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 9,
+  "numbers_traced": 9,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

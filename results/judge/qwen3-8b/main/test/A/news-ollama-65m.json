@@ -1,0 +1,191 @@
+{
+  "doc_id": "news-ollama-65m",
+  "category": "news",
+  "variant": "A",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "Ollama has surged to 9 million developers.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is 'used by over 8.9 million developers every month' which supports the claim that it has surged to 9 million developers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65 million in funding.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Ollama has raised $65 million in a Series B round, which directly supports the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama uses GPU time, not token limits, to track usage.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that Ollama tracks usage based on GPU time, not token limits, which supports the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Over 8.9 million developers use Ollama monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article directly states that Ollama is used by over 8.9 million developers every month, supporting the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama is used in 85% of Fortune 500 companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is 'used by over 8.9 million developers every month, sitting in 85% of the Fortune 500', which supports the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama is used in daily operations by startups and firms.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month and is present in 85% of Fortune 500 companies, supporting the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65M and serves 8.9M developers monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama has raised $65 million and is used by over 8.9 million developers monthly, which supports the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama powers 85% of Fortune 500 companies with GPU-based AI access.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month, supporting the claim that it just hit 8.9M devs.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama just hit 8.9M devs.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month and is present in 85% of Fortune 500 companies, supporting the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama is in 85% of Fortune 500s.",
+      "label": "supported",
+      "paragraphs": [
+        "P1"
+      ],
+      "reason": "The article states that Ollama has raised $65 million in a Series B round, which directly supports the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama has raised $65 million in a Series B round.",
+      "label": "supported",
+      "paragraphs": [
+        "P7"
+      ],
+      "reason": "The article states that Ollama is used by over 8.9 million developers every month, supporting the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama now serves over 8.9 million developers monthly.",
+      "label": "supported",
+      "paragraphs": [
+        "P4",
+        "P7"
+      ],
+      "reason": "The article states that Ollama tracks usage based on GPU time, not token limits, and is used by over 8.9 million developers monthly, supporting the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama's cloud service offers AI model access via GPU time tracking, not token limits.",
+      "label": "supported",
+      "paragraphs": [
+        "P4"
+      ],
+      "reason": "The article explicitly states that Ollama tracks usage based on GPU time, not token limits, which supports the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Adoption is strong across Fortune 500 companies.",
+      "label": "supported",
+      "paragraphs": [
+        "P13"
+      ],
+      "reason": "The article states that there is evidence that startups and enterprises are already turning to open models for their daily needs, supporting the claim.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Ollama's shift toward a paid cloud service undermines its original open-source mission.",
+      "label": "contradicted",
+      "paragraphs": [
+        "P16",
+        "P17"
+      ],
+      "reason": "The article states that Morgan sees the cloud service as an evolution of its open source mission and that there is zero change to the premise of the free desktop product, contradicting the claim thatO",
+      "article_mode": "full"
+    },
+    {
+      "text": "The tension between accessibility and monetization is central to AI tool evolution.",
+      "label": "supported",
+      "paragraphs": [
+        "P15",
+        "P16",
+        "P17",
+        "P12",
+        "P13"
+      ],
+      "reason": "The article discusses the tension between Ollama's open-source mission and its monetization through a cloud service, with some developers criticizing it for 'Enshittification' and others seeing the云服务",
+      "article_mode": "full"
+    },
+    {
+      "text": "As Ollama grows, the debate over what it means to keep dev tools open increases.",
+      "label": "supported",
+      "paragraphs": [
+        "P15",
+        "P16",
+        "P17"
+      ],
+      "reason": "The article mentions that some Ollama fans are concerned about the company's shift towards monetization, indicating an increase in debate over what it means to keep dev tools open.",
+      "article_mode": "full"
+    }
+  ],
+  "n_claims": 17,
+  "supported": 16,
+  "contradicted": 1,
+  "not_found": 0,
+  "judge_errors": 0,
+  "faithfulness": 0.9411764705882353,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "citation_correct": 1.0,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 20,
+  "numbers_traced": 18,
+  "number_traceability": 0.9,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}

@@ -1,0 +1,128 @@
+{
+  "doc_id": "paper-rag",
+  "category": "paper",
+  "variant": "C",
+  "judge": "qwen3-8b",
+  "failed": false,
+  "claims": [
+    {
+      "text": "RAG combines a pre-trained seq2seq transformer with a dense vector index of Wikipedia, accessed via a pre-trained neural retriever, and is trained end-to-end.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P15",
+        "P26",
+        "P32"
+      ],
+      "reason": "The article states that RAG models combine a pre-trained seq2seq model (like BART) with a dense vector index of Wikipedia accessed via a pre-trained neural retriever, and are trained end-to-end.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence outperforms BART by 2.6 BLEU points and 2.6 ROUGE-L points.",
+      "label": "supported",
+      "paragraphs": [
+        "P30"
+      ],
+      "reason": "The article states that RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 BLEU points and 2.6 ROUGE-L points.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Human evaluations show that RAG generates more factual and specific questions than BART in Jeopardy question generation tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P31",
+        "P35"
+      ],
+      "reason": "The article states that human evaluations show RAG generates more factual and specific questions than BART in Jeopardy question generation tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG models can go beyond simple extractive QA and answer questions with free-form, abstractive text generation.",
+      "label": "supported",
+      "paragraphs": [
+        "P22"
+      ],
+      "reason": "The article states that RAG models can go beyond simple extractive QA and answer questions with free-form, abstractive text generation.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG uses real knowledge for better answers.",
+      "label": "supported",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P26"
+      ],
+      "reason": "The article states that RAG uses external knowledge sources (like Wikipedia) to generate better answers.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG combines pre-trained models with external knowledge sources to generate accurate and diverse responses.",
+      "label": "supported",
+      "paragraphs": [
+        "P30"
+      ],
+      "reason": "The article states that RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 BLEU and ROUGE-L points.",
+      "article_mode": "full"
+    },
+    {
+      "text": "RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 BLEU and ROUGE-L points.",
+      "label": "supported",
+      "paragraphs": [
+        "P31",
+        "P35"
+      ],
+      "reason": "The article states that human evaluations confirm RAG produces more factual and specific questions than BART in Jeopardy-style tasks.",
+      "article_mode": "full"
+    },
+    {
+      "text": "Human evaluations confirm it produces more factual and specific questions than BART in Jeopardy-style tasks.",
+      "label": "supported",
+      "paragraphs": [
+        "P47"
+      ],
+      "reason": "The article states that RAG models generate more diverse responses without special decoding techniques.",
+      "article_mode": "full"
+    },
+    {
+      "text": "It also generates more diverse responses without special decoding techniques.",
+      "label": "supported",
+      "paragraphs": [
+        "P22",
+        "P30"
+      ],
+      "reason": "The article states that RAG models can answer complex questions with abstractive, free-form text.",
+      "article_mode": "full"
+    },
+    {
+      "text": "The model can answer complex questions with abstractive, free-form text.",
+      "label": "not_found",
+      "paragraphs": [],
+      "reason": "judge returned no label",
+      "article_mode": "n/a"
+    }
+  ],
+  "n_claims": 10,
+  "supported": 9,
+  "contradicted": 0,
+  "not_found": 1,
+  "judge_errors": 0,
+  "faithfulness": 0.9,
+  "citation_labels": [
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "supported",
+    "not_found"
+  ],
+  "citation_correct": 0.8333333333333334,
+  "coverage_items": [],
+  "coverage": null,
+  "numbers_total": 4,
+  "numbers_traced": 4,
+  "number_traceability": 1.0,
+  "annotation_reviewed": false,
+  "coverage_pending": true
+}
