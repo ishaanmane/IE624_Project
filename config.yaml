@@ -31,9 +31,10 @@ pipeline:
   narration_words: [110, 145]
   full_article_max_tokens: 24000   # variant A budget; longer inputs are truncated and logged
 
-judges:                   # evaluation only
+judges:                   # evaluation only, all local (reproducible: frozen open weights, no API drift)
   - {name: qwen3-8b, provider: ollama, model: "qwen3:8b", num_ctx: 32768, think: false, temperature: 0.0}
-  - {name: gemini, provider: gemini, model: gemini-3.8-flash, temperature: 0.0}
+  - {name: gemma3-12b, provider: ollama, model: "gemma3:12b", num_ctx: 32768, temperature: 0.0}   # other family than the Qwen writer
+  # - {name: gemini, provider: gemini, model: gemini-3.8-flash, temperature: 0.0}   # dropped: API, not reproducible, 503s
 
 tts:
   engine: kokoro          # kokoro | silent
