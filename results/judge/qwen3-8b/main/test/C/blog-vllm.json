@@ -157,11 +157,27 @@
     "supported"
   ],
   "citation_correct": 1.0,
-  "coverage_items": [],
-  "coverage": null,
+  "coverage_items": [
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "partial"
+    },
+    {
+      "covered": "no"
+    },
+    {
+      "covered": "no"
+    }
+  ],
+  "coverage": 0.5,
   "numbers_total": 16,
   "numbers_traced": 16,
   "number_traceability": 1.0,
-  "annotation_reviewed": false,
-  "coverage_pending": true
+  "annotation_reviewed": true,
+  "coverage_pending": false
 }

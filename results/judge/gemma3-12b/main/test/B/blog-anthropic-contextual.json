@@ -203,11 +203,27 @@
     "supported"
   ],
   "citation_correct": 1.0,
-  "coverage_items": [],
-  "coverage": null,
+  "coverage_items": [
+    {
+      "covered": "partial"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "no"
+    },
+    {
+      "covered": "partial"
+    }
+  ],
+  "coverage": 0.6,
   "numbers_total": 15,
   "numbers_traced": 15,
   "number_traceability": 1.0,
-  "annotation_reviewed": false,
-  "coverage_pending": true
+  "annotation_reviewed": true,
+  "coverage_pending": false
 }

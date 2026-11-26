@@ -249,11 +249,27 @@
     "supported"
   ],
   "citation_correct": 1.0,
-  "coverage_items": [],
-  "coverage": null,
+  "coverage_items": [
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "no"
+    },
+    {
+      "covered": "no"
+    }
+  ],
+  "coverage": 0.6,
   "numbers_total": 25,
   "numbers_traced": 25,
   "number_traceability": 1.0,
   "annotation_reviewed": false,
-  "coverage_pending": true
+  "coverage_pending": false
 }

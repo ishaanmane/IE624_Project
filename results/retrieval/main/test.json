@@ -1,0 +1,3976 @@
+{
+  "summary": {
+    "bm25": {
+      "mrr": 0.9319444444444446,
+      "recall@1": 0.655,
+      "recall@3": 0.9290277777777778,
+      "recall@5": 0.9719444444444444,
+      "recall@10": 0.9854166666666667,
+      "n_queries": 120
+    },
+    "dense": {
+      "mrr": 0.8293223905723905,
+      "recall@1": 0.5544444444444444,
+      "recall@3": 0.8183333333333332,
+      "recall@5": 0.8922222222222221,
+      "recall@10": 0.9638888888888888,
+      "n_queries": 120
+    },
+    "hybrid": {
+      "mrr": 0.8935648148148148,
+      "recall@1": 0.6119444444444445,
+      "recall@3": 0.8995833333333334,
+      "recall@5": 0.9604166666666667,
+      "recall@10": 0.9875,
+      "n_queries": 120
+    },
+    "pack_B": {
+      "pack_recall": 0.8236893315018315,
+      "n_docs": 24
+    },
+    "pack_C": {
+      "pack_recall": 0.8466581450956451,
+      "n_docs": 24
+    }
+  },
+  "rows": [
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 0.5
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 0.5
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.25,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.1111111111111111,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.25,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.4,
+      "recall@3": 0.8,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.6,
+      "recall@5": 0.6,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.4,
+      "recall@3": 0.6,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.75,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.25,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.06666666666666667,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.2,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.3333333333333333,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.75,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.25,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.3333333333333333,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.25,
+      "recall@5": 0.25,
+      "recall@10": 0.75
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "dense",
+      "mrr": 0.09090909090909091,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "mode": "hybrid",
+      "mrr": 0.1111111111111111,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.5
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 0.16666666666666666,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 0.5
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.2,
+      "recall@3": 0.6,
+      "recall@5": 0.8,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.2,
+      "recall@3": 0.6,
+      "recall@5": 0.8,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.2,
+      "recall@3": 0.6,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.75,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.5,
+      "recall@5": 0.75,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.75,
+      "recall@5": 0.75,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.75,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 0.75,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.3333333333333333,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 0.25,
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.75,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.25,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 0.3333333333333333,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 0.5,
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "bm25",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "dense",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "mode": "hybrid",
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    }
+  ],
+  "packs": [
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.6666666666666666,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-rag",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.5555555555555556,
+      "pack_size": 12
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.6,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-lora",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 11
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.6666666666666666,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-qlora",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.6666666666666666,
+      "pack_size": 12
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.6666666666666666,
+      "pack_size": 9
+    },
+    {
+      "doc_id": "paper-ragas",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.6666666666666666,
+      "pack_size": 8
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.875,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-cot",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.75,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.5,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-react",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.75,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.6,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-selfrag",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.6,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "variant": "B",
+      "pack_recall": 0.38461538461538464,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "paper-toolformer",
+      "category": "paper",
+      "variant": "C",
+      "pack_recall": 0.3076923076923077,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 0.75,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "blog-anthropic-contextual",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 0.75,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 0.6875,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "blog-anthropic-agents",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 0.6875,
+      "pack_size": 11
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 6
+    },
+    {
+      "doc_id": "blog-vllm",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 6
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 0.5714285714285714,
+      "pack_size": 10
+    },
+    {
+      "doc_id": "blog-hf-moe",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 0.7857142857142857,
+      "pack_size": 12
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 0.8,
+      "pack_size": 7
+    },
+    {
+      "doc_id": "blog-hf-4bit-qlora",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 0.8,
+      "pack_size": 8
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 7
+    },
+    {
+      "doc_id": "blog-google-specdec",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 7
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 6
+    },
+    {
+      "doc_id": "blog-google-speccascades",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 6
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 8
+    },
+    {
+      "doc_id": "blog-google-dflash-tpu",
+      "category": "blog",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 7
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 3
+    },
+    {
+      "doc_id": "news-ollama-65m",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 3
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 4
+    },
+    {
+      "doc_id": "news-reflection-2b",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 4
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 4
+    },
+    {
+      "doc_id": "news-arcee-trinity",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 4
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 2
+    },
+    {
+      "doc_id": "news-arcee-thinking",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 2
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 3
+    },
+    {
+      "doc_id": "news-radixark-sglang",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 3
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 4
+    },
+    {
+      "doc_id": "news-river-ai",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 4
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 2
+    },
+    {
+      "doc_id": "news-inception-50m",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 2
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "variant": "B",
+      "pack_recall": 1.0,
+      "pack_size": 1
+    },
+    {
+      "doc_id": "news-infoq-contextual",
+      "category": "news",
+      "variant": "C",
+      "pack_recall": 1.0,
+      "pack_size": 1
+    }
+  ]
+}

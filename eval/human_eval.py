@@ -133,6 +133,26 @@ def score():
         res["claims"][f"kappa_human_vs_{jd.name}"] = kappa(hs, js, LABELS)
         res["claims"][f"accuracy_human_vs_{jd.name}"] = (sum(a == b for a, b in zip(hs, js)) / len(hs)) if hs else None
         res["claims"][f"n_{jd.name}"] = len(hs)
+    # reference judge (Claude), kept separate from human raters
+    cl = read("claude_claims.csv")
+    if cl:
+        ref = {c: lab(cl.get(c)) for c in key if c.startswith("K") and lab(cl.get(c))}
+        res["claims"]["claude_reference_labels"] = {l: list(ref.values()).count(l) for l in LABELS}
+        hb = [(h, ref[c]) for c, (k, h) in human.items() if c in ref]
+        res["claims"]["kappa_human_vs_claude"] = kappa([a for a, _ in hb], [b for _, b in hb], LABELS)
+        res["claims"]["accuracy_human_vs_claude"] = (sum(a == b for a, b in hb) / len(hb)) if hb else None
+        res["claims"]["n_human_vs_claude"] = len(hb)
+        for jd in sorted(p for p in jdir.iterdir() if p.is_dir() and not p.name.startswith("_")):
+            cs, js = [], []
+            for c, r in ref.items():
+                k = key[c]
+                jr = rjson(jd / args.tag / args.split / k["variant"] / f"{k['doc_id']}.json")
+                if jr and k["claim_index"] < len(jr["claims"]) and jr["claims"][k["claim_index"]]["label"] in LABELS:
+                    cs.append(r)
+                    js.append(jr["claims"][k["claim_index"]]["label"])
+            res["claims"][f"kappa_claude_vs_{jd.name}"] = kappa(cs, js, LABELS)
+            res["claims"][f"accuracy_claude_vs_{jd.name}"] = (sum(a == b for a, b in zip(cs, js)) / len(cs)) if cs else None
+            res["claims"][f"n_claude_vs_{jd.name}"] = len(cs)
     wjson(H / "scores.json", res)
     print(json.dumps(res, indent=2))
 

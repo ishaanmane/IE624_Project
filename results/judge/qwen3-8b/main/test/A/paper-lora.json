@@ -369,11 +369,27 @@
     "not_found"
   ],
   "citation_correct": 0.0,
-  "coverage_items": [],
-  "coverage": null,
+  "coverage_items": [
+    {
+      "covered": "partial"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "partial"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "no"
+    }
+  ],
+  "coverage": 0.6,
   "numbers_total": 11,
   "numbers_traced": 9,
   "number_traceability": 0.8181818181818182,
-  "annotation_reviewed": false,
-  "coverage_pending": true
+  "annotation_reviewed": true,
+  "coverage_pending": false
 }

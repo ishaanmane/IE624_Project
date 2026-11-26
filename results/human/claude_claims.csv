@@ -1,0 +1,41 @@
+item,doc_url,claim,label,notes
+K001,https://huggingface.co/blog/moe,MoEs balance speed and capacity.,supported,loose: blog frames MoEs as trading compute/speed against model size
+K002,https://huggingface.co/blog/moe,Reduces router computation.,supported,P36 Switch single-expert effects
+K003,https://arxiv.org/abs/2210.03629,ReAct adds a language-based 'thought' action for internal reasoning without changing the environment.,supported,P14
+K004,https://www.anthropic.com/engineering/building-effective-agents,AI agents work best for open-ended problems with unpredictable steps.,supported,P42
+K005,https://arxiv.org/abs/2210.03629,"Re,Act outperforms standard methods on HotpotQA and Fever with stronger factual grounding.",contradicted,Table 1 (P23): Standard 28.7 vs ReAct 27.4 EM on HotpotQA; ReAct wins only on Fever
+K006,https://www.anthropic.com/engineering/building-effective-agents,AI agents perform self-directed actions.,supported,P4
+K007,https://arxiv.org/abs/2309.15217,Ragas scores 70% in context relevance.,supported,Ragas context relevance accuracy 0.70 (P46)
+K008,https://huggingface.co/blog/moe,Cuts communication costs,supported,P36
+K009,https://arxiv.org/abs/2210.03629,ReAct combines reasoning and acting in language models to solve complex tasks.,supported,P1
+K010,https://techcrunch.com/2026/04/07/i-cant-help-rooting-for-tiny-open-source-ai-model-maker-arcee,Arcee's tiny open-source AI models deliver strong performance in benchmarks.,supported,loose: comparable to some top open-source models (P8)
+K011,https://techcrunch.com/2026/04/07/i-cant-help-rooting-for-tiny-open-source-ai-model-maker-arcee,Trinity matches top models,supported,loose: article says top open-source models (P8)
+K012,https://www.anthropic.com/engineering/building-effective-agents,They use simple loops where large language models pick tools and adjust actions based on feedback.,supported,P41
+K013,https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/,Ollama just hit 8.9M devs.,supported,P7
+K014,https://huggingface.co/blog/moe,"Learn about their structure, training, and real-world performance differences across tasks.",supported,"loose: describes blog scope (P3, P51)"
+K015,https://arxiv.org/abs/2210.03629,ReAct prompts models to mix reasoning and actions.,supported,P1
+K016,https://huggingface.co/blog/moe,Mixtral 8x7B surpasses Llama 2 70B in both performance and inference speed.,supported,P73
+K017,https://huggingface.co/blog/moe,Halves per-expert batch sizes.,supported,P36 'at least halved'
+K018,https://www.anthropic.com/engineering/building-effective-agents,AI agents can decide what to do next without human input.,supported,P40
+K019,https://techcrunch.com/2026/04/07/i-cant-help-rooting-for-tiny-open-source-ai-model-maker-arcee,Arcee's models are designed for transparency and security without sacrificing performance.,not_found,transparency/security not mentioned
+K020,https://arxiv.org/abs/2309.15217,Faithfulness score scores 90% agreement with human judgments.,contradicted,"Ragas faithfulness agreement is 0.95; 90% was human-human agreement on answer relevance (P40, P46)"
+K021,https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/,Ollama is used in 85% of Fortune 500 companies.,supported,P7
+K022,https://arxiv.org/abs/2309.15217,The framework detects when models fail to extract critical information from long contexts.,not_found,paper says ChatGPT struggles to select sentences in long contexts; it does not claim the framework detects extraction failures
+K023,https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/,The concern is that such changes may erode trust and accessibility.,not_found,article reports 'Enshittification' complaints; trust/accessibility not stated
+K024,https://arxiv.org/abs/2309.15217,Context relevance remains the most difficult metric due to challenges in identifying key sentences within long documents.,supported,P58
+K025,https://www.anthropic.com/engineering/building-effective-agents,Simple fixes work for many tasks.,supported,loose: P7 single LLM calls usually enough
+K026,https://arxiv.org/abs/2210.03629,Errors rise with repetition in ReAct.,supported,loose: P38 repetitive thought loops are a frequent error pattern
+K027,https://www.anthropic.com/engineering/building-effective-agents,This approach enables real-world problem solving.,supported,loose: Appendix 1 practical value
+K028,https://www.anthropic.com/engineering/building-effective-agents,AI agents can solve complex problems without prior training.,not_found,not stated
+K029,https://arxiv.org/abs/2210.03629,Success rate improves by 10% on WebShop using ReAct.,supported,P2 (vs imitation and RL methods)
+K030,https://www.anthropic.com/engineering/building-effective-agents,AI agents enable dynamic task control and decision-making.,supported,P4
+K031,https://arxiv.org/abs/2210.03629,ReAct has higher error rates than Chain-of-Thought due to repeated thoughts.,supported,loose: P38 attributes higher reasoning error to reduced flexibility; repetition is a frequent pattern within it
+K032,https://www.anthropic.com/engineering/building-effective-agents,"The most effective AI agent implementations use simple, composable patterns rather than complex frameworks.",supported,P1
+K033,https://techcrunch.com/2026/04/07/i-cant-help-rooting-for-tiny-open-source-ai-model-maker-arcee,Trinity Large Thinking model matches top open-source benchmarks without requiring massive compute resources.,not_found,'without massive compute' not stated ($20M budget only)
+K034,https://arxiv.org/abs/2309.15217,"Ragas measures faithfulness, answer relevance, and context relevance by automatically prompting an LLM to evaluate each dimension.",supported,P12-P27
+K035,https://huggingface.co/blog/moe,They achieved a 4x speed-up over T5-XXL during pretraining.,supported,P33
+K036,https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/,Over 8.9 million developers use Ollama monthly.,supported,P7
+K037,https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/,Ollama has raised $65M.,supported,P1
+K038,https://huggingface.co/blog/moe,Switch Transformers,not_found,"fragment, not a checkable claim"
+K039,https://www.anthropic.com/engineering/building-effective-agents,AI agents can solve real GitHub issues in the SWE-bench Verified benchmark using only a pull request description.,supported,P58
+K040,https://www.anthropic.com/engineering/building-effective-agents,AI agents come with risks including higher costs and error compounding.,supported,P43

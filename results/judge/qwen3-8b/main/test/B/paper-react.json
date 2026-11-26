@@ -97,11 +97,27 @@
     "not_found"
   ],
   "citation_correct": 0.8333333333333334,
-  "coverage_items": [],
-  "coverage": null,
+  "coverage_items": [
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "partial"
+    },
+    {
+      "covered": "yes"
+    },
+    {
+      "covered": "no"
+    },
+    {
+      "covered": "no"
+    }
+  ],
+  "coverage": 0.5,
   "numbers_total": 5,
   "numbers_traced": 5,
   "number_traceability": 1.0,
-  "annotation_reviewed": false,
-  "coverage_pending": true
+  "annotation_reviewed": true,
+  "coverage_pending": false
 }
