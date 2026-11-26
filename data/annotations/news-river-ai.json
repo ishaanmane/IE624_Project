@@ -1,0 +1,42 @@
+{
+  "doc_id": "news-river-ai",
+  "title": "Personalized AI startup River AI raises $1.1B from consortium backed by Nvidia, AMD",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "River AI raised $1.1 billion in early-stage funding from a consortium including Nvidia, AMD, and other major investors.",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "text": "The River API enables developers to customize open-source large language models using LoRA, which adds a small number of artificial neurons for enhanced capabilities.",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "text": "Customizing models with the River API can be done in 15 to 20 minutes and is up to four times more cost-efficient than proprietary alternatives.",
+      "paragraphs": [
+        "P7"
+      ]
+    },
+    {
+      "text": "River AI plans to develop a custom system-on-chip with an onboard machine learning accelerator and a compiler for PyTorch-based models.",
+      "paragraphs": [
+        "P10"
+      ]
+    },
+    {
+      "text": "The company aims to create personal AI systems that adapt to user preferences, emphasizing ownership and control over AI tools.",
+      "paragraphs": [
+        "P9"
+      ]
+    }
+  ]
+}

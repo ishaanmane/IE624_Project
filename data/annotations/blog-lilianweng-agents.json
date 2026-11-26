@@ -1,0 +1,76 @@
+{
+  "doc_id": "blog-lilianweng-agents",
+  "title": "LLM Powered Autonomous Agents",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "LLM-powered autonomous agents can perform complex tasks by combining planning, reflection, and memory mechanisms with external tools.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11"
+      ]
+    },
+    {
+      "text": "ReAct and Reflexion frameworks improve agent performance by integrating reasoning and self-reflection, achieving better results than baselines in knowledge-intensive tasks.",
+      "paragraphs": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ]
+    },
+    {
+      "text": "API-Bank benchmark shows that LLMs can perform multi-step API calls with accuracy, achieving 36% success rate in synthesizing chemical weapon agents.",
+      "paragraphs": [
+        "P48",
+        "P49",
+        "P50",
+        "P51",
+        "P52",
+        "P59"
+      ]
+    },
+    {
+      "text": "Generative Agents simulate human-like behavior through memory, planning, and reflection mechanisms, leading to emergent social behaviors like coordination and information diffusion.",
+      "paragraphs": [
+        "P60",
+        "P61",
+        "P62",
+        "P63",
+        "P64",
+        "P65",
+        "P66",
+        "P67"
+      ]
+    },
+    {
+      "text": "LLM-powered agents face challenges such as finite context length, unreliable natural language interfaces, and difficulties in long-term planning and task decomposition.",
+      "paragraphs": [
+        "P79",
+        "P80"
+      ]
+    }
+  ]
+}

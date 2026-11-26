@@ -1,0 +1,45 @@
+{
+  "doc_id": "news-forklog-sonnet46",
+  "title": "Anthropic Unveils Claude Sonnet 4.6 with a Million-Token Context Window",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Anthropic released Claude Sonnet 4.6, a mid-level AI model with enhanced capabilities in coding, computer use, and long-context reasoning.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "text": "Sonnet 4.6 features a 1 million token context window, doubling previous limits and allowing the model to handle entire codebases and scientific articles in one prompt.",
+      "paragraphs": [
+        "P3",
+        "P6",
+        "P9"
+      ]
+    },
+    {
+      "text": "Sonnet 4.6 scored 60.4% on the ARC-AGI-2 benchmark, surpassing most competitors and trailing only Opus 4.6, Gemini 3 Deep Think, and a refined GPT 5.2.",
+      "paragraphs": [
+        "P11"
+      ]
+    },
+    {
+      "text": "The model is now available by default for users on Free and Pro plans, making advanced performance accessible to a broader audience.",
+      "paragraphs": [
+        "P8"
+      ]
+    },
+    {
+      "text": "Sonnet 4.6 significantly outperforms its predecessor in resistance to prompt injections, as part of a comprehensive safety assessment.",
+      "paragraphs": [
+        "P16"
+      ]
+    }
+  ]
+}

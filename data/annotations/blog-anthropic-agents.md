@@ -1,0 +1,37 @@
+# Building effective AI agents
+
+https://www.anthropic.com/engineering/building-effective-agents
+
+Edit blog-anthropic-agents.json, then set "reviewed": true.
+
+## KP0: The article introduces agentic systems as a framework for building effective LLM agents, emphasizing simplicity and composable patterns over complex frameworks.
+- **P1** (Introduction): Note: Much of the tooling landscape described in this post has changed since December 2024. For our current approach, see how we built Claude Managed Agents and the Managed Agents documentation. Over the past year, we've worked with dozens of teams building large language model (LLM) agents across industries. Consistently, the most successful implementations weren't using complex frameworks or specialized libraries. Instead, they were building with simple, composable patterns.
+- **P2** (Introduction): In this post, we share what we’ve learned from working with our customers and building agents ourselves, and give practical advice for developers on building effective agents.
+- **P3** (What are agents?): "Agent" can be defined in several ways. Some customers define agents as fully autonomous systems that operate independently over extended periods, using various tools to accomplish complex tasks. Others use the term to describe more prescriptive implementations that follow predefined workflows. At Anthropic, we categorize all these variations as agentic systems, but draw an important architectural distinction between workflows and agents:
+
+## KP1: Agents are systems where LLMs dynamically direct their own processes and tool usage, while workflows are predefined code paths orchestrating LLMs and tools.
+- **P4** (What are agents?): Workflows are systems where LLMs and tools are orchestrated through predefined code paths. • Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks.
+- **P5** (What are agents?): Below, we will explore both types of agentic systems in detail. In Appendix 1 (“Agents in Practice”), we describe two domains where customers have found particular value in using these kinds of systems.
+
+## KP2: The article highlights that agents can solve real GitHub issues in the SWE-bench Verified benchmark based on pull request descriptions alone, demonstrating their effectiveness in coding tasks.
+- **P48** (Summary): Success in the LLM space isn't about building the most sophisticated system. It's about building the right system for your needs. Start with simple prompts, optimize them with comprehensive evaluation, and add multi-step agentic systems only when simpler solutions fall short.
+- **P49** (Summary): When implementing agents, we try to follow three core principles:
+- **P50** (Summary): Maintain simplicity in your agent's design. • Prioritize transparency by explicitly showing the agent’s planning steps. • Carefully craft your agent-computer interface (ACI) through thorough tool documentation and testing.
+- **P51** (Summary): Frameworks can help you get started quickly, but don't hesitate to reduce abstraction layers and build with basic components as you move to production. By following these principles, you can create agents that are not only powerful but also reliable, maintainable, and trusted by their users.
+- **P52** (Appendix 1: Agents in practice): Our work with customers has revealed two particularly promising applications for AI agents that demonstrate the practical value of the patterns discussed above. Both applications illustrate how agents add the most value for tasks that require both conversation and action, have clear success criteria, enable feedback loops, and integrate meaningful human oversight.
+- **P53** (A. Customer support): Customer support combines familiar chatbot interfaces with enhanced capabilities through tool integration. This is a natural fit for more open-ended agents because:
+- **P54** (A. Customer support): Support interactions naturally follow a conversation flow while requiring access to external information and actions; • Tools can be integrated to pull customer data, order history, and knowledge base articles; • Actions such as issuing refunds or updating tickets can be handled programmatically; and • Success can be clearly measured through user-defined resolutions.
+- **P55** (A. Customer support): Several companies have demonstrated the viability of this approach through usage-based pricing models that charge only for successful resolutions, showing confidence in their agents' effectiveness.
+- **P56** (B. Coding agents): The software development space has shown remarkable potential for LLM features, with capabilities evolving from code completion to autonomous problem-solving. Agents are particularly effective because:
+- **P57** (B. Coding agents): Code solutions are verifiable through automated tests; • Agents can iterate on solutions using test results as feedback; • The problem space is well-defined and structured; and • Output quality can be measured objectively.
+- **P58** (B. Coding agents): In our own implementation, agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone. However, whereas automated testing helps verify functionality, human review remains crucial for ensuring solutions align with broader system requirements.
+
+## KP3: The article recommends starting with simple prompts and only increasing complexity when it demonstrably improves outcomes, emphasizing the importance of measuring performance.
+- **P48** (Summary): Success in the LLM space isn't about building the most sophisticated system. It's about building the right system for your needs. Start with simple prompts, optimize them with comprehensive evaluation, and add multi-step agentic systems only when simpler solutions fall short.
+- **P49** (Summary): When implementing agents, we try to follow three core principles:
+- **P50** (Summary): Maintain simplicity in your agent's design. • Prioritize transparency by explicitly showing the agent’s planning steps. • Carefully craft your agent-computer interface (ACI) through thorough tool documentation and testing.
+- **P51** (Summary): Frameworks can help you get started quickly, but don't hesitate to reduce abstraction layers and build with basic components as you move to production. By following these principles, you can create agents that are not only powerful but also reliable, maintainable, and trusted by their users.
+
+## KP4: The article notes that agents can lead to higher costs and compounding errors, recommending extensive testing in sandboxed environments and appropriate guardrails.
+- **P40** (Agents): Agents are emerging in production as LLMs mature in key capabilities—understanding complex inputs, engaging in reasoning and planning, using tools reliably, and recovering from errors. Agents begin their work with either a command from, or interactive discussion with, the human user. Once the task is clear, agents plan and operate independently, potentially returning to the human for further information or judgement. During execution, it's crucial for the agents to gain “ground truth” from the environment at each step (such as tool call results or code execution) to assess its progress. Agents
+- **P43** (Agents): The autonomous nature of agents means higher costs, and the potential for compounding errors. We recommend extensive testing in sandboxed environments, along with the appropriate guardrails.

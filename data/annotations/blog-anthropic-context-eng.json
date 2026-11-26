@@ -1,0 +1,54 @@
+{
+  "doc_id": "blog-anthropic-context-eng",
+  "title": "Effective context engineering for AI agents",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Context engineering is a natural progression from prompt engineering, focusing on curating and maintaining optimal token sets during LLM inference.",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    {
+      "text": "LLMs experience context rot and attention scarcity due to architectural constraints, making context a finite resource with diminishing returns.",
+      "paragraphs": [
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ]
+    },
+    {
+      "text": "Compaction techniques allow agents to summarize long conversations, maintaining coherence while avoiding context window limitations, with Claude Code using this to retain critical details and recent files.",
+      "paragraphs": [
+        "P33",
+        "P34",
+        "P35",
+        "P36"
+      ]
+    },
+    {
+      "text": "Structured note-taking enables persistent memory outside the context window, allowing agents to track progress across complex tasks with minimal overhead, as demonstrated by Claude playing Pokémon.",
+      "paragraphs": [
+        "P37",
+        "P38",
+        "P39",
+        "P40"
+      ]
+    },
+    {
+      "text": "Sub-agent architectures allow specialized agents to handle focused tasks with clean context windows, improving performance on complex research tasks compared to single-agent systems.",
+      "paragraphs": [
+        "P42",
+        "P43",
+        "P44",
+        "P45"
+      ]
+    }
+  ]
+}

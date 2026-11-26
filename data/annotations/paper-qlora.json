@@ -1,0 +1,49 @@
+{
+  "doc_id": "paper-qlora",
+  "title": "QLORA: Efficient Finetuning of Quantized LLMs",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "QLORA enables efficient fine-tuning of large language models by reducing memory usage to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit performance.",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P12"
+      ]
+    },
+    {
+      "text": "QLORA introduces innovations like 4-bit NormalFloat (NF4), Double Quantization, and Paged Optimizers to reduce memory usage without sacrificing performance.",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P12"
+      ]
+    },
+    {
+      "text": "Guanaco, a model fine-tuned with QLORA, achieves 99.3% of ChatGPT's performance on the Vicuna benchmark and outperforms previous openly released models.",
+      "paragraphs": [
+        "P1",
+        "P6",
+        "P12"
+      ]
+    },
+    {
+      "text": "QLORA allows for training over 1,000 models across various instruction datasets and model sizes, demonstrating that data quality is more important than dataset size for chatbot performance.",
+      "paragraphs": [
+        "P8",
+        "P12"
+      ]
+    },
+    {
+      "text": "The study highlights limitations in current chatbot benchmarks and the need for more reliable evaluation methods, as well as the potential for bias in model outputs.",
+      "paragraphs": [
+        "P12",
+        "P125",
+        "P127"
+      ]
+    }
+  ]
+}

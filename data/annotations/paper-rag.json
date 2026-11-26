@@ -1,0 +1,48 @@
+{
+  "doc_id": "paper-rag",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "The main contribution is introducing RAG models, which combine pre-trained parametric and non-parametric memory for language generation, achieving state-of-the-art results on open-domain QA tasks.",
+      "paragraphs": [
+        "P1",
+        "P24",
+        "P26"
+      ]
+    },
+    {
+      "text": "RAG models work by using a pre-trained retriever to access a dense vector index of Wikipedia and combining it with a pre-trained seq2seq model for generation, with two formulations: RAG-Sequence and RAG-Token.",
+      "paragraphs": [
+        "P1",
+        "P4",
+        "P6"
+      ]
+    },
+    {
+      "text": "RAG-Token achieves 44.1% Exact Match (EM) on Natural Questions (NQ), outperforming parametric-only models like BART (15.1%) and task-specific retrieve-and-extract architectures.",
+      "paragraphs": [
+        "P28",
+        "P29"
+      ]
+    },
+    {
+      "text": "A key limitation is that RAG relies on a fixed document index, which means it cannot update its world knowledge without retraining or replacing the non-parametric memory.",
+      "paragraphs": [
+        "P50",
+        "P54"
+      ]
+    },
+    {
+      "text": "RAG models generate more specific, diverse, and factual language than parametric-only baselines, with RAG-Token achieving 89.5% on the MS-MARCO task and 90.6% on the FVR-2 task.",
+      "paragraphs": [
+        "P30",
+        "P32",
+        "P34"
+      ]
+    }
+  ]
+}

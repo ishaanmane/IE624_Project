@@ -1,0 +1,46 @@
+{
+  "doc_id": "paper-crag",
+  "title": "Corrective Retrieval Augmented Generation",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "CRAG improves the robustness of RAG-based approaches by introducing a lightweight retrieval evaluator and corrective strategies for inaccurate retrievals.",
+      "paragraphs": [
+        "P1",
+        "P9",
+        "P10",
+        "P12"
+      ]
+    },
+    {
+      "text": "CRAG uses a decompose-then-recompose algorithm to filter and focus on key information in retrieved documents, enhancing knowledge utilization.",
+      "paragraphs": [
+        "P10",
+        "P32"
+      ]
+    },
+    {
+      "text": "CRAG significantly improves performance on multiple datasets, achieving 54.9% accuracy on PopQA and 59.8% on Biography compared to standard RAG.",
+      "paragraphs": [
+        "P49",
+        "P50"
+      ]
+    },
+    {
+      "text": "CRAG outperforms Self-RAG by margins of 20.0% accuracy on PopQA and 36.9% FactScore on Biography when using LLaMA2-hf-7b.",
+      "paragraphs": [
+        "P49",
+        "P51"
+      ]
+    },
+    {
+      "text": "CRAG requires fine-tuning an external retrieval evaluator, which is a limitation as it may not be seamlessly integrated into all LLMs without additional effort.",
+      "paragraphs": [
+        "P75"
+      ]
+    }
+  ]
+}

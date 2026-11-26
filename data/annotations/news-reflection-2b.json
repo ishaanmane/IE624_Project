@@ -1,0 +1,42 @@
+{
+  "doc_id": "news-reflection-2b",
+  "title": "Reflection AI raises $2B to be America's open frontier AI lab, challenging DeepSeek",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Reflection AI has raised $2 billion at an $8 billion valuation, a 15x increase from its $545 million valuation seven months prior.",
+      "paragraphs": [
+        "P1"
+      ]
+    },
+    {
+      "text": "Reflection AI is developing a large-scale LLM and reinforcement learning platform capable of training massive Mixture-of-Experts (MoEs) models at frontier scale.",
+      "paragraphs": [
+        "P5"
+      ]
+    },
+    {
+      "text": "The company aims to release a frontier language model trained on 'tens of trillions of tokens' by early next year.",
+      "paragraphs": [
+        "P4"
+      ]
+    },
+    {
+      "text": "Reflection AI's open-source strategy focuses on releasing model weights for public use while keeping datasets and training pipelines proprietary.",
+      "paragraphs": [
+        "P12",
+        "P13"
+      ]
+    },
+    {
+      "text": "The U.S. faces a competitive disadvantage due to enterprises and sovereign states often avoiding Chinese models due to legal risks, prompting Reflection AI's mission to challenge this trend.",
+      "paragraphs": [
+        "P7",
+        "P8"
+      ]
+    }
+  ]
+}

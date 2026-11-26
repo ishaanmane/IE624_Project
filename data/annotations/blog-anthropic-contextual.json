@@ -1,0 +1,47 @@
+{
+  "doc_id": "blog-anthropic-contextual",
+  "title": "Contextual retrieval in AI systems",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Contextual Retrieval improves RAG by combining contextual embeddings and BM25 to reduce retrieval failures by 49% and 67% when combined with reranking.",
+      "paragraphs": [
+        "P3",
+        "P32",
+        "P40"
+      ]
+    },
+    {
+      "text": "Contextual Retrieval works by adding chunk-specific context before embedding and indexing, enhancing semantic understanding and exact matches.",
+      "paragraphs": [
+        "P21",
+        "P25",
+        "P27"
+      ]
+    },
+    {
+      "text": "Contextual Embeddings reduced the top-20-chunk retrieval failure rate from 5.7% to 3.7%, while combining with Contextual BM25 reduced it further to 2.9%.",
+      "paragraphs": [
+        "P32",
+        "P34"
+      ]
+    },
+    {
+      "text": "Reranking improves performance by reducing the top-20-chunk retrieval failure rate by an additional 67%, bringing it down to 1.9%.",
+      "paragraphs": [
+        "P40",
+        "P38"
+      ]
+    },
+    {
+      "text": "Contextual Retrieval requires careful implementation, including chunk size, embedding models, and reranking strategies, with trade-offs between performance and cost.",
+      "paragraphs": [
+        "P34",
+        "P41"
+      ]
+    }
+  ]
+}

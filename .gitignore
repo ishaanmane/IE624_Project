@@ -1,0 +1,14 @@
+.env
+.venv*/
+.cache/
+__pycache__/
+*.pyc
+runs/
+data/docs/
+data/raw/
+results/logs/
+tests/fixtures/
+# notes for a different project that live in this folder
+Claude.md
+results/runs/
+results/judge/_claims/

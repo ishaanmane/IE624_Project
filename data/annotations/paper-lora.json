@@ -1,0 +1,43 @@
+{
+  "doc_id": "paper-lora",
+  "title": "LORA: LOW-RANK ADAPTATION OF LARGE LAN- GUAGE MODELS",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "LoRA is a parameter-efficient adaptation method that reduces the number of trainable parameters by 10,000 times and GPU memory usage by 3 times compared to full fine-tuning.",
+      "paragraphs": [
+        "P1",
+        "P5"
+      ]
+    },
+    {
+      "text": "LoRA injects low-rank decomposition matrices into each layer of the Transformer architecture, allowing for efficient training without freezing the pre-trained weights.",
+      "paragraphs": [
+        "P5",
+        "P28"
+      ]
+    },
+    {
+      "text": "LoRA achieves performance on-par or better than full fine-tuning on RoBERTa, DeBERTa, GPT-2, and GPT-3 with significantly fewer parameters and no additional inference latency.",
+      "paragraphs": [
+        "P1",
+        "P5"
+      ]
+    },
+    {
+      "text": "LoRA reduces VRAM usage by up to 2/3 for large models like GPT-3 175B, enabling training with significantly fewer GPUs and avoiding I/O bottlenecks.",
+      "paragraphs": [
+        "P37"
+      ]
+    },
+    {
+      "text": "LoRA has limitations in batch processing different tasks with varying A and B matrices in a single forward pass, which can increase inference latency if not handled carefully.",
+      "paragraphs": [
+        "P38"
+      ]
+    }
+  ]
+}

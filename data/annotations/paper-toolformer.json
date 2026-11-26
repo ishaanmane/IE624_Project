@@ -1,0 +1,53 @@
+{
+  "doc_id": "paper-toolformer",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Toolformer is a language model that learns to use external tools via simple API calls in a self-supervised way, achieving the best of both worlds by combining language modeling abilities with tool usage.",
+      "paragraphs": [
+        "P1",
+        "P7",
+        "P12"
+      ]
+    },
+    {
+      "text": "Toolformer improves zero-shot performance significantly, outperforming much larger models like GPT-3 on various tasks, with results competitive with larger models.",
+      "paragraphs": [
+        "P1",
+        "P44",
+        "P49",
+        "P50",
+        "P68",
+        "P70",
+        "P75"
+      ]
+    },
+    {
+      "text": "Toolformer achieves a 11.7-point improvement over the best baseline on the SQuAD subset, and a 40.4-point improvement on the MAWPS benchmark.",
+      "paragraphs": [
+        "P68",
+        "P70",
+        "P75"
+      ]
+    },
+    {
+      "text": "Toolformer's current approach has limitations, such as the inability to use tools in a chain or interactively, and it is sample-inefficient for some tools like the calculator.",
+      "paragraphs": [
+        "P117"
+      ]
+    },
+    {
+      "text": "Toolformer uses a self-supervised learning approach where API calls are filtered based on their impact on reducing perplexity, and then used to fine-tune the model.",
+      "paragraphs": [
+        "P13",
+        "P24",
+        "P35",
+        "P36"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "doc_id": "news-radixark-sglang",
+  "title": "Sources: Project SGLang spins out as RadixArk with $400M valuation as inference market explodes",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "RadixArk, a commercial startup backed by Accel and valued at $400 million, emerged from the open-source project SGLang, which is used by major AI companies to optimize AI model inference.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "Both RadixArk and vLLM focus on optimizing AI inference processing, which significantly reduces server costs for AI services, with tools like SGLang and vLLM gaining substantial popularity.",
+      "paragraphs": [
+        "P7",
+        "P11"
+      ]
+    },
+    {
+      "text": "RadixArk raised angel capital from notable investors including Intel CEO Lip-Bu Tan, and Ying Sheng, a key contributor to SGLang, became the co-founder and CEO of RadixArk.",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "text": "vLLM, another open-source project turned startup, is reportedly valued at $1 billion and has raised over $160 million in funding, with Andreessen Horowitz leading the investment.",
+      "paragraphs": [
+        "P8",
+        "P9"
+      ]
+    },
+    {
+      "text": "Startups providing inference infrastructure for AI have seen significant funding surges, with RadixArk charging fees for hosting services and other companies like Baseten securing large valuations.",
+      "paragraphs": [
+        "P13",
+        "P14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Core pipeline + evaluation (tested with these versions; Python >= 3.10)
+langgraph>=1.2
+pydantic>=2.10
+pyyaml>=6.0
+requests>=2.32
+trafilatura>=2.0
+lxml>=5.3
+pdfplumber>=0.11
+rank-bm25>=0.2.2
+faiss-cpu>=1.9
+numpy>=1.26
+pillow>=11.0
+scipy>=1.13
+matplotlib>=3.9
+streamlit>=1.40
+reportlab>=4.2      # only for generating test fixtures
+pytest>=8.0

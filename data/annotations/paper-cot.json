@@ -1,0 +1,51 @@
+{
+  "doc_id": "paper-cot",
+  "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Chain-of-thought prompting significantly improves the performance of large language models on complex reasoning tasks such as arithmetic, commonsense, and symbolic reasoning.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P13",
+        "P21"
+      ]
+    },
+    {
+      "text": "Chain-of-thought prompting enables PaLM 540B to achieve state-of-the-art accuracy on the GSM8K benchmark with just eight chain-of-thought exemplars, surpassing even finetuned GPT-3.",
+      "paragraphs": [
+        "P2",
+        "P13",
+        "P22",
+        "P39"
+      ]
+    },
+    {
+      "text": "Chain-of-thought reasoning is an emergent ability of model scale, with significant performance gains observed for models with around 100B parameters and above.",
+      "paragraphs": [
+        "P13",
+        "P38",
+        "P43"
+      ]
+    },
+    {
+      "text": "Chain-of-thought prompting leads to strong performance improvements on commonsense reasoning tasks, with PaLM 540B outperforming prior state of the art on StrategyQA and sports understanding.",
+      "paragraphs": [
+        "P53",
+        "P54",
+        "P55"
+      ]
+    },
+    {
+      "text": "The effectiveness of chain-of-thought prompting is limited by the need for manual annotation of exemplars, which can be costly and time-consuming, especially for finetuning.",
+      "paragraphs": [
+        "P68",
+        "P69"
+      ]
+    }
+  ]
+}

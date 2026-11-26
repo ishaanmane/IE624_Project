@@ -1,0 +1,48 @@
+{
+  "doc_id": "paper-selfrag",
+  "title": "SELF-RAG: LEARNING TO RETRIEVE, GENERATE, AND CRITIQUE THROUGH SELF-REFLECTION",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "SELF-RAG introduces a new framework that enhances LLMs' quality and factuality through on-demand retrieval and self-reflection, without sacrificing versatility.",
+      "paragraphs": [
+        "P2",
+        "P17",
+        "P48"
+      ]
+    },
+    {
+      "text": "SELF-RAG outperforms ChatGPT and retrieval-augmented models on Open-domain QA, reasoning, and fact verification tasks with significant gains in factuality and citation accuracy.",
+      "paragraphs": [
+        "P2",
+        "P57",
+        "P58"
+      ]
+    },
+    {
+      "text": "SELF-RAG achieves an 81.2% FactScore on the ASQA task, outperforming all non-proprietary models and even ChatGPT in citation precision.",
+      "paragraphs": [
+        "P57",
+        "P58",
+        "P63"
+      ]
+    },
+    {
+      "text": "The framework enables controllable generation through reflection tokens, allowing customization of model behavior based on task requirements.",
+      "paragraphs": [
+        "P13",
+        "P44",
+        "P47"
+      ]
+    },
+    {
+      "text": "SELF-RAG can still generate outputs not fully supported by citations, highlighting the need for explicit self-reflection and attribution for fact verification.",
+      "paragraphs": [
+        "P69"
+      ]
+    }
+  ]
+}

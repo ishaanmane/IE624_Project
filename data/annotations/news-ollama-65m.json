@@ -1,0 +1,42 @@
+{
+  "doc_id": "news-ollama-65m",
+  "title": "Popular open source AI developer tool Ollama raises $65M, grows to nearly 9M users",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Ollama raised $65 million in Series B funding led by Theory Ventures, bringing its total raised to $88 million.",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "text": "Ollama helps developers run open-weight AI models on their PCs quickly and has gained significant traction with 176,000 GitHub stars and 8.9 million monthly users.",
+      "paragraphs": [
+        "P3",
+        "P7"
+      ]
+    },
+    {
+      "text": "Ollama has 14 employees and is used by 85% of the Fortune 500 companies, demonstrating its rapid growth and adoption.",
+      "paragraphs": [
+        "P7"
+      ]
+    },
+    {
+      "text": "Ollama's cloud service allows developers to access larger models via subscription tiers and tracks usage based on GPU time rather than token limits.",
+      "paragraphs": [
+        "P4"
+      ]
+    },
+    {
+      "text": "Some developers have criticized Ollama for shifting focus towards a paid cloud business, raising concerns about 'Enshittification' of open-source tools.",
+      "paragraphs": [
+        "P15"
+      ]
+    }
+  ]
+}

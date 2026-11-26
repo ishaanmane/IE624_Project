@@ -1,0 +1,47 @@
+{
+  "doc_id": "blog-google-specdec",
+  "title": "Looking back at speculative decoding",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Speculative decoding is a technique that significantly reduces inference time for large language models (LLMs) without compromising output quality.",
+      "paragraphs": [
+        "P2",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "text": "Speculative decoding works by computing multiple tokens in parallel using a fast approximation model, inspired by speculative execution and speculative sampling.",
+      "paragraphs": [
+        "P15",
+        "P17",
+        "P20",
+        "P21"
+      ]
+    },
+    {
+      "text": "Using a small model as a guessing mechanism, speculative decoding achieved ~3x speed improvements for an 11B parameter T5-XXL model in translation tasks.",
+      "paragraphs": [
+        "P22"
+      ]
+    },
+    {
+      "text": "Speculative decoding has been widely adopted across the industry and applied to various domains, including image and speech generation.",
+      "paragraphs": [
+        "P23"
+      ]
+    },
+    {
+      "text": "The method guarantees identical output distributions as naive decoding, ensuring that speed improvements do not affect the quality of generated responses.",
+      "paragraphs": [
+        "P4",
+        "P20",
+        "P21"
+      ]
+    }
+  ]
+}

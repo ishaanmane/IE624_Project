@@ -1,0 +1,5 @@
+# Kokoro TTS (needs torch). Install torch first with the CUDA 12.8 wheel for RTX 50-series:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+kokoro>=0.9.4
+soundfile>=0.12
+# system package: sudo apt install espeak-ng

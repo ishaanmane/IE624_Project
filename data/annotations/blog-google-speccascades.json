@@ -1,0 +1,46 @@
+{
+  "doc_id": "blog-google-speccascades",
+  "title": "Speculative cascades — A hybrid approach for smarter, faster LLM inference",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Speculative cascades combine speculative decoding with standard cascades to improve LLM efficiency and computational costs.",
+      "paragraphs": [
+        "P2",
+        "P6",
+        "P21"
+      ]
+    },
+    {
+      "text": "Speculative cascades use a flexible deferral rule that dynamically decides on a token-by-token basis whether to accept the small model's draft or defer to the large model.",
+      "paragraphs": [
+        "P21",
+        "P22",
+        "P25"
+      ]
+    },
+    {
+      "text": "Speculative cascades achieve better cost-quality trade-offs, often yielding higher speed-ups and better quality metrics compared to standard cascades and speculative decoding.",
+      "paragraphs": [
+        "P6",
+        "P28"
+      ]
+    },
+    {
+      "text": "On a standard quality-versus-efficiency graph, speculative cascades consistently provide better trade-offs, generating more tokens per call to the larger model for the same quality level as speculative decoding.",
+      "paragraphs": [
+        "P28"
+      ]
+    },
+    {
+      "text": "The method allows for different deferral rules based on confidence checks, cost-benefit analysis, or token-specific checks, providing flexibility in balancing speed and quality.",
+      "paragraphs": [
+        "P25",
+        "P26"
+      ]
+    }
+  ]
+}

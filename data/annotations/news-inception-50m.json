@@ -1,0 +1,44 @@
+{
+  "doc_id": "news-inception-50m",
+  "title": "Inception raises $50 million to build diffusion models for code and text",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Inception, led by Stanford professor Stefano Ermon, has raised $50 million in seed funding to develop diffusion-based AI models for broader applications.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "Diffusion models generate outputs through iterative refinement, offering faster and more efficient performance compared to traditional auto-regression models like GPT-5 and Gemini.",
+      "paragraphs": [
+        "P4",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "text": "Inception's Mercury model achieves over 1,000 tokens per second, significantly outperforming existing autoregressive technologies in speed.",
+      "paragraphs": [
+        "P9"
+      ]
+    },
+    {
+      "text": "Diffusion models allow for parallel processing, reducing latency and enabling efficient handling of large codebases and data constraints.",
+      "paragraphs": [
+        "P8"
+      ]
+    },
+    {
+      "text": "While diffusion models show promise in efficiency and speed, they are still being evaluated for their performance in text-based applications compared to established auto-regression models.",
+      "paragraphs": [
+        "P7"
+      ]
+    }
+  ]
+}

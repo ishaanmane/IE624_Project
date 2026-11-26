@@ -1,0 +1,45 @@
+{
+  "doc_id": "news-arcee-trinity",
+  "title": "Tiny startup Arcee AI built a 400B-parameter open source LLM from scratch to best Meta's Llama",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Arcee AI has developed Trinity, a 400B parameter open-source foundation model, claiming it is among the largest ever trained and released by a U.S. company.",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "Trinity performs competitively with Llama on coding and math tasks, but lacks multi-modal support and is still in preview with limited post-training.",
+      "paragraphs": [
+        "P8",
+        "P4"
+      ]
+    },
+    {
+      "text": "Arcee trained Trinity and its smaller models in six months for $20 million using 2,048 Nvidia Blackwell B300 GPUs.",
+      "paragraphs": [
+        "P10",
+        "P11"
+      ]
+    },
+    {
+      "text": "Trinity is designed to be permanently open-source under the Apache license, addressing concerns about Meta's Llama not being fully open-source compliant.",
+      "paragraphs": [
+        "P18",
+        "P19"
+      ]
+    },
+    {
+      "text": "Trinity supports text-only tasks currently, with vision and speech-to-text models in development, but is not yet a true SOTA competitor due to this limitation.",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ]
+    }
+  ]
+}

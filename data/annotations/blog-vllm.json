@@ -1,0 +1,49 @@
+{
+  "doc_id": "blog-vllm",
+  "title": "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "vLLM is an open-source library for fast LLM inference and serving, utilizing PagedAttention to achieve up to 24x higher throughput than HuggingFace Transformers.",
+      "paragraphs": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "text": "PagedAttention manages the KV cache by partitioning it into blocks, allowing non-contiguous memory storage and improving memory efficiency with under 4% waste.",
+      "paragraphs": [
+        "P7",
+        "P9",
+        "P13"
+      ]
+    },
+    {
+      "text": "vLLM achieves up to 24x higher throughput than HuggingFace Transformers and up to 3.5x higher throughput than HuggingFace Text Generation Inference (TGI).",
+      "paragraphs": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    {
+      "text": "vLLM enables efficient memory sharing through PagedAttention, reducing memory usage for complex sampling algorithms by up to 55% and improving throughput by up to 2.2x.",
+      "paragraphs": [
+        "P14",
+        "P16",
+        "P18"
+      ]
+    },
+    {
+      "text": "vLLM has been deployed at Chatbot Arena and Vicuna Demo, reducing GPU usage by 50% and handling up to 60K requests per day with high throughput and low latency.",
+      "paragraphs": [
+        "P3",
+        "P20",
+        "P23"
+      ]
+    }
+  ]
+}

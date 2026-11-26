@@ -1,0 +1,49 @@
+{
+  "doc_id": "paper-react",
+  "title": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "ReAct is a novel paradigm that synergizes reasoning and acting in large language models for diverse tasks, improving performance over baselines.",
+      "paragraphs": [
+        "P1",
+        "P10",
+        "P17"
+      ]
+    },
+    {
+      "text": "ReAct interleaves reasoning traces and actions, allowing models to dynamically adjust plans and interact with external environments like Wikipedia.",
+      "paragraphs": [
+        "P1",
+        "P14",
+        "P15"
+      ]
+    },
+    {
+      "text": "ReAct achieves a 34% absolute success rate improvement over imitation learning on ALFWorld and a 10% improvement on WebShop.",
+      "paragraphs": [
+        "P2",
+        "P47",
+        "P51"
+      ]
+    },
+    {
+      "text": "ReAct outperforms chain-of-thought (CoT) reasoning on Fever but slightly lags behind on HotpotQA due to hallucination issues in CoT.",
+      "paragraphs": [
+        "P10",
+        "P36",
+        "P37"
+      ]
+    },
+    {
+      "text": "ReAct's performance is limited by the need for more demonstrations and the constraints of in-context learning, which can be mitigated through fine-tuning with high-quality data.",
+      "paragraphs": [
+        "P57",
+        "P58"
+      ]
+    }
+  ]
+}

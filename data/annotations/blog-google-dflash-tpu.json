@@ -1,0 +1,51 @@
+{
+  "doc_id": "blog-google-dflash-tpu",
+  "title": "Supercharging LLM inference on Google TPUs: Achieving 3X speedups with diffusion-style speculative decoding",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "The UCSD team implemented block-diffusion speculative decoding (DFlash) on Google TPUs, achieving an average 3.13x increase in tokens per second with peak speedups reaching nearly 6x for complex math tasks.",
+      "paragraphs": [
+        "P3",
+        "P20",
+        "P24",
+        "P25"
+      ]
+    },
+    {
+      "text": "DFlash uses block diffusion to generate an entire block of candidate tokens in a single forward pass, reducing drafting latency to nearly negligible levels and aligning with TPU's high-bandwidth MXUs.",
+      "paragraphs": [
+        "P8",
+        "P10",
+        "P13"
+      ]
+    },
+    {
+      "text": "DFlash outperformed EAGLE-3 by achieving a 2.29x end-to-end serving speedup, while EAGLE-3 only provided a 1.30x gain, with DFlash reducing generation time on coding tasks from 9.81ms to 3.48ms per token.",
+      "paragraphs": [
+        "P20",
+        "P21",
+        "P25"
+      ]
+    },
+    {
+      "text": "The research revealed that verification cost is nearly constant across different block sizes (K), shifting the focus from increasing K to improving draft quality and acceptance probability for better speedup.",
+      "paragraphs": [
+        "P26",
+        "P27",
+        "P28",
+        "P30"
+      ]
+    },
+    {
+      "text": "DFlash's performance is highly dependent on task predictability, achieving the highest gains in structured reasoning tasks like math and coding, while conversational tasks show more moderate improvements.",
+      "paragraphs": [
+        "P31",
+        "P32"
+      ]
+    }
+  ]
+}

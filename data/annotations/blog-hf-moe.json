@@ -1,0 +1,49 @@
+{
+  "doc_id": "blog-hf-moe",
+  "title": "Mixture of Experts Explained",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Mixture of Experts (MoEs) allows for efficient pretraining and faster inference compared to dense models, but requires high VRAM due to loading all experts in memory.",
+      "paragraphs": [
+        "P4",
+        "P11"
+      ]
+    },
+    {
+      "text": "MoEs replace dense feed-forward network (FFN) layers with sparse MoE layers composed of a gate network and multiple experts, enabling conditional computation.",
+      "paragraphs": [
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    {
+      "text": "Switch Transformers achieved a 4x pre-training speed-up over T5-XXL and used 1.6 trillion parameters with 2048 experts, demonstrating the scalability of MoEs.",
+      "paragraphs": [
+        "P33",
+        "P34",
+        "P35"
+      ]
+    },
+    {
+      "text": "MoEs face challenges in fine-tuning, including overfitting and training instabilities, but recent work like instruction-tuning has shown significant improvements.",
+      "paragraphs": [
+        "P51",
+        "P55",
+        "P56"
+      ]
+    },
+    {
+      "text": "MoEs require careful management of expert capacity and routing to balance load and communication costs, with a recommended capacity factor of 1.25 for optimal performance.",
+      "paragraphs": [
+        "P30",
+        "P38",
+        "P63"
+      ]
+    }
+  ]
+}

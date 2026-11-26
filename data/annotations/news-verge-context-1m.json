@@ -1,0 +1,42 @@
+{
+  "doc_id": "news-verge-context-1m",
+  "title": "Anthropic just made its latest move in the AI coding wars",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Anthropic has increased its context window size by five times to 1 million tokens, enhancing its ability to handle complex tasks.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "The new context window allows handling up to 75,000 to 110,000 lines of code, significantly improving coding capabilities.",
+      "paragraphs": [
+        "P4"
+      ]
+    },
+    {
+      "text": "The new model can process 2,500 pages of text, including a full copy of War and Peace, demonstrating its large-scale text handling ability.",
+      "paragraphs": [
+        "P6"
+      ]
+    },
+    {
+      "text": "Anthropic is not the first to offer a 1 million token context window, as OpenAI had already released a similar feature with GPT-4.1.",
+      "paragraphs": [
+        "P7"
+      ]
+    },
+    {
+      "text": "The new context window is currently available to certain enterprise customers through the Anthropic API, with broader availability planned for the coming weeks.",
+      "paragraphs": [
+        "P11"
+      ]
+    }
+  ]
+}

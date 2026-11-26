@@ -1,0 +1,40 @@
+{
+  "doc_id": "news-infoq-contextual",
+  "title": "Anthropic Unveils Contextual Retrieval for Enhanced AI Data Handling",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "Anthropic introduced Contextual Retrieval, a significant advancement in AI systems' interaction with extensive knowledge bases by addressing context loss in RAG systems.",
+      "paragraphs": [
+        "P1"
+      ]
+    },
+    {
+      "text": "Contextual Retrieval combines contextual embeddings and modified BM25 (Contextual BM25) to enhance both semantic understanding and exact lexical matching during retrieval.",
+      "paragraphs": [
+        "P2"
+      ]
+    },
+    {
+      "text": "Contextual Embeddings alone reduced retrieval failures by 35%, and combining them with Contextual BM25 decreased failures by 49%.",
+      "paragraphs": [
+        "P3"
+      ]
+    },
+    {
+      "text": "Prompt caching in Contextual Retrieval lowers processing costs by caching document chunks and minimizing repetitive processing, optimizing API usage.",
+      "paragraphs": [
+        "P4"
+      ]
+    },
+    {
+      "text": "Contextual Retrieval sets a new precedent for intelligent AI handling of information, potentially leading to more autonomous and context-aware systems.",
+      "paragraphs": [
+        "P12"
+      ]
+    }
+  ]
+}

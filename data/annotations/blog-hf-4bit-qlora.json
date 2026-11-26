@@ -1,0 +1,48 @@
+{
+  "doc_id": "blog-hf-4bit-qlora",
+  "title": "Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "QLoRA enables efficient fine-tuning of large models like 65B parameters on a single 48GB GPU without sacrificing performance compared to 16-bit training.",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P19"
+      ]
+    },
+    {
+      "text": "QLoRA uses 4-bit quantization with innovations such as 4-bit NormalFloat (NF4), double quantization, and paged optimizers to reduce memory usage while maintaining performance.",
+      "paragraphs": [
+        "P2",
+        "P3",
+        "P20",
+        "P21"
+      ]
+    },
+    {
+      "text": "The Guanaco model achieves 99.3% of ChatGPT's performance on the Vicuna benchmark with only 24 hours of fine-tuning on a single GPU.",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "QLoRA allows training on smaller datasets and smaller models than previous state-of-the-art methods, achieving state-of-the-art results.",
+      "paragraphs": [
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "QLoRA requires GPU hardware with CUDA >= 11.2 and cannot be used on CPUs, and training pure 4-bit models is not supported; adapters must be used for efficient fine-tuning.",
+      "paragraphs": [
+        "P36",
+        "P41"
+      ]
+    }
+  ]
+}

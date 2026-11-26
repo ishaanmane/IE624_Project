@@ -1,0 +1,51 @@
+# Grounded pipeline settings. Freeze this file (and grounded/prompts.py) before the held-out run.
+# Secrets go in .env (GEMINI_API_KEY), never here.
+
+llm:                      # planner, writer and verifier share this model (run sequentially)
+  provider: ollama
+  model: qwen3:4b-instruct-2507-q4_K_M   # fallback: qwen3:4b with think: false
+  host: http://localhost:11434
+  temperature: 0.2
+  seed: 7
+  num_ctx: 32768
+  think: false
+
+embed:
+  provider: ollama        # ollama | st (sentence-transformers) | hash (tests only)
+  model: qwen3-embedding:0.6b
+  st_model: Qwen/Qwen3-Embedding-0.6B
+
+retrieval:
+  mode: hybrid            # dense | bm25 | hybrid (RRF)
+  chunk_tokens: 400       # development setting from the proposal (300-500)
+  top_k: 4                # chunks per planner question
+  max_evidence: 10        # evidence pack size given to the writer
+  revise_top_k: 3         # extra chunks fetched per failing claim
+
+pipeline:
+  max_revisions: 2        # bounded loop: at most two revise/retrieve rounds
+  surface_fix_rounds: 1
+  on_unresolved: drop     # drop | keep_flagged
+  min_claims: 4
+  max_claims: 7
+  narration_words: [110, 145]
+  full_article_max_tokens: 24000   # variant A budget; longer inputs are truncated and logged
+
+judges:                   # evaluation only
+  - {name: qwen3-8b, provider: ollama, model: "qwen3:8b", num_ctx: 32768, think: false, temperature: 0.0}
+  - {name: gemini, provider: gemini, model: gemini-3.8-flash, temperature: 0.0}
+
+tts:
+  engine: kokoro          # kokoro | silent
+  python: ""              # interpreter that has kokoro installed ("" = this venv)
+  lang_code: a
+  voice: am_michael
+  speed: 1.0
+  target_seconds: [45, 58]
+
+video:
+  brand: Grounded
+  handle: "IE624 · Grounded Shorts"
+  fps: 30
+  crf: 20
+  preset: veryfast

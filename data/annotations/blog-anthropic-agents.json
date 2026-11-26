@@ -1,0 +1,57 @@
+{
+  "doc_id": "blog-anthropic-agents",
+  "title": "Building effective AI agents",
+  "drafted_by": "qwen3-8b",
+  "article_mode": "full",
+  "reviewed": false,
+  "reviewer": "",
+  "key_points": [
+    {
+      "text": "The article introduces agentic systems as a framework for building effective LLM agents, emphasizing simplicity and composable patterns over complex frameworks.",
+      "paragraphs": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "text": "Agents are systems where LLMs dynamically direct their own processes and tool usage, while workflows are predefined code paths orchestrating LLMs and tools.",
+      "paragraphs": [
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "text": "The article highlights that agents can solve real GitHub issues in the SWE-bench Verified benchmark based on pull request descriptions alone, demonstrating their effectiveness in coding tasks.",
+      "paragraphs": [
+        "P48",
+        "P49",
+        "P50",
+        "P51",
+        "P52",
+        "P53",
+        "P54",
+        "P55",
+        "P56",
+        "P57",
+        "P58"
+      ]
+    },
+    {
+      "text": "The article recommends starting with simple prompts and only increasing complexity when it demonstrably improves outcomes, emphasizing the importance of measuring performance.",
+      "paragraphs": [
+        "P48",
+        "P49",
+        "P50",
+        "P51"
+      ]
+    },
+    {
+      "text": "The article notes that agents can lead to higher costs and compounding errors, recommending extensive testing in sandboxed environments and appropriate guardrails.",
+      "paragraphs": [
+        "P40",
+        "P43"
+      ]
+    }
+  ]
+}
