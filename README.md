@@ -54,12 +54,12 @@ seed 7, JSON-schema constrained output). Each run writes `runs/<stamp>_<doc>_<va
 cd ~/workspace/ie624_project
 bash setup.sh            # venv, requirements, Kokoro (reuses an existing Kokoro venv if found), Ollama models, tests
 source .venv/bin/activate
-nano .env                # GEMINI_API_KEY=... (only for the Gemini judge)
+ollama pull gemma3:12b   # second judge, and the optional writer in the web studio
 python -m grounded doctor
 ```
 
 Models pulled by `setup.sh`: `qwen3:4b-instruct-2507-q4_K_M` (writer/planner/verifier), `qwen3-embedding:0.6b`,
-`qwen3:8b` (local judge). If a tag is not available in your Ollama version, use `qwen3:4b` (the code sends
+`qwen3:8b` (local judge). Pull `gemma3:12b` as well for the second judge. If a tag is not available in your Ollama version, use `qwen3:4b` (the code sends
 `think: false`) and set `embed.provider: st` to load the embedding model through sentence-transformers.
 
 ## 3. Make one video
@@ -70,8 +70,29 @@ python -m grounded make https://huggingface.co/blog/moe --variant B --no-video
 python -m grounded make tests/fixtures/paper.pdf --mock               # no GPU: rule-based mock LLM
 xdg-open runs/<run>/preview.html
 python -m grounded approve runs/<run> --by "Gami Sama"                # -> runs/<run>/export.zip
-streamlit run app.py                                                 # demo UI
 ```
+
+### Web studio (the demo UI)
+
+```bash
+GROUNDED_PIN=2711 bash serve.sh        # UI + public Cloudflare link, printed in the terminal
+bash serve.sh --tailscale              # or a private link for devices on your tailnet
+bash serve.sh --local                  # or http://localhost:8000 only
+bash serve.sh --mock --local           # rehearsal without a GPU (stand-in model, not real results)
+```
+
+Upload a PDF or saved HTML page (or paste a link), pick Qwen3-4B or Gemma3-12B as the writer, and choose a short
+video (.mp4) or a LinkedIn post (.txt with a fact sheet). The page shows each agent as it works and every claim as
+the fact-checker stamps it. Every run uses variant C and is saved in `runs/<stamp>_<doc>_C_ui/` like a CLI run.
+Videos made in the studio are deleted 5 minutes after they are made (the page shows a countdown). The server
+sweeps every 20 s, and `python -m web.cleanup` does the same sweep by hand (`--dry-run`, `--watch`, `--minutes N`,
+or `GROUNDED_VIDEO_TTL_MIN`). Only `runs/*_ui/` folders are touched, never CLI or evaluation runs.
+Writer skill: `skills/scriptwriting/SKILL.md` is a style guide (hooks, pacing for speech, numbers kept with
+their qualifiers, muted-viewer headlines, per-platform posts) appended to the script and posts prompts after
+the grounding rules. It is OFF by default (`pipeline.writer_skill: null`), so the frozen evaluation is unchanged.
+Turn it on with `python -m grounded make <source> --skill scriptwriting`, or the checkbox in the studio (on by
+default there). Each run logs the skill name and a hash of its text in `events.jsonl`.
+The older Streamlit review app is still there: `streamlit run app.py`.
 
 ## 4. Reproduce the evaluation
 
@@ -80,15 +101,16 @@ documents. Related stories are kept in the same split.
 
 ```bash
 python eval/fetch_docs.py                                   # -> data/docs/*.json
-python eval/annotate.py --judge gemini                      # draft 5 key points + evidence ¶ per doc
+python eval/annotate.py --judge qwen3-8b                    # draft 5 key points + evidence ¶ per doc
 #   team reviews data/annotations/<id>.md, edits <id>.json, sets "reviewed": true
 python eval/run_variants.py --split dev                     # tune prompts/settings on dev only
 git tag frozen-v1                                           # freeze config.yaml + grounded/prompts.py
 python eval/run_variants.py --split test                    # A, B, C on 24 docs
-python eval/judge.py --split test --judges qwen3-8b gemini --extractor qwen3-8b
+python eval/judge.py --split test --judges qwen3-8b gemma3-12b --extractor qwen3-8b
+python eval/judge.py --split test --judges qwen3-8b gemma3-12b --parts cover   # after annotation review
 python eval/retrieval_eval.py --split test
-python eval/human_eval.py make --docs 6 --claims 60         # blinded sheets for 2 raters
-#   rater1_*.csv and rater2_*.csv filled independently
+python eval/human_eval.py make --docs 6 --claims 40         # blinded sheets
+#   rater1_*.csv filled without seeing any judge label
 python eval/human_eval.py score
 python eval/analyze.py --split test                         # -> results/summary/main/test/summary.md + figures
 ```
@@ -117,9 +139,9 @@ bootstrap CI and Wilcoxon signed-rank p. With 24 documents this is an explorator
 | Proposal | Implemented | Why |
 |---|---|---|
 | Remotion renderer | PIL + ffmpeg template renderer | self-contained Python, testable without a browser; same scene-template idea |
-| OpenClaw interface | Streamlit review/approval UI | time; OpenClaw stays future work |
+| OpenClaw interface | web studio (FastAPI, `serve.sh`) + Streamlit review/approval UI | time; OpenClaw stays future work |
 | QLoRA writer adapter (variant D) | not run | needs reviewed training scripts; future work |
-| Automated judge | two judges (local Qwen3-8B, Gemini) on identical claim lists + human check | reduces correlated writer/judge errors |
+| Automated judge | two local judges (Qwen3-8B, Gemma3-12B) on identical claim lists + human check | reduces correlated writer/judge errors. Gemini was dropped (timeouts, quota, not reproducible) |
 | LinkedIn + captions | YouTube title/description, Instagram caption, LinkedIn post, SRT | as proposed |
 
 ## 6. Licences
@@ -139,7 +161,9 @@ can themselves be wrong. Support means faithfulness to the article, not that the
 ```
 grounded/          pipeline package (extract, chunk, embed, retrieve, llm, prompts, checks, numbers, agents, graph, media, package, cli)
 eval/              docs.yaml + fetch, annotate, run_variants, judge, retrieval_eval, human_eval, analyze
-app.py             Streamlit demo
+skills/            writer style guides (SKILL.md), loaded only when pipeline.writer_skill names one
+web/               web studio: server.py (FastAPI) + static/ (HTML, CSS, JS); started by serve.sh
+app.py             Streamlit review app
 tests/             fixtures generator + tests (python tests/test_core.py)
 config.yaml        all settings (freeze before the held-out run)
 assets/fonts/      Inter (OFL)

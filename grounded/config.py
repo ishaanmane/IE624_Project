@@ -48,6 +48,7 @@ DEFAULTS: dict = {
         "max_claims": 7,
         "narration_words": [110, 145],
         "full_article_max_tokens": 24000,
+        "writer_skill": None,  # e.g. "scriptwriting" (skills/<name>/SKILL.md). Off for the frozen evaluation.
     },
     "judges": [
         {"name": "qwen3-8b", "provider": "ollama", "model": "qwen3:8b", "num_ctx": 32768},

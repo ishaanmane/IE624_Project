@@ -25,6 +25,8 @@ def _cfg(args) -> dict:
         over = {"llm": {"provider": "mock"}, "embed": {"provider": "hash"}, "tts": {"engine": "silent"}}
     if getattr(args, "model", None):
         over.setdefault("llm", {})["model"] = args.model
+    if getattr(args, "skill", None):
+        over.setdefault("pipeline", {})["writer_skill"] = args.skill
     return load_config(args.config, over)
 
 
@@ -168,6 +170,8 @@ def main(argv=None):
     m.add_argument("--no-video", action="store_true")
     m.add_argument("--mock", action="store_true", help="rule-based LLM + hash embeddings + silent TTS")
     m.add_argument("--model", default=None)
+    m.add_argument("--skill", default=None, help="writer style guide in skills/<name>/SKILL.md, e.g. scriptwriting "
+                                                 "(not part of the frozen evaluation)")
     r = sub.add_parser("render")
     r.add_argument("run_dir")
     r.add_argument("--mock", action="store_true")

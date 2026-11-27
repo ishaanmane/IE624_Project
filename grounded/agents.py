@@ -9,6 +9,7 @@ import re
 from urllib.parse import urlparse
 
 from . import prompts as P
+from . import skills
 from .llm import LLM
 from .schemas import Claim, ClaimSet, Plan, Posts, Revision, Script, Verdict
 
@@ -53,21 +54,23 @@ def revise(llm: LLM, claim: dict, problem: str, action: str, items: list[tuple[s
     return d
 
 
-def write_script(llm: LLM, title: str, claims: list[dict], words: tuple[int, int], url: str) -> dict:
-    out = llm.json("writer.script", P.SCRIPT_SYS, P.script_user(title, claims, words, source_name(url)), Script,
+def write_script(llm: LLM, title: str, claims: list[dict], words: tuple[int, int], url: str,
+                 skill: str | None = None) -> dict:
+    out = llm.json("writer.script", skills.system(P.SCRIPT_SYS, skill, "Script"), P.script_user(title, claims, words, source_name(url)), Script,
                    ctx={"title": title, "claims": claims, "words": words})
     return out.model_dump()
 
 
-def fix_script(llm: LLM, script: dict, issues: list[str], claims: list[dict], words: tuple[int, int]) -> dict:
+def fix_script(llm: LLM, script: dict, issues: list[str], claims: list[dict], words: tuple[int, int],
+               skill: str | None = None) -> dict:
     user = P.script_user("", claims, words, "") + "\n\n" + P.script_fix_user(json.dumps(script, indent=1), issues)
-    out = llm.json("writer.fix", P.SCRIPT_SYS, user, Script,
+    out = llm.json("writer.fix", skills.system(P.SCRIPT_SYS, skill, "Script"), user, Script,
                    ctx={"script": script, "issues": issues, "claims": claims, "words": words})
     return out.model_dump()
 
 
-def write_posts(llm: LLM, title: str, claims: list[dict], url: str) -> dict:
-    out = llm.json("writer.posts", P.POSTS_SYS, P.posts_user(title, claims, source_name(url)), Posts,
+def write_posts(llm: LLM, title: str, claims: list[dict], url: str, skill: str | None = None) -> dict:
+    out = llm.json("writer.posts", skills.system(P.POSTS_SYS, skill, "Posts"), P.posts_user(title, claims, source_name(url)), Posts,
                    ctx={"title": title, "claims": claims})
     d = out.model_dump()
     d["hashtags"] = ["#" + h.lstrip("#").replace(" ", "") for h in d["hashtags"] if h.strip("# ")][:5]

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grounded Shorts studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230F1E46'/%3E%3Cpath d='M9 18l5 5 9-12' stroke='%23FFE55C' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Grounded Shorts, start over">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 18l5 5 9-12"/></svg></span>
+    <span class="word">Grounded <span class="thin">Shorts studio</span></span>
+  </a>
+  <div class="top-right">
+  <a class="qa-btn" href="compare.html" target="_blank" rel="noopener">Qualitative assessment</a>
+  <div class="status" id="status" role="status"><span class="dot"></span><span id="statusText">Checking the GPU box</span></div>
+  </div>
+</header>
+
+<div class="banner" id="mockBanner" hidden>
+  Rehearsal mode: a rule-based stand-in replaces the language model. Use it to practise the flow, not to show results.
+</div>
+
+<main class="layout">
+  <!-- ============ setup ============ -->
+  <section class="setup" aria-labelledby="h-setup">
+    <h1 id="h-setup">Turn an article into a short you can stand behind.</h1>
+    <p class="lede">Every fact that reaches the screen is checked against the source and carries its citation.</p>
+
+    <form id="form" novalidate>
+      <fieldset class="step">
+        <legend><span class="n">1</span>The article</legend>
+        <label class="drop" id="drop" tabindex="0">
+          <input type="file" id="file" accept=".pdf,.html,.htm,application/pdf,text/html" hidden>
+          <span class="drop-empty" id="dropEmpty">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5l5 5M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></svg>
+            <span><b>Drop a PDF or saved web page</b><br><span class="sub">or click to choose a file (.pdf, .html, up to 40 MB)</span></span>
+          </span>
+          <span class="drop-file" id="dropFile" hidden>
+            <span class="ftype" id="ftype">PDF</span>
+            <span class="fname"><b id="fname"></b><span class="sub" id="fsize"></span></span>
+            <button type="button" class="x" id="clearFile" aria-label="Remove file">Remove</button>
+          </span>
+        </label>
+        <details class="alt" id="linkBox">
+          <summary>Use a link instead</summary>
+          <input type="url" id="url" placeholder="https://arxiv.org/abs/2106.09685" autocomplete="off">
+        </details>
+        <label class="small-field" id="srcField">
+          <span>Link to show as the source <span class="opt">(optional)</span></span>
+          <input type="url" id="sourceLink" placeholder="Where readers can find the original" autocomplete="off">
+        </label>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><span class="n">2</span>The model</legend>
+        <div class="choices">
+          <label class="choice">
+            <input type="radio" name="model" value="qwen" checked>
+            <span class="card">
+              <span class="c-head"><b>Qwen3-4B</b><span class="tag">Tested</span></span>
+              <span class="c-sub">Quick, and the model behind every number in our report.</span>
+              <ul>
+                <li>Text in about 30 s, a video in about a minute</li>
+                <li>2.5 GB on the GPU</li>
+                <li>Prompts were tuned on it</li>
+              </ul>
+            </span>
+          </label>
+          <label class="choice" id="gemmaChoice">
+            <input type="radio" name="model" value="gemma">
+            <span class="card">
+              <span class="c-head"><b>Gemma3-12B</b><span class="tag tag-try">Experimental</span></span>
+              <span class="c-sub">Three times bigger. Usually smoother wording.</span>
+              <ul>
+                <li>Expect roughly 2 to 3 times longer</li>
+                <li>About 8 GB on the GPU</li>
+                <li>Our stricter fact judge, never tested as the writer</li>
+              </ul>
+              <span class="c-warn" id="gemmaWarn" hidden>Not installed on this machine. Run <code>ollama pull gemma3:12b</code>.</span>
+            </span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><span class="n">3</span>What to make</legend>
+        <div class="choices two">
+          <label class="choice">
+            <input type="radio" name="output" value="video" checked>
+            <span class="card compact">
+              <span class="c-head"><b>Short video</b><span class="fmt">.mp4</span></span>
+              <span class="c-sub">45 to 58 s, vertical, narrated, with captions and a source chip on every fact.</span>
+            </span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="output" value="linkedin">
+            <span class="card compact">
+              <span class="c-head"><b>LinkedIn post</b><span class="fmt">.txt</span></span>
+              <span class="c-sub">Ready to paste, followed by a fact sheet that quotes the source for each claim.</span>
+            </span>
+          </label>
+        </div>
+        <label class="skill">
+          <input type="checkbox" id="skill" checked>
+          <span class="sk-box" aria-hidden="true"></span>
+          <span><b>Use the scriptwriting skill</b><span class="sub">A style guide for hooks, pacing and posts. Added after our evaluation, so the report’s numbers don’t cover it.</span></span>
+        </label>
+      </fieldset>
+
+      <label class="small-field" id="pinField" hidden>
+        <span>Presenter PIN</span>
+        <input type="password" id="pin" inputmode="numeric" autocomplete="off">
+      </label>
+
+      <p class="err" id="formErr" role="alert" hidden></p>
+      <button type="submit" class="go" id="goBtn"><span id="goText">Make the video</span></button>
+    </form>
+  </section>
+
+  <!-- ============ stage ============ -->
+  <section class="stage" aria-labelledby="h-stage">
+    <h2 id="h-stage" class="vh">Live view</h2>
+
+    <div class="stage-head" id="stageHead">
+      <div>
+        <p class="doc-title" id="docTitle">The crew is ready</p>
+        <p class="doc-meta" id="docMeta">Add an article on the left and they start in order.</p>
+      </div>
+      <div class="clock" id="clock" aria-live="off">0:00</div>
+    </div>
+
+    <div class="board" id="board">
+      <ol class="crew" id="crew" aria-label="Agents"></ol>
+      <div class="claims-wrap">
+        <div class="claims-head">
+          <h3>Claims on the desk</h3>
+          <span class="legend"><i class="lg ok"></i>Supported <i class="lg no"></i>Contradicted <i class="lg hmm"></i>Not in source</span>
+        </div>
+        <div class="claims" id="claims">
+          <p class="empty" id="claimsEmpty">The writer's claims land here, and the fact-checker stamps each one.</p>
+        </div>
+        <div class="questions" id="questions" hidden>
+          <h3>What the planner asked</h3>
+          <ol id="qList"></ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="result" id="result" hidden></div>
+
+    <footer class="ticker" id="ticker" aria-live="polite">
+      <span class="tk"><b id="tkCalls">0</b> model calls</span>
+      <span class="tk"><b id="tkTokens">0</b> tokens</span>
+      <span class="tk last" id="tkLast">Idle</span>
+    </footer>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

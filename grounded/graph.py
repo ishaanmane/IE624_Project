@@ -23,7 +23,7 @@ from typing import Any, TypedDict
 
 from langgraph.graph import END, StateGraph
 
-from . import agents
+from . import agents, skills
 from .checks import check_claim, check_surface
 from .chunk import chunk_document, location_of_chunk
 from .embed import Embedder
@@ -246,12 +246,14 @@ class Pipeline:
             return {"error": "no accepted claims", "script": {"title": s["doc"]["title"], "scenes": []},
                     "posts": None}
         words = tuple(self.cfg["pipeline"]["narration_words"])
-        script = agents.write_script(self.llm, s["doc"]["title"], s["accepted"], words, s["doc"]["source"])
-        posts = agents.write_posts(self.llm, s["doc"]["title"], s["accepted"], s["doc"]["source"])
+        sk = self.cfg["pipeline"].get("writer_skill")
+        script = agents.write_script(self.llm, s["doc"]["title"], s["accepted"], words, s["doc"]["source"], sk)
+        posts = agents.write_posts(self.llm, s["doc"]["title"], s["accepted"], s["doc"]["source"], sk)
         fmt = normalize(script)  # formatting only, same for A, B and C
         if s["variant"] == "C":
             link_claims(script, s["accepted"])
-        self.log.event("write", script=script, posts=posts, formatting=fmt)
+        self.log.event("write", script=script, posts=posts, formatting=fmt, skill=sk,
+                       skill_sha=skills.fingerprint(sk))
         return {"script": script, "posts": posts, "formatting": fmt}
 
     def n_surface(self, s: S) -> dict:
@@ -295,11 +297,12 @@ class Pipeline:
     def n_fix(self, s: S) -> dict:
         words = tuple(self.cfg["pipeline"]["narration_words"])
         issues = s["surface"]["issues"]
-        script = agents.fix_script(self.llm, s["script"], issues, s["accepted"], words)
+        sk = self.cfg["pipeline"].get("writer_skill")
+        script = agents.fix_script(self.llm, s["script"], issues, s["accepted"], words, sk)
         link_claims(script, s["accepted"])
         posts = s.get("posts")
         if any(k in " ".join(issues) for k in ("youtube", "instagram", "linkedin")):
-            posts = agents.write_posts(self.llm, s["doc"]["title"], s["accepted"], s["doc"]["source"])
+            posts = agents.write_posts(self.llm, s["doc"]["title"], s["accepted"], s["doc"]["source"], sk)
         self.log.event("fix", issues=issues)
         return {"script": script, "posts": posts, "surface_round": s.get("surface_round", 0) + 1}
 

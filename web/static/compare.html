@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qualitative assessment: Grounded Shorts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230F1E46'/%3E%3Cpath d='M9 18l5 5 9-12' stroke='%23FFE55C' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  .cmp { max-width: 1480px; margin: 0 auto; padding: 10px 32px 48px; }
+  .cmp-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin: 10px 0 24px; }
+  .cmp-head h1 { margin: 0; font-size: clamp(30px, 2.8vw, 44px); line-height: 1.05; font-weight: 800; letter-spacing: -.02em; }
+  .cmp-head p { margin: 8px 0 0; color: var(--slate); font-size: 16.5px; max-width: 70ch; }
+  .cmp-head select { font: inherit; padding: 9px 12px; border-radius: 11px; border: 1px solid var(--rule); background: var(--paper); }
+  .arms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .arm { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--r-lg); padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+  .arm-head { display: flex; align-items: center; gap: 12px; }
+  .arm-head .arm-letter { width: 44px; height: 44px; border-radius: 12px; background: var(--ink); color: var(--marker); display: grid; place-items: center; font-weight: 800; font-size: 22px; flex: none; }
+  .arm-head b { display: block; font-size: 19px; }
+  .arm-head span { font-size: 14px; color: var(--slate); }
+  .vid { position: relative; display: block; width: 100%; max-width: 340px; margin: 0 auto; aspect-ratio: 9 / 16; border: 0; padding: 0; border-radius: 20px; overflow: hidden; background: #0B1530; cursor: pointer; }
+  .vid video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vid .play { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(15, 30, 70, .25); transition: opacity .2s; }
+  .vid .play i { width: 74px; height: 74px; border-radius: 50%; background: var(--marker); border: 3px solid var(--ink); display: grid; place-items: center; box-shadow: 0 4px 0 var(--ink); }
+  .vid .play svg { width: 30px; height: 30px; fill: var(--ink); margin-left: 4px; }
+  .vid.playing .play { opacity: 0; }
+  .vid .bar { position: absolute; left: 0; bottom: 0; height: 5px; width: 0; background: var(--marker); }
+  .vid:focus-visible { outline: 3px solid var(--go); outline-offset: 3px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14.5px; color: var(--slate); }
+  .meta b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .flags h3 { margin: 0 0 6px; font-size: 15.5px; }
+  .flags ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .flags li { border-left: 3px solid var(--no); padding: 2px 0 2px 10px; font-size: 14.5px; }
+  .flags .none { border-left: 3px solid var(--ok); padding-left: 10px; font-size: 14.5px; color: var(--slate); }
+  .arm details { font-size: 14.5px; }
+  .arm summary { cursor: pointer; color: var(--slate); }
+  .arm details ol { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+  .note { margin-top: 22px; color: var(--slate); font-size: 14.5px; max-width: 90ch; }
+  .empty-state { padding: 40px; border: 1.5px dashed var(--rule); border-radius: var(--r-md); color: var(--slate); background: var(--paper); }
+  @media (max-width: 1000px) { .arms { grid-template-columns: 1fr; } .vid { max-width: 300px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Back to the studio">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 18l5 5 9-12"/></svg></span>
+    <span class="word">Grounded <span class="thin">Qualitative assessment</span></span>
+  </a>
+  <a class="status" href="./">Back to the studio</a>
+</header>
+
+<main class="cmp">
+  <div class="cmp-head">
+    <div>
+      <h1 id="docTitle">Same article, three arms</h1>
+      <p>The same article through each arm, with the same model. These are the test outputs the judges scored, rendered as videos afterwards. Click a video to play it, click again to pause.</p>
+    </div>
+    <label id="pickWrap" hidden><span class="vh">Article</span><select id="pick"></select></label>
+  </div>
+  <div class="arms" id="arms"></div>
+  <p class="note">“Flagged by both judges” lists claims that Qwen3-8B and Gemma3-12B both marked as not supported by the article. Claims only one judge flagged are counted but not listed, because the two judges often disagree.</p>
+</main>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>';
+  let docs = [];
+
+  function judgeLine(j) {
+    const q = j.judges["qwen3-8b"], g = j.judges["gemma3-12b"];
+    const part = (x, n) => x ? `${n} <b>${x.unsupported} of ${x.claims}</b>` : "";
+    return [part(q, "Qwen3-8B"), part(g, "Gemma3-12B")].filter(Boolean).join(", ");
+  }
+
+  function render(doc) {
+    $("#docTitle").textContent = doc.title || doc.doc;
+    $("#arms").innerHTML = doc.arms.map((a) => `
+      <article class="arm">
+        <div class="arm-head"><span class="arm-letter">${esc(a.variant)}</span><div><b>${esc(a.label)}</b><span>${esc(a.script_title || "")}</span></div></div>
+        <button class="vid" type="button" aria-label="Play arm ${esc(a.variant)} video">
+          <video src="api/arms/${encodeURIComponent(doc.doc)}/${a.variant}/video#t=0.5" preload="metadata" playsinline></video>
+          <span class="play"><i>${PLAY}</i></span><span class="bar"></span>
+        </button>
+        <div class="meta">
+          ${a.duration_s ? `<span>Length <b>${a.duration_s.toFixed(1)} s</b>${a.speed && Math.abs(a.speed - 1) > 0.01 ? `, voice ${a.speed.toFixed(2)}×` : ""}</span>` : ""}
+          ${a.llm_calls ? `<span><b>${a.llm_calls}</b> model calls</span>` : ""}
+          ${Object.keys(a.judges).length ? `<span>Unsupported: ${judgeLine(a)}</span>` : ""}
+        </div>
+        <div class="flags"><h3>Flagged by both judges</h3>
+          ${a.flagged_by_both.length ? `<ul>${a.flagged_by_both.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : `<p class="none">${Object.keys(a.judges).length === 2 ? "None" : "Judge results not found on this machine"}</p>`}
+        </div>
+        <details><summary>Narration, scene by scene</summary><ol>${a.narration.map((n) => `<li>${esc(n)}</li>`).join("")}</ol></details>
+      </article>`).join("");
+
+    const vids = [...document.querySelectorAll(".vid")];
+    vids.forEach((btn) => {
+      const v = btn.querySelector("video"), bar = btn.querySelector(".bar");
+      btn.addEventListener("click", () => {
+        if (v.paused) {
+          vids.forEach((o) => { if (o !== btn) o.querySelector("video").pause(); });
+          if (v.ended) v.currentTime = 0;
+          v.play();
+        } else v.pause();
+      });
+      v.addEventListener("play", () => { btn.classList.add("playing"); btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace("Play", "Pause")); });
+      v.addEventListener("pause", () => { btn.classList.remove("playing"); btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace("Pause", "Play")); });
+      v.addEventListener("timeupdate", () => { bar.style.width = v.duration ? `${(100 * v.currentTime) / v.duration}%` : "0"; });
+    });
+  }
+
+  fetch("api/arms").then((r) => r.json()).then((d) => {
+    docs = d.docs || [];
+    if (!docs.length) {
+      $("#arms").innerHTML = `<div class="empty-state" style="grid-column:1/-1">No comparison videos on this machine yet. On the GPU box run <code>python eval/render_arms.py --doc blog-anthropic-agents</code>, then reload this page.</div>`;
+      return;
+    }
+    if (docs.length > 1) {
+      $("#pickWrap").hidden = false;
+      $("#pick").innerHTML = docs.map((x, i) => `<option value="${i}">${esc(x.title || x.doc)}</option>`).join("");
+      $("#pick").addEventListener("change", (e) => render(docs[+e.target.value]));
+    }
+    render(docs[0]);
+  }).catch(() => { $("#arms").innerHTML = `<div class="empty-state" style="grid-column:1/-1">Cannot reach the server.</div>`; });
+})();
+</script>
+</body>
+</html>

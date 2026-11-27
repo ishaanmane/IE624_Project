@@ -14,7 +14,7 @@ as two separate commands in two terminals so they overlap.
    Open `runs/<run>/preview.html`. If the JSON keeps failing, look at `events.jsonl` (`llm_schema_error`).
 3. One full video: `python -m grounded make https://arxiv.org/abs/2106.09685` and watch it.
 4. `python eval/fetch_docs.py`. Any failures: save the page as PDF into `data/raw/` and point `url:` at it.
-5. `python eval/annotate.py --judge gemini` (start it before sleeping).
+5. `python eval/annotate.py --judge qwen3-8b` (Gemini was dropped: timeouts and quota).
 
 ## Thursday morning
 
@@ -28,8 +28,7 @@ as two separate commands in two terminals so they overlap.
 9. `python eval/run_variants.py --split test`
 10. Terminal 1: `python eval/judge.py --split test --judges qwen3-8b --extractor qwen3-8b`
     Terminal 2 (after terminal 1 has written `results/judge/_claims/...` for a few docs, or after it finishes):
-    `python eval/judge.py --split test --judges gemini --extractor qwen3-8b`
-    The Gemini free tier may rate-limit; the script retries and is resume-safe, so just run it again.
+    `python eval/judge.py --split test --judges gemma3-12b --extractor qwen3-8b`
 11. `python eval/retrieval_eval.py --split test`
 12. Optional ablation if time allows: `--tag bm25 --retrieval-mode bm25` for variants B and C.
 
@@ -45,8 +44,9 @@ as two separate commands in two terminals so they overlap.
 
 16. Send `summary.md` + figures so the report and slides can be filled in.
 17. Push to GitHub (lab repo `MLiONS/IE624-Generative-Agentci-AI` or your own) and put the link in the report.
-18. Rehearse with a timer. Live demo plan: paste a short blog URL into the app with variant C, narrate the steps
-    as they appear. If anything stalls, switch to the "Past runs" tab (pre-rendered).
+18. Rehearse with a timer. Start the studio on the GPU box: `GROUNDED_PIN=<pin> bash serve.sh` and open the printed
+    link on the presentation laptop. Live demo: upload a short blog post, Qwen3-4B, LinkedIn post (about 30 s),
+    then a video. If the network or the GPU fails, play the pre-rendered videos from `runs/` (keep copies on the laptop).
 
 ## Team split (suggested)
 
